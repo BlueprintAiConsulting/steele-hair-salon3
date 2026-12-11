@@ -1,0 +1,2793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steele Hair Salon | Hershey, PA · Precision Cuts, Color &amp; Barbering</title>
+  <meta name="description" content="Family-owned since July 2007 at 15 Briarcrest Square in Hershey, PA. Co-owners Jonah &amp; Elisha bring 50+ years of combined experience in precision cuts, dimensional color, extensions, barbering, and Kevin Murphy, Aveda &amp; Wella care.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Steele Hair Salon — Hershey, PA · Est. 2007">
+  <meta property="og:description" content="Precision craft, tailored to Hershey. Book online 24/7 for cuts, balayage, extensions, barbering, and aesthetics at 15 Briarcrest Square.">
+  <meta property="og:image" content="assets/steele-og-share.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Steele Hair Salon — Hershey, PA">
+  <meta name="twitter:description" content="Family-owned hair salon at 15 Briarcrest Square, Hershey, PA. Book via MINDBODY.">
+  <meta name="twitter:image" content="assets/steele-og-share.jpg">
+
+  <!-- Local Business JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Steele Hair Salon",
+    "foundingDate": "2007-07",
+    "slogan": "The Next Level",
+    "description": "Family-owned hair salon in Hershey, PA led by brothers Jonah and Elisha with 50+ years of combined experience. Offering precision cutting, dimensional color, balayage, extensions, traditional barbering, and aesthetic services with Kevin Murphy, Aveda, and Wella.",
+    "image": [
+      "assets/steele-interior-hero.webp",
+      "assets/steele-heritage-card.webp",
+      "assets/steele-team-collage.webp"
+    ],
+    "telephone": "+1-717-520-1505",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 Briarcrest Sq",
+      "addressLocality": "Hershey",
+      "addressRegion": "PA",
+      "postalCode": "17033",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.269,
+      "longitude": -76.678
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.2",
+      "reviewCount": "17"
+    },
+    "sameAs": [
+      "https://www.instagram.com/steelehairsalon",
+      "https://www.facebook.com/steelehairsalon"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page & Surfaces — Atelier Alabaster & Sampled Heritage Parchment */
+      --background: #faf9f6;
+      --surface-container-low: #efeae3;
+      --surface-container: #e4dcd3;
+      --surface-container-high: #d7cdc1;
+      --noir-surface: #121010;
+      --noir-elevated: #1b1818;
+      --noir-ink: #f7f4ef;
+      --noir-muted: #b6ada3;
+
+      /* Ink */
+      --on-surface: #111111;
+      --on-surface-variant: #56524d;
+
+      /* Rules */
+      --outline: #111111;
+      --outline-variant: #d8d1c7;
+
+      /* Sampled Brand Accents — Steele Heritage Card (#883639) & Warm Wood (#6b3d26) */
+      --primary: #111111;
+      --on-primary: #faf9f6;
+      --crimson: #883639;
+      --crimson-bright: #a84246;
+      --crimson-dark: #682528;
+      --secondary: #6b3d26;
+      --error: #9a2b22;
+      --positive: #2d5a3c;
+      --focus: #883639;
+
+      /* Fonts */
+      --font-headline: 'Bodoni Moda', Georgia, serif;
+      --font-body: 'Jost', sans-serif;
+      --font-label: 'Jost', sans-serif;
+
+      /* Rules & Tracking */
+      --rule-ink: 1px solid var(--outline);
+      --rule-stone: 1px solid var(--outline-variant);
+      --rule-crimson: 1px solid var(--crimson);
+      --label-tracking: 0.22em;
+
+      /* Type Scale */
+      --display-size: clamp(2.85rem, 1.5rem + 4.8vw, 5.15rem);
+      --headline-size: clamp(1.95rem, 1.3rem + 2.1vw, 2.85rem);
+      --subhead-size: clamp(1.25rem, 1.1rem + 0.55vw, 1.5rem);
+      --body-size: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing Scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4.25rem;
+      --space-3xl: 6.5rem;
+
+      /* Cinematic Easing */
+      --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-curtain: cubic-bezier(0.77, 0, 0.175, 1);
+      --dur-micro: 150ms;
+      --dur-short: 280ms;
+      --dur-long: 680ms;
+      --dur-cinema: 1100ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    /* Subtle Film Grain Overlay for Editorial Texture */
+    .film-grain {
+      position: fixed;
+      inset: 0;
+      z-index: 9998;
+      pointer-events: none;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    /* Cinematic Opening Curtain Intro */
+    .cinema-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background-color: var(--noir-surface);
+      color: var(--noir-ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      transition: transform 950ms var(--ease-curtain), opacity 600ms ease;
+      will-change: transform;
+    }
+    .cinema-curtain.is-lifted {
+      transform: translateY(-100%);
+      pointer-events: none;
+    }
+    .curtain-crest {
+      font-family: var(--font-headline);
+      font-size: clamp(2rem, 1.4rem + 2.5vw, 3.25rem);
+      letter-spacing: 0.04em;
+      opacity: 0;
+      transform: translateY(14px);
+      animation: curtainTextIn 650ms var(--ease-cinematic) 100ms forwards;
+    }
+    .curtain-crest em {
+      font-style: italic;
+      color: var(--crimson-bright);
+    }
+    .curtain-sub {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.32em;
+      color: var(--noir-muted);
+      opacity: 0;
+      animation: curtainTextIn 650ms var(--ease-cinematic) 240ms forwards;
+    }
+    .curtain-line {
+      width: 0;
+      height: 1px;
+      background-color: var(--crimson-bright);
+      margin-top: var(--space-xs);
+      animation: curtainLineGrow 700ms var(--ease-cinematic) 200ms forwards;
+    }
+    @keyframes curtainTextIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes curtainLineGrow {
+      to { width: 120px; }
+    }
+
+    /* Typography */
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--display-size);
+      line-height: 1.03;
+      letter-spacing: -0.015em;
+      font-optical-sizing: auto;
+      margin: 0;
+    }
+    .display em, h2 em, h3 em { font-style: italic; color: var(--crimson); }
+
+    h2.section-title {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--headline-size);
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      font-optical-sizing: auto;
+      margin: 0;
+    }
+
+    h3.subhead, h4.subhead {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--subhead-size);
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .lede {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: clamp(1.15rem, 1.04rem + 0.45vw, 1.35rem);
+      line-height: 1.62;
+      max-width: 56ch;
+      margin: 0;
+    }
+
+    .label {
+      font-family: var(--font-label);
+      font-weight: 400;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      line-height: 1.4;
+    }
+
+    .kicker { color: var(--crimson); margin-top: var(--space-sm); }
+    .body-copy { max-width: 65ch; color: var(--on-surface-variant); margin: 0; }
+    .tabular { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* Layout Shell */
+    .page-shell {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding-inline: var(--space-xl);
+    }
+    .page-shell * { min-width: 0; }
+
+    /* Fixed Adaptive Glassmorphic Header (Translucent Dark over Hero -> Frosted Alabaster on Scroll) */
+    .header-wrap {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      background-color: rgba(18, 16, 16, 0.35);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(247, 244, 239, 0.16);
+      color: var(--noir-ink);
+      transition: background-color 360ms var(--ease-cinematic), color 360ms var(--ease-cinematic), border-color 360ms var(--ease-cinematic), box-shadow 360ms var(--ease-cinematic);
+    }
+    .header-wrap.is-scrolled {
+      background-color: rgba(250, 249, 246, 0.94);
+      border-bottom: var(--rule-ink);
+      color: var(--on-surface);
+      box-shadow: 0 10px 32px rgba(17, 17, 17, 0.07);
+    }
+    .scroll-progress-track {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: transparent;
+      pointer-events: none;
+    }
+    .scroll-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--crimson), var(--crimson-bright));
+      transition: width 60ms linear;
+    }
+    .site-header {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 1.15rem var(--space-xl);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      transition: padding 320ms var(--ease-cinematic);
+    }
+    .header-wrap.is-scrolled .site-header {
+      padding-block: 0.72rem;
+    }
+    .brand-mark {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand-wordmark {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: 1.5rem;
+      letter-spacing: 0.02em;
+      line-height: 1;
+      transition: font-size 300ms var(--ease-cinematic);
+    }
+    .header-wrap.is-scrolled .brand-wordmark { font-size: 1.28rem; }
+    .brand-sub {
+      color: #e2a4a7;
+      transition: color 300ms var(--ease-cinematic);
+    }
+    .header-wrap.is-scrolled .brand-sub { color: var(--crimson); }
+
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-lg);
+    }
+    .nav-link {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: inherit;
+      text-decoration: none;
+      padding-block: var(--space-xs);
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      position: relative;
+      opacity: 0.88;
+      transition: opacity var(--dur-short) var(--ease-cinematic), color var(--dur-short) var(--ease-cinematic);
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--crimson-bright);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 320ms var(--ease-cinematic);
+    }
+    .nav-link:hover, .nav-link.active {
+      opacity: 1;
+    }
+    .header-wrap.is-scrolled .nav-link:hover,
+    .header-wrap.is-scrolled .nav-link.active {
+      color: var(--crimson);
+    }
+    .nav-link:hover::after, .nav-link.active::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .nav-cta-pill {
+      border: 1px solid rgba(247, 244, 239, 0.5);
+      padding: 0.45rem 1rem;
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-decoration: none;
+      color: inherit;
+      transition: all 280ms var(--ease-cinematic);
+    }
+    .nav-cta-pill:hover {
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+      color: #ffffff;
+    }
+    .header-wrap.is-scrolled .nav-cta-pill {
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+      color: #ffffff;
+    }
+    .header-wrap.is-scrolled .nav-cta-pill:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid currentColor;
+      color: inherit;
+      min-height: 40px;
+      padding: 0 var(--space-md);
+      cursor: pointer;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Cinematic Buttons with Directional Curtain Fill */
+    .btn {
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      font-family: var(--font-label);
+      font-weight: 400;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      padding: 0 var(--space-lg);
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid var(--outline);
+      transition: color 340ms var(--ease-cinematic), border-color 340ms var(--ease-cinematic), transform 220ms var(--ease-cinematic);
+    }
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 380ms var(--ease-cinematic);
+    }
+    .btn:hover::before {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn-primary::before { background-color: var(--crimson); }
+    .btn-primary:hover { border-color: var(--crimson); color: #ffffff; }
+
+    .btn-crimson {
+      background-color: var(--crimson);
+      color: #ffffff;
+      border-color: var(--crimson);
+    }
+    .btn-crimson::before { background-color: #ffffff; }
+    .btn-crimson:hover { color: var(--noir-surface); border-color: #ffffff; }
+
+    .btn-ghost-light {
+      background-color: rgba(18, 16, 16, 0.35);
+      backdrop-filter: blur(6px);
+      color: var(--noir-ink);
+      border-color: rgba(247, 244, 239, 0.55);
+    }
+    .btn-ghost-light::before { background-color: var(--noir-ink); }
+    .btn-ghost-light:hover { color: var(--noir-surface); border-color: var(--noir-ink); }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--on-surface);
+    }
+    .btn-secondary::before { background-color: var(--primary); }
+    .btn-secondary:hover { color: var(--on-primary); }
+
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* =====================================================================
+       1. FULL-BLEED CINEMATIC KEN-BURNS + PARALLAX HERO STAGE
+       ===================================================================== */
+    .cinema-hero {
+      position: relative;
+      min-height: 94vh;
+      width: 100%;
+      overflow: hidden;
+      background-color: var(--noir-surface);
+      color: var(--noir-ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-top: 120px;
+      padding-bottom: var(--space-2xl);
+    }
+    .cinema-hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .cinema-hero-media img {
+      width: 100%;
+      height: 108%;
+      object-fit: cover;
+      object-position: 58% 42%;
+      filter: contrast(1.04) saturate(1.03);
+      transform: scale(1.08);
+      animation: kenBurnsHero 22s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+    @keyframes kenBurnsHero {
+      0% { transform: scale(1.03) translate3d(0, 0, 0); }
+      100% { transform: scale(1.11) translate3d(-1.2%, -1%, 0); }
+    }
+    /* Rich multi-stop editorial vignette so sunlit chandelier & chalkboard stay luminous on the right while typography pops cleanly on the left */
+    .cinema-hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(102deg, rgba(14, 12, 12, 0.88) 0%, rgba(18, 15, 15, 0.68) 46%, rgba(18, 15, 15, 0.24) 82%, rgba(18, 15, 15, 0.42) 100%),
+        linear-gradient(180deg, rgba(12, 10, 10, 0.58) 0%, rgba(12, 10, 10, 0.08) 32%, rgba(12, 10, 10, 0.82) 100%);
+    }
+    .cinema-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1220px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--space-xl);
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: var(--space-2xl);
+      align-items: end;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      color: #e8b0b3;
+      margin-bottom: var(--space-md);
+    }
+    .hero-eyebrow-line {
+      width: 36px;
+      height: 1px;
+      background-color: var(--crimson-bright);
+    }
+    .cinema-hero .display {
+      color: var(--noir-ink);
+      text-shadow: 0 12px 36px rgba(0, 0, 0, 0.38);
+    }
+    .cinema-hero .display em {
+      color: #e69ca0;
+    }
+    .cinema-hero .lede {
+      color: rgba(247, 244, 239, 0.88);
+      margin-top: var(--space-lg);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+    }
+
+    /* Floating Glassmorphic Studio Callout Card in Hero */
+    .hero-atelier-card {
+      background: rgba(18, 16, 16, 0.62);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(247, 244, 239, 0.2);
+      border-top: 2px solid var(--crimson-bright);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .hero-metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+      border-top: 1px solid rgba(247, 244, 239, 0.16);
+      padding-top: var(--space-md);
+    }
+    .hero-stat-num {
+      font-family: var(--font-headline);
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem);
+      line-height: 1.05;
+      color: #ffffff;
+    }
+    .hero-stat-lbl {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--noir-muted);
+      margin-top: 4px;
+    }
+    .scroll-cue {
+      position: relative;
+      z-index: 2;
+      max-width: 1220px;
+      width: 100%;
+      margin: var(--space-xl) auto 0;
+      padding-inline: var(--space-xl);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: rgba(247, 244, 239, 0.68);
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    .scroll-cue-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .scroll-pulse-line {
+      width: 44px;
+      height: 1px;
+      background: rgba(247, 244, 239, 0.35);
+      position: relative;
+      overflow: hidden;
+    }
+    .scroll-pulse-line::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -40%;
+      width: 40%;
+      height: 100%;
+      background-color: var(--crimson-bright);
+      animation: pulseSlide 2.2s infinite ease-in-out;
+    }
+    @keyframes pulseSlide {
+      0% { left: -40%; }
+      100% { left: 100%; }
+    }
+
+    /* =====================================================================
+       2. INFINITE EDITORIAL TICKER MARQUEE
+       ===================================================================== */
+    .atelier-marquee {
+      background-color: var(--noir-surface);
+      color: var(--noir-ink);
+      border-top: 1px solid rgba(247, 244, 239, 0.14);
+      border-bottom: 2px solid var(--crimson);
+      padding-block: 0.9rem;
+      overflow: hidden;
+      display: flex;
+      user-select: none;
+    }
+    .marquee-track {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      white-space: nowrap;
+      animation: marqueeScroll 34s linear infinite;
+      padding-right: 2.5rem;
+    }
+    .atelier-marquee:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    .marquee-item {
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.26em;
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5rem;
+    }
+    .marquee-diamond {
+      color: var(--crimson-bright);
+      font-size: 0.9rem;
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    /* Sections */
+    .editorial-section {
+      padding-block: var(--space-3xl);
+      border-top: var(--rule-stone);
+    }
+    .editorial-section:first-of-type { border-top: none; }
+    .ruled-top { border-top: var(--rule-ink); padding-top: var(--space-md); }
+
+    .section-header-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: var(--space-xl);
+      align-items: end;
+      margin-bottom: var(--space-2xl);
+    }
+
+    /* Heritage & Framed Crest */
+    .heritage-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+    .heritage-crest-plate {
+      margin: 0 0 var(--space-lg) 0;
+      border: var(--rule-ink);
+      background-color: #c7b6ac;
+      padding: var(--space-sm);
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(17, 17, 17, 0.08);
+      transition: transform 500ms var(--ease-cinematic), box-shadow 500ms var(--ease-cinematic);
+    }
+    .heritage-crest-plate:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 52px rgba(136, 54, 57, 0.15);
+    }
+    .heritage-crest-plate img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 700ms var(--ease-cinematic);
+    }
+    .heritage-crest-plate:hover img {
+      transform: scale(1.025);
+    }
+    .heritage-crest-caption {
+      margin-top: var(--space-xs);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      color: var(--on-surface);
+      padding-inline: 2px;
+    }
+    .philosophy-quote {
+      border-top: 2px solid var(--crimson);
+      border-bottom: var(--rule-stone);
+      padding-block: var(--space-lg);
+      margin-top: var(--space-xl);
+      position: relative;
+    }
+    .philosophy-quote blockquote {
+      font-family: var(--font-headline);
+      font-style: italic;
+      font-size: clamp(1.5rem, 1.2rem + 0.9vw, 2rem);
+      line-height: 1.3;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+    .heritage-table { width: 100%; border-collapse: collapse; }
+    .heritage-table th, .heritage-table td {
+      text-align: left;
+      padding: var(--space-sm) 0;
+      border-bottom: var(--rule-stone);
+      vertical-align: top;
+    }
+    .heritage-table th {
+      width: 38%;
+      color: var(--secondary);
+      padding-right: var(--space-md);
+    }
+    .heritage-table tr:first-child th,
+    .heritage-table tr:first-child td { border-top: var(--rule-ink); }
+
+    /* Services — Interactive Editorial Cards with Hover Depth */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-xl);
+      border-bottom: var(--rule-stone);
+      padding-bottom: var(--space-md);
+    }
+    .filter-btn {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      background: transparent;
+      color: var(--on-surface-variant);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      cursor: pointer;
+      transition: all 240ms var(--ease-cinematic);
+    }
+    .filter-btn:hover { color: var(--on-surface); border-color: var(--outline); }
+    .filter-btn[aria-pressed="true"] {
+      color: #ffffff;
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr));
+      gap: var(--space-xl);
+    }
+    .service-item {
+      background-color: #ffffff;
+      border: var(--rule-stone);
+      border-top: 2px solid var(--outline);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-md);
+      transition: transform 380ms var(--ease-cinematic), box-shadow 380ms var(--ease-cinematic), border-top-color 380ms var(--ease-cinematic);
+    }
+    .service-item:hover {
+      transform: translateY(-6px);
+      border-top-color: var(--crimson);
+      box-shadow: 0 20px 44px rgba(17, 17, 17, 0.07);
+    }
+    .service-item.is-hidden { display: none; }
+    .service-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      color: var(--crimson);
+    }
+    .service-capabilities {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: var(--rule-stone);
+    }
+    .service-capabilities li {
+      padding-block: 0.35rem;
+      border-bottom: var(--rule-stone);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+    .service-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding-top: var(--space-xs);
+    }
+    .link-action {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      background: transparent;
+      border: none;
+      padding: var(--space-xs) 0;
+      min-height: 40px;
+      color: var(--on-surface);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      text-decoration: underline;
+      text-underline-offset: 5px;
+      text-decoration-thickness: 1px;
+      transition: color var(--dur-micro) var(--ease-cinematic), transform var(--dur-micro) var(--ease-cinematic);
+    }
+    .link-action:hover { color: var(--crimson); transform: translateX(3px); }
+
+    /* =====================================================================
+       3. FULL-BLEED CINEMATIC NOIR INTERLUDE: TEAM & BRIARCREST PORTRAIT
+       ===================================================================== */
+    .noir-band {
+      background-color: var(--noir-surface);
+      color: var(--noir-ink);
+      padding-block: var(--space-3xl);
+      border-top: 2px solid var(--crimson);
+      border-bottom: 2px solid var(--crimson);
+      position: relative;
+    }
+    .noir-band .body-copy { color: var(--noir-muted); }
+    .noir-band .kicker { color: #e29ca0; }
+    .noir-band h2 em { color: #e29ca0; }
+    .team-showcase-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+    .team-portrait-figure {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .team-portrait-frame {
+      background-color: #0a0909;
+      border: 1px solid rgba(247, 244, 239, 0.22);
+      overflow: hidden;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55);
+    }
+    .team-portrait-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 900ms var(--ease-cinematic);
+    }
+    .team-portrait-frame:hover img {
+      transform: scale(1.03);
+    }
+    .team-portrait-figure figcaption {
+      font-size: 0.9375rem;
+      color: var(--noir-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-top: var(--space-xs);
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+    .stylist-entry {
+      background-color: var(--noir-elevated);
+      border: 1px solid rgba(247, 244, 239, 0.12);
+      border-top: 2px solid var(--crimson-bright);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      transition: transform 360ms var(--ease-cinematic), border-color 360ms var(--ease-cinematic);
+    }
+    .stylist-entry:hover {
+      transform: translateY(-5px);
+      border-color: rgba(230, 156, 160, 0.45);
+    }
+    .stylist-monogram {
+      width: 48px;
+      height: 48px;
+      background-color: rgba(136, 54, 57, 0.2);
+      border: 1px solid var(--crimson-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-headline);
+      font-size: 1.1875rem;
+      font-style: italic;
+      color: #f0b6b9;
+      margin-bottom: 4px;
+    }
+    .noir-band .link-action { color: var(--noir-ink); }
+    .noir-band .link-action:hover { color: #f0b6b9; }
+
+    .specialty-band {
+      margin-top: var(--space-2xl);
+      border-top: 1px solid rgba(247, 244, 239, 0.16);
+      padding-top: var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 0.45fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .specialty-tags { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-md); }
+    .atelier-tag {
+      color: var(--noir-ink);
+      border: 1px solid rgba(247, 244, 239, 0.2);
+      padding: 0.3rem 0.7rem;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    /* Partners */
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-xl);
+    }
+    .partner-col {
+      border-top: 2px solid var(--outline);
+      padding-top: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      transition: border-color 300ms var(--ease-cinematic);
+    }
+    .partner-col:hover { border-top-color: var(--crimson); }
+    .partner-name {
+      font-family: var(--font-headline);
+      font-size: clamp(1.65rem, 1.3rem + 0.9vw, 2.2rem);
+      font-weight: 400;
+      margin: 0;
+    }
+
+    /* Booking Studio */
+    .booking-studio {
+      background-color: var(--surface-container-low);
+      border: var(--rule-stone);
+      border-top: 3px solid var(--crimson);
+      box-shadow: 0 24px 60px rgba(17, 17, 17, 0.06);
+      padding: var(--space-xl);
+    }
+    .booking-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: var(--space-lg);
+      padding-bottom: var(--space-lg);
+      border-bottom: var(--rule-stone);
+      margin-bottom: var(--space-xl);
+    }
+    .booking-workbench {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+    .booking-step { margin-bottom: var(--space-xl); }
+    .booking-step:last-child { margin-bottom: 0; }
+    .step-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-md);
+      border-bottom: var(--rule-ink);
+      padding-bottom: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .field-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+      align-items: end;
+    }
+    .field-group { display: flex; flex-direction: column; gap: var(--space-xs); }
+    .field-group.full-span { grid-column: 1 / -1; }
+    .atelier-input, .atelier-select, .atelier-textarea {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      color: var(--on-surface);
+      background: transparent;
+      border: none;
+      border-bottom: var(--rule-ink);
+      border-radius: 0;
+      padding: var(--space-sm) 0;
+      min-height: 44px;
+      width: 100%;
+      transition: border-color 200ms ease, background-color 200ms ease;
+    }
+    .atelier-select { padding-right: var(--space-lg); cursor: pointer; }
+    .atelier-textarea { resize: vertical; min-height: 76px; }
+    .atelier-input:focus, .atelier-select:focus, .atelier-textarea:focus {
+      outline: none;
+      border-bottom-color: var(--crimson);
+      background-color: var(--background);
+    }
+
+    .week-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+    .day-strip {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: var(--space-xs);
+      margin-bottom: var(--space-lg);
+    }
+    .day-btn {
+      font-family: var(--font-body);
+      background-color: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-xs);
+      min-height: 66px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      transition: all 200ms var(--ease-cinematic);
+    }
+    .day-btn:hover:not(:disabled) { border-color: var(--outline); transform: translateY(-2px); }
+    .day-btn.selected { background-color: var(--crimson); color: #ffffff; border-color: var(--crimson); }
+    .day-btn:disabled { background-color: var(--surface-container); color: var(--on-surface-variant); opacity: 0.55; cursor: not-allowed; }
+    .day-name { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.14em; }
+    .day-date { font-family: var(--font-headline); font-size: 1.125rem; }
+    .day-status { font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.08em; }
+
+    .slot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+      gap: var(--space-sm);
+    }
+    .slot-btn {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: 0.12em;
+      background-color: var(--background);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+      transition: all 180ms var(--ease-cinematic);
+    }
+    .slot-btn:hover { border-color: var(--outline); transform: translateY(-1px); }
+    .slot-btn.selected { background-color: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+
+    .summary-plate {
+      background-color: #ffffff;
+      border: var(--rule-ink);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      box-shadow: 0 14px 36px rgba(17, 17, 17, 0.05);
+    }
+    .summary-rows { border-top: var(--rule-stone); margin: 0; }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      padding-block: var(--space-sm);
+      border-bottom: var(--rule-stone);
+    }
+    .summary-row dt { color: var(--secondary); }
+    .summary-row dd { margin: 0; text-align: right; }
+    .status-banner {
+      padding: var(--space-sm) var(--space-md);
+      border-left: 2px solid var(--outline);
+      background-color: var(--surface-container-low);
+      font-size: 0.9375rem;
+    }
+    .status-banner.is-error { border-left-color: var(--error); color: var(--error); }
+    .status-banner.is-success { border-left-color: var(--positive); color: var(--positive); }
+    .saved-bookings-list {
+      border-top: var(--rule-ink);
+      padding-top: var(--space-md);
+      margin-top: var(--space-sm);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .saved-booking-item {
+      border-bottom: var(--rule-stone);
+      padding-bottom: var(--space-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+
+    /* Reviews with Cross-Fade Transition */
+    .praise-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+    .rating-plate { border-top: var(--rule-ink); padding-top: var(--space-md); }
+    .praise-themes {
+      list-style: none;
+      padding: 0;
+      margin: var(--space-lg) 0 0 0;
+      border-top: var(--rule-ink);
+    }
+    .praise-themes li {
+      padding-block: var(--space-sm);
+      border-bottom: var(--rule-stone);
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: var(--space-sm);
+      align-items: baseline;
+    }
+    .review-carousel-box {
+      background-color: #ffffff;
+      border: var(--rule-stone);
+      border-top: 3px solid var(--crimson);
+      padding: var(--space-xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      box-shadow: 0 18px 44px rgba(17, 17, 17, 0.05);
+    }
+    .review-stage {
+      transition: opacity 260ms ease, transform 260ms var(--ease-cinematic);
+    }
+    .review-stage.is-fading {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    .review-quote {
+      font-family: var(--font-headline);
+      font-size: clamp(1.3rem, 1.08rem + 0.65vw, 1.7rem);
+      line-height: 1.45;
+      margin: 0 0 var(--space-md) 0;
+      color: var(--on-surface);
+    }
+    .review-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      border-top: var(--rule-stone);
+      padding-top: var(--space-md);
+    }
+
+    /* Location & Hours */
+    .location-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+    .map-figure { margin: 0; }
+    .map-svg-wrap {
+      background-color: var(--surface-container-low);
+      border: var(--rule-stone);
+      padding: var(--space-md);
+      min-height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hours-table { width: 100%; border-collapse: collapse; margin-top: var(--space-md); }
+    .hours-table th, .hours-table td {
+      padding: var(--space-sm) 0;
+      border-bottom: var(--rule-stone);
+      text-align: left;
+    }
+    .hours-table th { font-weight: 400; color: var(--on-surface); }
+    .hours-table td { text-align: right; font-variant-numeric: tabular-nums; color: var(--on-surface-variant); }
+    .hours-table tr.is-today th, .hours-table tr.is-today td {
+      color: var(--crimson);
+      font-weight: 600;
+      border-bottom-color: var(--crimson);
+    }
+
+    /* Floating Quick-Book Pill on Scroll */
+    .floating-book-fab {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 180;
+      background-color: var(--crimson);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.8rem 1.35rem;
+      box-shadow: 0 14px 34px rgba(136, 54, 57, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      opacity: 0;
+      transform: translateY(20px);
+      pointer-events: none;
+      transition: opacity 320ms var(--ease-cinematic), transform 320ms var(--ease-cinematic), background-color 220ms ease;
+    }
+    .floating-book-fab.is-shown {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .floating-book-fab:hover {
+      background-color: var(--noir-surface);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--noir-surface);
+      color: var(--noir-ink);
+      border-top: 2px solid var(--crimson);
+      padding-block: var(--space-2xl);
+      margin-top: var(--space-2xl);
+    }
+    .site-footer-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding-inline: var(--space-xl);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-lg);
+    }
+
+    /* Staggered Cinematic Scroll Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity var(--dur-long) var(--ease-cinematic), transform var(--dur-long) var(--ease-cinematic);
+      will-change: opacity, transform;
+    }
+    .reveal-item.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 960px) {
+      .cinema-hero-content, .heritage-grid, .section-header-grid,
+      .team-showcase-layout, .booking-workbench, .praise-layout,
+      .location-grid, .specialty-band, .partner-grid {
+        grid-template-columns: 1fr;
+      }
+      .cinema-hero { min-height: 88vh; padding-top: 110px; }
+      .day-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 760px) {
+      .page-shell, .site-header, .cinema-hero-content, .scroll-cue, .site-footer-inner {
+        padding-inline: var(--space-md);
+      }
+      .site-header { flex-wrap: wrap; }
+      .mobile-menu-toggle { display: inline-flex; }
+      .nav-row {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+        padding: var(--space-md);
+        margin-top: var(--space-xs);
+        background-color: rgba(18, 16, 16, 0.96);
+        color: var(--noir-ink);
+        border: 1px solid rgba(247, 244, 239, 0.16);
+      }
+      .header-wrap.is-scrolled .nav-row {
+        background-color: var(--background);
+        color: var(--on-surface);
+        border: var(--rule-stone);
+      }
+      .nav-row.is-open { display: flex; }
+      .nav-link { width: 100%; padding-block: var(--space-sm); }
+      .booking-studio, .review-carousel-box { padding: var(--space-md); }
+      .field-grid, .team-grid, .hero-metrics-strip { grid-template-columns: 1fr; }
+      .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .floating-book-fab { right: 16px; bottom: 16px; padding: 0.7rem 1.1rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .cinema-curtain { display: none !important; }
+      .reveal-item { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Subtle Film Grain Texture -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Cinematic Opening Curtain -->
+  <div class="cinema-curtain" id="cinema-curtain" aria-hidden="true">
+    <div class="curtain-crest">Steele <em>Hair Salon</em></div>
+    <div class="curtain-sub">Hershey, PA · Est. July 2007 · The Next Level</div>
+    <div class="curtain-line"></div>
+  </div>
+
+  <!-- Fixed Adaptive Glassmorphic Header -->
+  <div class="header-wrap" id="header-wrap">
+    <header class="site-header">
+      <a href="#top" class="brand-mark">
+        <span class="brand-wordmark">Steele Hair Salon</span>
+        <span class="label brand-sub">15 Briarcrest Sq · The Next Level</span>
+      </a>
+
+      <button type="button" class="mobile-menu-toggle label" id="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav()">
+        <span>Menu</span>
+        <i data-lucide="menu" style="width:15px;height:15px;"></i>
+      </button>
+
+      <nav class="nav-row" id="primary-nav" aria-label="Primary salon navigation">
+        <a href="#heritage" class="nav-link" data-section="heritage" onclick="closeMobileNav()">Heritage</a>
+        <a href="#services" class="nav-link" data-section="services" onclick="closeMobileNav()">Services</a>
+        <a href="#team" class="nav-link" data-section="team" onclick="closeMobileNav()">Team</a>
+        <a href="#partners" class="nav-link" data-section="partners" onclick="closeMobileNav()">Partners</a>
+        <a href="#visit" class="nav-link" data-section="visit" onclick="closeMobileNav()">Hours &amp; Map</a>
+        <a href="#booking" class="nav-cta-pill" onclick="closeMobileNav()">Book Chair</a>
+      </nav>
+    </header>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- 1. Full-Bleed Cinematic Hero Stage with Ken Burns & Parallax -->
+  <section class="cinema-hero" aria-label="Steele Hair Salon Hero">
+    <div class="cinema-hero-media">
+      <img
+        id="hero-parallax-img"
+        src="assets/steele-interior-hero.webp"
+        alt="Sunlit interior of Steele Hair Salon at 15 Briarcrest Square featuring white walls, natural wood trim, a polished chrome chandelier, round suspended mirror, and crimson-framed Steele Hair Salon The Next Level chalkboard"
+        width="1600"
+        height="1066"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </div>
+    <div class="cinema-hero-scrim" aria-hidden="true"></div>
+
+    <div class="cinema-hero-content">
+      <div>
+        <div class="hero-eyebrow label">
+          <span class="hero-eyebrow-line"></span>
+          <span>Hershey, Pennsylvania · Family-Owned Since 2007</span>
+        </div>
+        <h1 class="display">
+          Precision craft,<br><em>tailored</em> to Hershey.
+        </h1>
+        <p class="lede">
+          Over seventeen years at Briarcrest Square and fifty years of combined studio leadership from brothers Jonah and Elisha—elevated from first consultation to restorative finish.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-crimson">
+            <span>Book via MINDBODY</span>
+            <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+          </a>
+          <a href="#services" class="btn btn-ghost-light">Explore 6 Disciplines</a>
+        </div>
+      </div>
+
+      <aside class="hero-atelier-card" aria-label="Salon Heritage Highlights">
+        <div>
+          <span class="label" style="color:#e8b0b3;">Suite 15 · Briarcrest Square</span>
+          <h2 class="subhead" style="color:#ffffff;margin-top:4px;">Unhurried Consultations &amp; Master Color</h2>
+          <p style="margin:6px 0 0;font-size:0.92rem;color:var(--noir-muted);">
+            Open Tuesday &amp; Thursday evenings until 7:00 PM. Formulated exclusively with Kevin Murphy, Aveda, and Wella.
+          </p>
+        </div>
+        <div class="hero-metrics-strip">
+          <div>
+            <div class="hero-stat-num tabular" data-count="17" data-suffix="+ Yrs">17+ Yrs</div>
+            <div class="hero-stat-lbl">Est. July 2007</div>
+          </div>
+          <div>
+            <div class="hero-stat-num tabular" data-count="50" data-suffix="+ Yrs">50+ Yrs</div>
+            <div class="hero-stat-lbl">Jonah &amp; Elisha</div>
+          </div>
+          <div>
+            <div class="hero-stat-num tabular">4.2 ★</div>
+            <div class="hero-stat-lbl">Hershey Reputation</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <div class="scroll-cue-indicator">
+        <span class="scroll-pulse-line"></span>
+        <span>Scroll to Enter Studio</span>
+      </div>
+      <span class="tabular">(717) 520-1505</span>
+    </div>
+  </section>
+
+  <!-- Cinematic Infinite Editorial Marquee -->
+  <div class="atelier-marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">Steele Hair Salon · Est. July 2007 <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">15 Briarcrest Square · Hershey, PA <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Precision Cuts &amp; Dimensional Balayage <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Kevin Murphy · Aveda · Wella <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Traditional Barbering &amp; Straight Razor Shaves <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Hair Extensions &amp; Event Styling <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Steele Hair Salon · Est. July 2007 <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">15 Briarcrest Square · Hershey, PA <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Precision Cuts &amp; Dimensional Balayage <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Kevin Murphy · Aveda · Wella <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Traditional Barbering &amp; Straight Razor Shaves <span class="marquee-diamond">✦</span></span>
+      <span class="marquee-item">Hair Extensions &amp; Event Styling <span class="marquee-diamond">✦</span></span>
+    </div>
+  </div>
+
+  <main>
+    <!-- 2. Brand Heritage & Co-Owner Philosophy -->
+    <div class="page-shell">
+      <section id="heritage" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Heritage &amp; Stewardship</p>
+            <h2 class="section-title">Brothers Jonah and Elisha built a <em>comforting</em> studio culture.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Since opening in July 2007, Steele Hair Salon has stood for attentive consultations, integrity behind the chair, and a relaxed family-owned environment where clients feel genuinely known—never rushed.
+          </p>
+        </div>
+
+        <div class="heritage-grid">
+          <div class="ruled-top reveal-item">
+            <h3 class="subhead">Confidence, Stability, and Personal Attention</h3>
+            <p class="body-copy" style="margin-top:var(--space-md);">
+              Jonah and Elisha lead a coordinated team of licensed stylists, barbers, junior assistants, and front-desk hosts. Rather than one-size-fits-all templates, every appointment begins by listening to how much change feels comfortable and how your hair should behave weeks beyond the salon visit.
+            </p>
+
+            <div class="philosophy-quote">
+              <blockquote>“Teamwork makes the Dream work.”</blockquote>
+              <span class="label" style="color:var(--secondary);">Founding Studio Motto · Jonah &amp; Elisha, Co-Owners</span>
+            </div>
+          </div>
+
+          <div class="reveal-item">
+            <figure class="heritage-crest-plate">
+              <img
+                src="assets/steele-heritage-card.webp"
+                alt="Steele Hair Salon heritage crest featuring crimson script lettering, crown emblem, The Next Level banner, and Hershey phone 520.1505"
+                width="689"
+                height="446"
+                loading="lazy"
+                decoding="async"
+              >
+              <figcaption class="heritage-crest-caption">
+                <span class="label">Founding Salon Crest · Est. July 2007</span>
+                <span class="label tabular" style="color:var(--crimson);">(717) 520-1505</span>
+              </figcaption>
+            </figure>
+
+            <table class="heritage-table" aria-label="Steele Hair Salon operational snapshot">
+              <tbody>
+                <tr><th class="label" scope="row">Business Name</th><td>Steele Hair Salon</td></tr>
+                <tr><th class="label" scope="row">Co-Owners</th><td>Jonah &amp; Elisha (Brothers · 50+ yrs combined)</td></tr>
+                <tr><th class="label" scope="row">Address</th><td>15 Briarcrest Sq, Hershey, PA 17033</td></tr>
+                <tr><th class="label" scope="row">Telephone</th><td class="tabular"><a href="tel:+17175201505" style="color:inherit;text-decoration:none;">(717) 520-1505</a></td></tr>
+                <tr><th class="label" scope="row">Booking System</th><td>MINDBODY Salon Management &amp; Scheduling</td></tr>
+                <tr><th class="label" scope="row">Partner Lines</th><td>Kevin Murphy · Aveda · Wella</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Service Directory -->
+      <section id="services" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Complete Service Menu</p>
+            <h2 class="section-title">Six core disciplines, <em>crafted</em> behind the chair.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Filter by discipline below and select any service to pre-load your MINDBODY appointment request. Pricing is tiered by stylist experience and confirmed during booking.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter services by discipline">
+          <button type="button" class="filter-btn" data-cat="all" aria-pressed="true" onclick="filterServices('all', this)">All Disciplines (6)</button>
+          <button type="button" class="filter-btn" data-cat="cutting" aria-pressed="false" onclick="filterServices('cutting', this)">Cutting &amp; Styling</button>
+          <button type="button" class="filter-btn" data-cat="color" aria-pressed="false" onclick="filterServices('color', this)">Color &amp; Chemical</button>
+          <button type="button" class="filter-btn" data-cat="extensions" aria-pressed="false" onclick="filterServices('extensions', this)">Extensions</button>
+          <button type="button" class="filter-btn" data-cat="barbering" aria-pressed="false" onclick="filterServices('barbering', this)">Barbering</button>
+          <button type="button" class="filter-btn" data-cat="aesthetics" aria-pressed="false" onclick="filterServices('aesthetics', this)">Aesthetics &amp; Retail</button>
+        </div>
+
+        <div class="service-grid" id="service-grid">
+          <article class="service-item reveal-item" data-category="cutting">
+            <div>
+              <div class="service-meta-row">
+                <span class="label">01 · Cutting &amp; Styling</span>
+                <span class="label tabular">45–75 MIN</span>
+              </div>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Precision Cuts, Blowouts &amp; Events</h3>
+              <p class="body-copy" style="margin-top:var(--space-sm);font-size:0.95rem;">
+                Tailored haircuts that preserve natural length and character, or crisp structural transformations paired with restorative wash and scalp massage.
+              </p>
+              <ul class="service-capabilities" style="margin-top:var(--space-md);">
+                <li>Women’s, men’s &amp; children’s precision cuts</li>
+                <li>Signature blowouts &amp; restorative scalp massage</li>
+                <li>Bridal, wedding &amp; milestone event styling</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <span class="label" style="color:var(--secondary);">Tiered by stylist · MINDBODY</span>
+              <button type="button" class="link-action" onclick="preselectBooking('cutting')">Book discipline →</button>
+            </div>
+          </article>
+
+          <article class="service-item reveal-item" data-category="color">
+            <div>
+              <div class="service-meta-row">
+                <span class="label">02 · Color &amp; Chemical</span>
+                <span class="label tabular">90–180 MIN</span>
+              </div>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Dimensional Color &amp; Balayage</h3>
+              <p class="body-copy" style="margin-top:var(--space-sm);font-size:0.95rem;">
+                Bespoke blonde refreshes, hand-painted balayage, and multi-tonal formulations crafted with Wella and Kevin Murphy professional systems.
+              </p>
+              <ul class="service-capabilities" style="margin-top:var(--space-md);">
+                <li>Single-process color &amp; root maintenance</li>
+                <li>Dimensional foil highlights &amp; balayage</li>
+                <li>Color correction &amp; chemical texturizing</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <span class="label" style="color:var(--secondary);">Consultation-guided · MINDBODY</span>
+              <button type="button" class="link-action" onclick="preselectBooking('color')">Book discipline →</button>
+            </div>
+          </article>
+
+          <article class="service-item reveal-item" data-category="extensions">
+            <div>
+              <div class="service-meta-row">
+                <span class="label">03 · Extensions</span>
+                <span class="label tabular">90–150 MIN</span>
+              </div>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Extension Installation &amp; Blending</h3>
+              <p class="body-copy" style="margin-top:var(--space-sm);font-size:0.95rem;">
+                Seamless density and length additions tailored to natural texture, color-matched in studio and maintained on regular salon cycles.
+              </p>
+              <ul class="service-capabilities" style="margin-top:var(--space-md);">
+                <li>Custom shade &amp; length consultation</li>
+                <li>Professional hair extension installation</li>
+                <li>Seamless cut blending &amp; routine maintenance</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <span class="label" style="color:var(--secondary);">Consultation required · MINDBODY</span>
+              <button type="button" class="link-action" onclick="preselectBooking('extensions')">Book discipline →</button>
+            </div>
+          </article>
+
+          <article class="service-item reveal-item" data-category="barbering">
+            <div>
+              <div class="service-meta-row">
+                <span class="label">04 · Barbering &amp; Grooming</span>
+                <span class="label tabular">30–60 MIN</span>
+              </div>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Traditional Barbering &amp; Razor Work</h3>
+              <p class="body-copy" style="margin-top:var(--space-sm);font-size:0.95rem;">
+                Classic clipper and scissor tailoring paired with traditional hot towel service and meticulous straight-razor finishing.
+              </p>
+              <ul class="service-capabilities" style="margin-top:var(--space-md);">
+                <li>Traditional barbering cuts &amp; fades</li>
+                <li>Hot towel shaves</li>
+                <li>Straight razor detail work</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <span class="label" style="color:var(--secondary);">Live slots · MINDBODY</span>
+              <button type="button" class="link-action" onclick="preselectBooking('barbering')">Book discipline →</button>
+            </div>
+          </article>
+
+          <article class="service-item reveal-item" data-category="aesthetics">
+            <div>
+              <div class="service-meta-row">
+                <span class="label">05 · Aesthetic Services</span>
+                <span class="label tabular">30–75 MIN</span>
+              </div>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Threading, Lashes &amp; Makeup</h3>
+              <p class="body-copy" style="margin-top:var(--space-sm);font-size:0.95rem;">
+                High-precision facial grooming and occasion finishing performed in-studio alongside hair services for seamless event preparation.
+              </p>
+              <ul class="service-capabilities" style="margin-top:var(--space-md);">
+                <li>Facial hair threading</li>
+                <li>Eyelash extensions</li>
+                <li>Custom makeup application</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <span class="label" style="color:var(--secondary);">Add-on or standalone · MINDBODY</span>
+              <button type="button" class="link-action" onclick="preselectBooking('aesthetics')">Book discipline →</button>
+            </div>
+          </article>
+
+          <article class="service-item reveal-item" data-category="aesthetics">
+            <div>
+              <div class="service-meta-row">
+                <span class="label">06 · Studio Apothecary</span>
+                <span class="label tabular">15 MIN PICKUP</span>
+              </div>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Professional Home Care Curations</h3>
+              <p class="body-copy" style="margin-top:var(--space-sm);font-size:0.95rem;">
+                Prescriptive home-care regimens matching your in-salon color and texture work using Kevin Murphy, Aveda, and Wella formulations.
+              </p>
+              <ul class="service-capabilities" style="margin-top:var(--space-md);">
+                <li>Complimentary regimen matching at checkout</li>
+                <li>Color-safe &amp; botanical maintenance lines</li>
+                <li>Curated salon gift packages &amp; consultations</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <span class="label" style="color:var(--secondary);">In-studio retail · Briarcrest Sq</span>
+              <button type="button" class="link-action" onclick="preselectBooking('consultation')">Book consult →</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- 4. Full-Bleed Cinematic Noir Interlude: Team & Briarcrest Portrait -->
+    <section id="team" class="noir-band">
+      <div class="page-shell">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Stylists &amp; Leadership</p>
+            <h2 class="section-title">Led by family, <em>crafted</em> by specialists.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Meet the team at Briarcrest Square—led by brothers Jonah and Elisha alongside specialists across dimensional color, precision cutting, barbering, and restorative care.
+          </p>
+        </div>
+
+        <div class="team-showcase-layout">
+          <figure class="team-portrait-figure reveal-item">
+            <div class="team-portrait-frame">
+              <img
+                src="assets/steele-team-collage.webp"
+                alt="Steele Hair Salon team portrait outside Briarcrest Square in Hershey, PA featuring co-owners Jonah and Elisha, the salon stylists, and the crimson hanging exterior sign"
+                width="1024"
+                height="1023"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption>
+              <span class="label" style="color:#e8b0b3;">The Steele Team · Briarcrest Square</span>
+              Co-owners Jonah &amp; Elisha with the full Hershey styling, color, and guest care team.
+            </figcaption>
+          </figure>
+
+          <div class="team-grid">
+            <div class="stylist-entry reveal-item">
+              <div>
+                <div class="stylist-monogram" aria-hidden="true">J&amp;E</div>
+                <span class="label" style="color:#e8b0b3;">Co-Owners · Master Leadership</span>
+                <h3 class="subhead" style="margin-top:4px;">Jonah &amp; Elisha</h3>
+                <p class="body-copy" style="font-size:0.95rem;margin-top:8px;">
+                  Brothers and co-founders bringing 50+ years of combined salon management and styling experience, guiding Steele’s welcoming culture since July 2007.
+                </p>
+              </div>
+              <button type="button" class="link-action" onclick="chooseStylist('Jonah · Co-Owner')">Select Jonah for booking →</button>
+            </div>
+
+            <div class="stylist-entry reveal-item">
+              <div>
+                <div class="stylist-monogram" aria-hidden="true">S</div>
+                <span class="label" style="color:#e8b0b3;">Color Specialist</span>
+                <h3 class="subhead" style="margin-top:4px;">Staci</h3>
+                <p class="body-copy" style="font-size:0.95rem;margin-top:8px;">
+                  Recognized by clients for expert color artistry—particularly refreshing dimensional blonde tones and designing thoughtful new color looks.
+                </p>
+              </div>
+              <button type="button" class="link-action" onclick="chooseStylist('Staci · Color Specialist')">Select Staci for booking →</button>
+            </div>
+
+            <div class="stylist-entry reveal-item">
+              <div>
+                <div class="stylist-monogram" aria-hidden="true">M</div>
+                <span class="label" style="color:#e8b0b3;">Cutting &amp; Styling</span>
+                <h3 class="subhead" style="margin-top:4px;">Mariah</h3>
+                <p class="body-copy" style="font-size:0.95rem;margin-top:8px;">
+                  Known for polished haircuts grounded in current styling techniques, paired with a warm, reassuring consultation style.
+                </p>
+              </div>
+              <button type="button" class="link-action" onclick="chooseStylist('Mariah · Cutting & Styling')">Select Mariah for booking →</button>
+            </div>
+
+            <div class="stylist-entry reveal-item">
+              <div>
+                <div class="stylist-monogram" aria-hidden="true">E</div>
+                <span class="label" style="color:#e8b0b3;">Wash &amp; Restorative Care</span>
+                <h3 class="subhead" style="margin-top:4px;">Emma</h3>
+                <p class="body-copy" style="font-size:0.95rem;margin-top:8px;">
+                  Elevates routine visits with a restorative shampoo ritual and soothing scalp massage—turning an everyday appointment into a quiet pause.
+                </p>
+              </div>
+              <button type="button" class="link-action" onclick="chooseStylist('Emma · Restorative Care')">Select Emma for booking →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="specialty-band">
+          <div>
+            <span class="label" style="color:#e8b0b3;">Cross-Studio Technical Standards</span>
+            <p class="body-copy" style="margin-top:var(--space-xs);font-size:0.9375rem;">
+              Licensed stylists, barbers, and mentored junior assistants trained in specialized techniques across hair, razor work, and aesthetics.
+            </p>
+          </div>
+          <div class="specialty-tags">
+            <span class="label atelier-tag">Balayage &amp; Foils</span>
+            <span class="label atelier-tag">Hair Extensions</span>
+            <span class="label atelier-tag">Straight Razor Shaves</span>
+            <span class="label atelier-tag">Facial Threading</span>
+            <span class="label atelier-tag">Bridal &amp; Event Hair</span>
+            <span class="label atelier-tag">Eyelash Extensions</span>
+            <span class="label atelier-tag">Junior Mentorship</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-shell">
+      <!-- 5. Luxury Product Partnerships -->
+      <section id="partners" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Curated Professional Lines</p>
+            <h2 class="section-title">Three trusted houses in <em>every</em> formulation.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Steele Hair Salon pairs technical precision with three premier salon-grade partner brands—available both behind the chair and for home care.
+          </p>
+        </div>
+
+        <div class="partner-grid">
+          <div class="partner-col reveal-item">
+            <span class="label" style="color:var(--crimson);">Editorial Styling &amp; Care</span>
+            <h3 class="partner-name">Kevin Murphy</h3>
+            <p class="body-copy" style="font-size:0.95rem;">
+              Weightless, skincare-inspired hair formulations engineered for texture, volume, and runway-grade hold without heavy residue.
+            </p>
+          </div>
+          <div class="partner-col reveal-item">
+            <span class="label" style="color:var(--crimson);">Botanical Wellness</span>
+            <h3 class="partner-name">Aveda</h3>
+            <p class="body-copy" style="font-size:0.95rem;">
+              Plant-derived hair care and aromatic scalp rituals that align with Steele’s restorative, unhurried studio atmosphere.
+            </p>
+          </div>
+          <div class="partner-col reveal-item">
+            <span class="label" style="color:var(--crimson);">Precision Color Science</span>
+            <h3 class="partner-name">Wella</h3>
+            <p class="body-copy" style="font-size:0.95rem;">
+              Industry-benchmark color chemistry delivering luminous blondes, rich dimensional brunettes, and reliable tonal longevity.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Interactive MINDBODY Booking Workbench -->
+      <section id="booking" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Online Scheduling · MINDBODY Ready</p>
+            <h2 class="section-title">Book 24/7 without <em>phone</em> friction.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Reserve your Briarcrest Square chair anytime. Tuesday and Thursday evening hours run until 7:00 PM.
+          </p>
+        </div>
+
+        <!--
+          =====================================================================
+          MINDBODY LIVE WIDGET INTEGRATION POINT
+          To switch from this interactive local scheduler to Steele's live
+          MINDBODY Branded Web Widget, replace the .booking-studio div below
+          with your HealCode script & widget tag:
+            <script src="https://widgets.mindbodyonline.com/javascripts/healcode.js" type="text/javascript"></script>
+            <healcode-widget data-type="appointments" data-widget-partner="object" data-widget-id="YOUR_WIDGET_ID" data-widget-version="0"></healcode-widget>
+          =====================================================================
+        -->
+        <div class="booking-studio reveal-item">
+          <div class="booking-header">
+            <div>
+              <span class="label" style="color:var(--crimson);">MINDBODY Studio Scheduler</span>
+              <h3 class="subhead" style="margin-top:var(--space-xs);">Reserve Your Briarcrest Square Chair</h3>
+            </div>
+            <span class="label" style="color:var(--positive);display:inline-flex;align-items:center;gap:var(--space-xs);">
+              <i data-lucide="calendar-check" style="width:14px;height:14px;"></i>
+              <span>Synced to Salon Hours (Tue–Sat)</span>
+            </span>
+          </div>
+
+          <div class="booking-workbench">
+            <div>
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="label">01 · Discipline, Treatment &amp; Stylist</span>
+                  <span class="label" style="color:var(--secondary);">Service Catalog</span>
+                </div>
+                <div class="field-grid">
+                  <div class="field-group">
+                    <label for="book-category" class="label">Service Discipline</label>
+                    <select id="book-category" class="atelier-select" onchange="onCategoryChange()">
+                      <option value="cutting">Cutting &amp; Styling</option>
+                      <option value="color">Color &amp; Chemical Work</option>
+                      <option value="extensions">Hair Extensions</option>
+                      <option value="barbering">Barbering &amp; Grooming</option>
+                      <option value="aesthetics">Aesthetic Services</option>
+                      <option value="consultation">Complimentary Consultation</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="book-treatment" class="label">Specific Treatment</label>
+                    <select id="book-treatment" class="atelier-select" onchange="onTreatmentChange()"></select>
+                  </div>
+                  <div class="field-group">
+                    <label for="book-stylist" class="label">Preferred Stylist</label>
+                    <select id="book-stylist" class="atelier-select" onchange="onStylistChange()">
+                      <option value="First Available Specialist">First Available Specialist</option>
+                      <option value="Jonah · Co-Owner">Jonah (Co-Owner · Master Styling)</option>
+                      <option value="Elisha · Co-Owner">Elisha (Co-Owner · Master Styling)</option>
+                      <option value="Staci · Color Specialist">Staci (Color &amp; Blonde Specialist)</option>
+                      <option value="Mariah · Cutting & Styling">Mariah (Cutting &amp; Contemporary Style)</option>
+                      <option value="Emma · Restorative Care">Emma (Shampoo Ritual &amp; Scalp Massage)</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="book-guest-type" class="label">Guest Profile</label>
+                    <select id="book-guest-type" class="atelier-select" onchange="updateSummary()">
+                      <option value="Returning Salon Guest">Returning Salon Guest</option>
+                      <option value="First-Time Guest (+15 min Consultation)">First-Time Guest (+15 min Consultation)</option>
+                      <option value="Wedding / Event Inquiry">Wedding or Milestone Event</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="label">02 · Select Day &amp; Open Chair Time</span>
+                  <span class="label" id="week-label" style="color:var(--secondary);">Dec 14 – Dec 20, 2026</span>
+                </div>
+                <div class="week-nav">
+                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:42px;" onclick="shiftWeek(-1)" id="prev-week-btn">
+                    <i data-lucide="chevron-left" style="width:14px;height:14px;"></i>
+                    <span>Current Week</span>
+                  </button>
+                  <span class="label" style="color:var(--on-surface-variant);">Mon &amp; Sun Closed · Tue/Thu Open til 7 PM</span>
+                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:42px;" onclick="shiftWeek(1)" id="next-week-btn">
+                    <span>Next Week</span>
+                    <i data-lucide="chevron-right" style="width:14px;height:14px;"></i>
+                  </button>
+                </div>
+                <div class="day-strip" id="day-strip" role="group" aria-label="Select appointment day"></div>
+                <div style="margin-top:var(--space-md);">
+                  <div class="label" id="slots-heading" style="color:var(--secondary);margin-bottom:var(--space-sm);">Available Times</div>
+                  <div class="slot-grid" id="slot-grid" role="group" aria-label="Available appointment times"></div>
+                </div>
+              </div>
+
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="label">03 · Guest Details &amp; Hair History</span>
+                  <span class="label" style="color:var(--secondary);">Client Profile</span>
+                </div>
+                <div class="field-grid">
+                  <div class="field-group">
+                    <label for="guest-name" class="label">Full Name</label>
+                    <input id="guest-name" type="text" class="atelier-input" placeholder="e.g. Claire Bennett" oninput="updateSummary()">
+                  </div>
+                  <div class="field-group">
+                    <label for="guest-contact" class="label">Mobile Phone or Email</label>
+                    <input id="guest-contact" type="text" class="atelier-input" placeholder="e.g. (717) 555-0148" oninput="updateSummary()">
+                  </div>
+                  <div class="field-group full-span">
+                    <label for="guest-notes" class="label">Consultation Notes (Length, Color History, Goals)</label>
+                    <textarea id="guest-notes" class="atelier-textarea" placeholder="Share current hair color, desired length preservation, or restorative scalp massage request…" oninput="updateSummary()"></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="summary-plate" aria-label="Appointment summary and saved reservations">
+              <div>
+                <span class="label" style="color:var(--crimson);">Appointment Pass</span>
+                <h4 class="subhead" style="margin-top:var(--space-xs);">Reservation Summary</h4>
+              </div>
+              <dl class="summary-rows">
+                <div class="summary-row"><dt class="label">Treatment</dt><dd id="sum-treatment">—</dd></div>
+                <div class="summary-row"><dt class="label">Est. Duration</dt><dd id="sum-duration" class="tabular">—</dd></div>
+                <div class="summary-row"><dt class="label">Stylist</dt><dd id="sum-stylist">—</dd></div>
+                <div class="summary-row"><dt class="label">Date &amp; Time</dt><dd id="sum-datetime" class="tabular">—</dd></div>
+                <div class="summary-row"><dt class="label">Pricing</dt><dd style="color:var(--secondary);">MINDBODY Tier / Consult</dd></div>
+              </dl>
+
+              <div id="booking-feedback" class="status-banner" role="status" aria-live="polite">
+                Select a service, Tuesday–Saturday day, and chair time to preview instant confirmation.
+              </div>
+
+              <button type="button" class="btn btn-primary" style="width:100%;" onclick="confirmBooking()">
+                <i data-lucide="check" style="width:15px;height:15px;"></i>
+                <span>Confirm Appointment Request</span>
+              </button>
+
+              <p class="body-copy" style="font-size:0.875rem;">
+                Closed select Saturdays. Front desk confirmation and rescheduling also available at (717) 520-1505.
+              </p>
+
+              <div class="saved-bookings-list">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:var(--space-sm);">
+                  <span class="label">Saved Requests (<span id="saved-count" class="tabular">0</span>)</span>
+                  <div style="display:flex;gap:var(--space-sm);">
+                    <button type="button" class="link-action" style="min-height:32px;font-size:0.6875rem;" onclick="exportBookings()">Export</button>
+                    <button type="button" class="link-action" style="min-height:32px;font-size:0.6875rem;" id="clear-bookings-btn" onclick="clearAllBookings(this)">Clear</button>
+                  </div>
+                </div>
+                <div id="saved-bookings-container">
+                  <p class="body-copy" style="font-size:0.875rem;">No appointments booked yet.</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Client Praise & Reviews -->
+      <section id="praise" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Client Praise &amp; Reputation</p>
+            <h2 class="section-title">Built on word of mouth across <em>Briarcrest</em> Square.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Across Hershey local listings, guests highlight five consistent strengths—led by attentive consultations and a welcoming, family-owned atmosphere.
+          </p>
+        </div>
+
+        <div class="praise-layout">
+          <div class="rating-plate reveal-item">
+            <div class="label" style="color:var(--crimson);">Yelp Public Rating · Hair Salons</div>
+            <div class="display tabular" style="font-size:clamp(2.4rem, 1.8rem + 1.8vw, 3.4rem);margin-top:var(--space-xs);">4.2 / 5.0</div>
+            <p class="body-copy" style="font-size:0.9375rem;margin-top:var(--space-xs);">
+              Based on 17 verified Yelp client reviews in Hershey, PA.
+            </p>
+            <ul class="praise-themes" aria-label="Five recurring client praise themes">
+              <li><span class="label tabular" style="color:var(--crimson);">01</span><span><strong>Attentive Consultations</strong> — Stylists listen carefully and tailor cuts and color to build client confidence.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">02</span><span><strong>Relaxed, Family-Owned Vibe</strong> — Warm, comforting hospitality anchored by Jonah and Elisha.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">03</span><span><strong>Technical Proficiency</strong> — Mastery in precision cuts, dimensional blondes, and milestone hair.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">04</span><span><strong>Luxury Product Lines</strong> — Exclusive partnership with Kevin Murphy, Aveda, and Wella.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">05</span><span><strong>Contemporary Facility</strong> — Clean, sunlit Briarcrest Square studio with vintage waiting chairs.</span></li>
+            </ul>
+          </div>
+
+          <div class="review-carousel-box reveal-item">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-md);">
+              <span class="label" id="review-source-label" style="color:var(--crimson);">Featured Client Perspective · 1 of 3</span>
+              <span class="label tabular" id="review-index-label">01 / 03</span>
+            </div>
+            <div class="review-stage" id="review-stage">
+              <blockquote class="review-quote" id="review-quote-text"></blockquote>
+              <div>
+                <div id="review-author" style="font-weight:500;"></div>
+                <div id="review-context" class="label" style="color:var(--secondary);margin-top:2px;"></div>
+              </div>
+            </div>
+            <div class="review-controls">
+              <button type="button" class="btn btn-secondary" style="min-height:42px;" onclick="stepReview(-1)">
+                <i data-lucide="arrow-left" style="width:14px;height:14px;"></i>
+                <span>Previous</span>
+              </button>
+              <button type="button" class="btn btn-secondary" style="min-height:42px;" onclick="stepReview(1)">
+                <span>Next Perspective</span>
+                <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Location & Hours -->
+      <section id="visit" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Visit Briarcrest Square</p>
+            <h2 class="section-title">15 Briarcrest Square, <em>Hershey</em>, Pennsylvania.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Convenient suburban access just off West Chocolate Avenue in Hershey—with dedicated plaza parking and evening hours on Tuesday and Thursday.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <figure class="map-figure reveal-item">
+            <div class="map-svg-wrap">
+              <svg viewBox="0 0 520 300" width="100%" height="auto" role="img" aria-label="Architectural vector locator map of 15 Briarcrest Square in Hershey, Pennsylvania" xmlns="http://www.w3.org/2000/svg">
+                <line x1="0" y1="60" x2="520" y2="60" stroke="var(--outline-variant)" stroke-width="0.75"/>
+                <line x1="0" y1="150" x2="520" y2="150" stroke="var(--outline-variant)" stroke-width="0.75"/>
+                <line x1="0" y1="240" x2="520" y2="240" stroke="var(--outline-variant)" stroke-width="0.75"/>
+                <line x1="130" y1="0" x2="130" y2="300" stroke="var(--outline-variant)" stroke-width="0.75"/>
+                <line x1="260" y1="0" x2="260" y2="300" stroke="var(--outline-variant)" stroke-width="0.75"/>
+                <line x1="390" y1="0" x2="390" y2="300" stroke="var(--outline-variant)" stroke-width="0.75"/>
+                <path d="M 20 38 L 500 54" stroke="var(--outline)" stroke-width="2" fill="none"/>
+                <text x="28" y="29" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="10" letter-spacing="2.2">W CHOCOLATE AVE (US-422) · TOWARD DOWNTOWN HERSHEY →</text>
+                <path d="M 110 42 L 110 235 L 430 235" stroke="var(--outline)" stroke-width="1.2" fill="none"/>
+                <text x="122" y="252" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.8">BRIARCREST SQUARE PARKING &amp; COURTYARD</text>
+                <rect x="145" y="102" width="270" height="92" fill="var(--background)" stroke="var(--outline)" stroke-width="1"/>
+                <line x1="235" y1="102" x2="235" y2="194" stroke="var(--outline-variant)" stroke-width="1"/>
+                <line x1="325" y1="102" x2="325" y2="194" stroke="var(--outline-variant)" stroke-width="1"/>
+                <rect x="145" y="102" width="90" height="92" fill="var(--crimson)"/>
+                <text x="190" y="138" text-anchor="middle" fill="var(--on-primary)" font-family="Bodoni Moda, serif" font-size="14">Steele</text>
+                <text x="190" y="156" text-anchor="middle" fill="var(--on-primary)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.8">SUITE 15</text>
+                <circle cx="190" cy="174" r="4" fill="var(--on-primary)"/>
+                <text x="280" y="144" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.4">SUITE 21</text>
+                <text x="280" y="158" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="9">LN Nails</text>
+                <text x="370" y="144" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.4">SUITE 23</text>
+                <text x="370" y="158" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="9">Briarcrest Sq</text>
+                <line x1="455" y1="265" x2="495" y2="265" stroke="var(--outline)" stroke-width="1"/>
+                <text x="455" y="280" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="8" letter-spacing="1.5">HERSHEY, PA 17033</text>
+              </svg>
+            </div>
+            <figcaption style="margin-top:var(--space-sm);font-size:0.9375rem;color:var(--on-surface-variant);">
+              <span class="label" style="display:block;color:var(--on-surface);">15 Briarcrest Sq, Hershey, PA 17033</span>
+              Free on-site plaza parking directly in front of Suite 15. Telephone: (717) 520-1505 · @steelehairsalon.
+            </figcaption>
+          </figure>
+
+          <div class="ruled-top reveal-item">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-md);">
+              <span class="label">Weekly Studio Hours</span>
+              <span class="label" id="live-open-badge" style="color:var(--secondary);">Checking Today…</span>
+            </div>
+
+            <table class="hours-table" aria-label="Steele Hair Salon hours of operation">
+              <tbody>
+                <tr data-day="1"><th>Monday</th><td>Closed</td></tr>
+                <tr data-day="2"><th>Tuesday</th><td>9:00 am – 7:00 pm</td></tr>
+                <tr data-day="3"><th>Wednesday</th><td>9:00 am – 6:00 pm</td></tr>
+                <tr data-day="4"><th>Thursday</th><td>9:00 am – 7:00 pm</td></tr>
+                <tr data-day="5"><th>Friday</th><td>9:00 am – 6:00 pm</td></tr>
+                <tr data-day="6"><th>Saturday <span style="color:var(--secondary);font-size:0.8125rem;">(*Closed select Saturdays)</span></th><td>9:00 am – 3:00 pm</td></tr>
+                <tr data-day="0"><th>Sunday</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+
+            <div style="margin-top:var(--space-lg);display:flex;flex-wrap:wrap;gap:var(--space-md);align-items:center;">
+              <button type="button" class="btn btn-secondary" onclick="copySalonPhone(this)">
+                <i data-lucide="phone" style="width:14px;height:14px;"></i>
+                <span>Copy (717) 520-1505</span>
+              </button>
+              <a href="https://maps.google.com/?q=15+Briarcrest+Sq+Hershey+PA+17033" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Directions</span>
+                <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Floating Quick-Book Pill -->
+  <a href="#booking" class="floating-book-fab label" id="floating-book-fab" aria-label="Jump to online booking">
+    <i data-lucide="sparkles" style="width:14px;height:14px;"></i>
+    <span>Book Online 24/7</span>
+  </a>
+
+  <!-- Noir Editorial Footer -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <div class="brand-wordmark" style="font-size:1.4rem;color:#ffffff;">Steele Hair Salon</div>
+        <div class="label" style="color:#e8b0b3;margin-top:var(--space-xs);">
+          15 Briarcrest Sq, Hershey, PA 17033 · (717) 520-1505 · Est. July 2007
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <div class="label" style="color:var(--noir-ink);">&copy; <span id="footer-year">2026</span> Steele Hair Salon</div>
+        <div style="font-size:0.875rem;margin-top:4px;color:var(--noir-muted);">
+          Instagram &amp; Facebook: @steelehairsalon · Hershey, PA
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const STORAGE_KEY = 'steele_salon_bookings_v1';
+
+    const TREATMENTS_BY_CATEGORY = {
+      cutting: [
+        { id: 'cut-women', name: 'Women’s Precision Cut & Blowout', duration: '60 min', recommendedStylist: 'Mariah · Cutting & Styling' },
+        { id: 'cut-men', name: 'Men’s Tailored Cut & Style', duration: '45 min', recommendedStylist: 'Jonah · Co-Owner' },
+        { id: 'cut-child', name: 'Children’s Haircut', duration: '30 min', recommendedStylist: 'First Available Specialist' },
+        { id: 'style-event', name: 'Bridal & Milestone Event Styling', duration: '75 min', recommendedStylist: 'Elisha · Co-Owner' },
+        { id: 'wash-ritual', name: 'Signature Blowout & Scalp Massage', duration: '45 min', recommendedStylist: 'Emma · Restorative Care' }
+      ],
+      color: [
+        { id: 'color-balayage', name: 'Dimensional Balayage', duration: '150 min', recommendedStylist: 'Staci · Color Specialist' },
+        { id: 'color-foils', name: 'Full / Partial Foil Highlights', duration: '120 min', recommendedStylist: 'Staci · Color Specialist' },
+        { id: 'color-single', name: 'Single-Process Color & Gloss', duration: '90 min', recommendedStylist: 'Staci · Color Specialist' },
+        { id: 'color-correct', name: 'Color Correction (Consultation-Led)', duration: '180 min', recommendedStylist: 'Jonah · Co-Owner' }
+      ],
+      extensions: [
+        { id: 'ext-consult', name: 'Hair Extension Shade & Length Consult', duration: '30 min', recommendedStylist: 'Elisha · Co-Owner' },
+        { id: 'ext-install', name: 'Professional Extension Installation', duration: '150 min', recommendedStylist: 'Elisha · Co-Owner' },
+        { id: 'ext-maint', name: 'Extension Move-Up & Blending', duration: '90 min', recommendedStylist: 'First Available Specialist' }
+      ],
+      barbering: [
+        { id: 'barb-cut', name: 'Traditional Barbering Cut', duration: '45 min', recommendedStylist: 'Jonah · Co-Owner' },
+        { id: 'barb-shave', name: 'Hot Towel Straight Razor Shave', duration: '45 min', recommendedStylist: 'First Available Specialist' },
+        { id: 'barb-combo', name: 'Cut & Straight Razor Detail Combo', duration: '60 min', recommendedStylist: 'First Available Specialist' }
+      ],
+      aesthetics: [
+        { id: 'aes-threading', name: 'Facial Hair Threading', duration: '30 min', recommendedStylist: 'First Available Specialist' },
+        { id: 'aes-lashes', name: 'Eyelash Extensions', duration: '90 min', recommendedStylist: 'First Available Specialist' },
+        { id: 'aes-makeup', name: 'Custom Makeup Application', duration: '60 min', recommendedStylist: 'First Available Specialist' }
+      ],
+      consultation: [
+        { id: 'cons-new', name: 'New Client Hair & Product Consultation', duration: '30 min', recommendedStylist: 'Jonah · Co-Owner' },
+        { id: 'cons-retail', name: 'Kevin Murphy / Aveda / Wella Regimen Match', duration: '15 min', recommendedStylist: 'Emma · Restorative Care' }
+      ]
+    };
+
+    const SALON_HOURS = {
+      0: { open: false, label: 'Closed', slots: [] },
+      1: { open: false, label: 'Closed', slots: [] },
+      2: { open: true, label: '9–7', slots: ['9:00 AM', '10:30 AM', '12:00 PM', '1:30 PM', '3:00 PM', '4:30 PM', '5:45 PM'] },
+      3: { open: true, label: '9–6', slots: ['9:15 AM', '10:45 AM', '12:30 PM', '2:00 PM', '3:30 PM', '4:45 PM'] },
+      4: { open: true, label: '9–7', slots: ['9:00 AM', '10:15 AM', '11:45 AM', '1:30 PM', '3:15 PM', '4:45 PM', '6:00 PM'] },
+      5: { open: true, label: '9–6', slots: ['9:00 AM', '10:30 AM', '12:15 PM', '2:00 PM', '3:30 PM', '4:30 PM'] },
+      6: { open: true, label: '9–3', slots: ['9:00 AM', '10:15 AM', '11:30 AM', '1:00 PM', '2:00 PM'] }
+    };
+
+    const WEEKS = [
+      {
+        label: 'Dec 14 – Dec 20, 2026',
+        days: [
+          { dow: 1, name: 'Mon', date: 'Dec 14' },
+          { dow: 2, name: 'Tue', date: 'Dec 15' },
+          { dow: 3, name: 'Wed', date: 'Dec 16' },
+          { dow: 4, name: 'Thu', date: 'Dec 17' },
+          { dow: 5, name: 'Fri', date: 'Dec 18' },
+          { dow: 6, name: 'Sat', date: 'Dec 19' },
+          { dow: 0, name: 'Sun', date: 'Dec 20' }
+        ]
+      },
+      {
+        label: 'Dec 21 – Dec 27, 2026',
+        days: [
+          { dow: 1, name: 'Mon', date: 'Dec 21' },
+          { dow: 2, name: 'Tue', date: 'Dec 22' },
+          { dow: 3, name: 'Wed', date: 'Dec 23' },
+          { dow: 4, name: 'Thu', date: 'Dec 24' },
+          { dow: 5, name: 'Fri', date: 'Dec 25' },
+          { dow: 6, name: 'Sat', date: 'Dec 26' },
+          { dow: 0, name: 'Sun', date: 'Dec 27' }
+        ]
+      }
+    ];
+
+    const REVIEWS = [
+      {
+        source: 'Featured Client Perspective · 1 of 3',
+        quote: '“Same family owned business, same chill vibe, with the customer’s experience being top priority, in that they strive to inspire and fulfill with each snip of the scissors…”',
+        author: 'Jarrad S. · Briarcrest Square Neighbor',
+        context: 'Public Google Review · Hershey, PA'
+      },
+      {
+        source: 'Featured Client Perspective · 2 of 3',
+        quote: '“Stylists take time to understand what each person likes, how much change feels comfortable, and how the hair should look beyond the appointment—whether for a careful trim or wedding hair.”',
+        author: 'Verified Giftly Salon Profile',
+        context: 'Steele Hair Salon · 15 Briarcrest Sq'
+      },
+      {
+        source: 'Featured Client Perspective · 3 of 3',
+        quote: '“Book with Staci for refreshing blonde tones, Mariah for a polished haircut, and add time with Emma for a relaxing shampoo and scalp massage in their city-inspired waiting room.”',
+        author: 'Hershey Client Recommendations',
+        context: '4.2 / 5.0 Yelp Rating · 17 Reviews'
+      }
+    ];
+
+    let appState = {
+      weekIndex: 0,
+      selectedDayIndex: 1,
+      selectedSlot: '10:30 AM',
+      reviewIndex: 0,
+      bookings: []
+    };
+
+    function runOpeningCurtain() {
+      const curtain = document.getElementById('cinema-curtain');
+      if (!curtain) return;
+      setTimeout(() => {
+        curtain.classList.add('is-lifted');
+        animateCounters();
+      }, 920);
+    }
+
+    function animateCounters() {
+      document.querySelectorAll('[data-count]').forEach(el => {
+        const target = Number(el.getAttribute('data-count'));
+        const suffix = el.getAttribute('data-suffix') || '';
+        const duration = 1100;
+        const start = performance.now();
+        function tick(now) {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (p < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    }
+
+    function toggleMobileNav() {
+      const nav = document.getElementById('primary-nav');
+      const btn = document.getElementById('mobile-menu-btn');
+      if (!nav || !btn) return;
+      const open = nav.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+    }
+
+    function closeMobileNav() {
+      const nav = document.getElementById('primary-nav');
+      const btn = document.getElementById('mobile-menu-btn');
+      if (nav) nav.classList.remove('is-open');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    /* Adaptive Header, Parallax Hero, Scroll Progress & Floating Book FAB */
+    function setupCinematicScroll() {
+      const headerWrap = document.getElementById('header-wrap');
+      const progressBar = document.getElementById('scroll-progress-bar');
+      const heroImg = document.getElementById('hero-parallax-img');
+      const fab = document.getElementById('floating-book-fab');
+      const bookingSec = document.getElementById('booking');
+
+      window.addEventListener('scroll', function () {
+        const y = window.scrollY;
+        const heroTrigger = window.innerHeight * 0.72;
+        if (headerWrap) headerWrap.classList.toggle('is-scrolled', y > heroTrigger);
+
+        if (progressBar) {
+          const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = maxScroll > 0 ? Math.min(100, (y / maxScroll) * 100) : 0;
+          progressBar.style.width = pct + '%';
+        }
+
+        if (heroImg && y < window.innerHeight * 1.2) {
+          heroImg.style.transform = `scale(1.08) translate3d(0, ${y * 0.16}px, 0)`;
+        }
+
+        if (fab && bookingSec) {
+          const rect = bookingSec.getBoundingClientRect();
+          const inBooking = rect.top < window.innerHeight * 0.75 && rect.bottom > 150;
+          fab.classList.toggle('is-shown', y > 520 && !inBooking);
+        }
+      }, { passive: true });
+
+      const navLinks = document.querySelectorAll('.nav-link[data-section]');
+      const sections = Array.from(navLinks)
+        .map(link => document.getElementById(link.getAttribute('data-section')))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length) {
+        const navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('data-section') === id));
+            }
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+        sections.forEach(sec => navObserver.observe(sec));
+      }
+    }
+
+    function filterServices(category, btnEl) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      if (btnEl) btnEl.setAttribute('aria-pressed', 'true');
+      document.querySelectorAll('#service-grid .service-item').forEach(item => {
+        const match = category === 'all' || item.getAttribute('data-category') === category;
+        item.classList.toggle('is-hidden', !match);
+      });
+    }
+
+    function preselectBooking(category) {
+      const catEl = document.getElementById('book-category');
+      if (catEl) {
+        catEl.value = category;
+        onCategoryChange();
+      }
+      document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function chooseStylist(stylistVal) {
+      const styEl = document.getElementById('book-stylist');
+      if (styEl) {
+        styEl.value = stylistVal;
+        onStylistChange();
+      }
+      document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function populateTreatments() {
+      const catEl = document.getElementById('book-category');
+      const treatEl = document.getElementById('book-treatment');
+      if (!catEl || !treatEl) return;
+      const list = TREATMENTS_BY_CATEGORY[catEl.value] || [];
+      treatEl.innerHTML = '';
+      list.forEach(t => {
+        const opt = document.createElement('option');
+        opt.value = t.id;
+        opt.textContent = `${t.name} (${t.duration})`;
+        treatEl.appendChild(opt);
+      });
+    }
+
+    function onCategoryChange() {
+      populateTreatments();
+      onTreatmentChange();
+    }
+
+    function onTreatmentChange() {
+      const catEl = document.getElementById('book-category');
+      const treatEl = document.getElementById('book-treatment');
+      const styEl = document.getElementById('book-stylist');
+      if (!catEl || !treatEl || !styEl) return;
+      const list = TREATMENTS_BY_CATEGORY[catEl.value] || [];
+      const found = list.find(t => t.id === treatEl.value);
+      if (found && styEl.value === 'First Available Specialist') {
+        setFeedback(`Recommended specialist for this service: ${found.recommendedStylist}.`, 'neutral');
+      }
+      updateSummary();
+    }
+
+    function onStylistChange() {
+      renderTimeSlots();
+      updateSummary();
+    }
+
+    function shiftWeek(delta) {
+      const nextIdx = appState.weekIndex + delta;
+      if (nextIdx < 0 || nextIdx >= WEEKS.length) return;
+      appState.weekIndex = nextIdx;
+      appState.selectedDayIndex = 1;
+      const dayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
+      const hours = SALON_HOURS[dayObj.dow];
+      appState.selectedSlot = hours.slots.length > 0 ? hours.slots[0] : '';
+      renderCalendar();
+      updateSummary();
+    }
+
+    function selectDay(dayIdx) {
+      const dayObj = WEEKS[appState.weekIndex].days[dayIdx];
+      if (!dayObj) return;
+      const hours = SALON_HOURS[dayObj.dow];
+      if (!hours || !hours.open) return;
+      appState.selectedDayIndex = dayIdx;
+      appState.selectedSlot = hours.slots[0] || '';
+      renderCalendar();
+      updateSummary();
+    }
+
+    function selectSlot(slotText) {
+      appState.selectedSlot = slotText;
+      renderTimeSlots();
+      updateSummary();
+    }
+
+    function renderCalendar() {
+      const week = WEEKS[appState.weekIndex];
+      const weekLabel = document.getElementById('week-label');
+      const prevBtn = document.getElementById('prev-week-btn');
+      const nextBtn = document.getElementById('next-week-btn');
+      const dayStrip = document.getElementById('day-strip');
+      if (weekLabel) weekLabel.textContent = week.label;
+      if (prevBtn) prevBtn.disabled = appState.weekIndex === 0;
+      if (nextBtn) nextBtn.disabled = appState.weekIndex === WEEKS.length - 1;
+      if (!dayStrip) return;
+      dayStrip.innerHTML = '';
+
+      week.days.forEach((d, idx) => {
+        const hours = SALON_HOURS[d.dow];
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'day-btn' + (idx === appState.selectedDayIndex ? ' selected' : '');
+        btn.disabled = !hours.open;
+        btn.onclick = () => selectDay(idx);
+        btn.innerHTML = `<span class="day-name">${d.name}</span><span class="day-date">${d.date}</span><span class="day-status">${hours.label}</span>`;
+        dayStrip.appendChild(btn);
+      });
+      renderTimeSlots();
+    }
+
+    function renderTimeSlots() {
+      const dayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
+      const slotsHeading = document.getElementById('slots-heading');
+      const slotGrid = document.getElementById('slot-grid');
+      const styEl = document.getElementById('book-stylist');
+      if (!dayObj || !slotGrid) return;
+      const hours = SALON_HOURS[dayObj.dow];
+      const stylistName = styEl ? styEl.value : 'First Available Specialist';
+      if (slotsHeading) slotsHeading.textContent = `${dayObj.name}, ${dayObj.date} · Open Times (${stylistName})`;
+
+      slotGrid.innerHTML = '';
+      const offset = stylistName.length % 2;
+      const filteredSlots = hours.slots.filter((_, idx) =>
+        stylistName === 'First Available Specialist' ? true : (idx + offset) % 3 !== 2
+      );
+      if (!filteredSlots.includes(appState.selectedSlot)) {
+        appState.selectedSlot = filteredSlots[0] || '';
+      }
+      filteredSlots.forEach(slot => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'slot-btn' + (slot === appState.selectedSlot ? ' selected' : '');
+        btn.textContent = slot;
+        btn.onclick = () => selectSlot(slot);
+        slotGrid.appendChild(btn);
+      });
+    }
+
+    function getSelectedTreatmentObj() {
+      const catEl = document.getElementById('book-category');
+      const treatEl = document.getElementById('book-treatment');
+      if (!catEl || !treatEl) return null;
+      const list = TREATMENTS_BY_CATEGORY[catEl.value] || [];
+      return list.find(t => t.id === treatEl.value) || list[0] || null;
+    }
+
+    function updateSummary() {
+      const tObj = getSelectedTreatmentObj();
+      const styEl = document.getElementById('book-stylist');
+      const dayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
+      document.getElementById('sum-treatment').textContent = tObj ? tObj.name : '—';
+      document.getElementById('sum-duration').textContent = tObj ? tObj.duration : '—';
+      document.getElementById('sum-stylist').textContent = styEl ? styEl.value : '—';
+      document.getElementById('sum-datetime').textContent = (dayObj && appState.selectedSlot)
+        ? `${dayObj.name} ${dayObj.date} · ${appState.selectedSlot}`
+        : 'Select time slot';
+    }
+
+    function setFeedback(message, tone) {
+      const box = document.getElementById('booking-feedback');
+      if (!box) return;
+      box.textContent = message;
+      box.className = 'status-banner';
+      if (tone === 'error') box.classList.add('is-error');
+      if (tone === 'success') box.classList.add('is-success');
+    }
+
+    function persistBookings() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.bookings));
+      } catch (e) {}
+    }
+
+    function loadBookings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(parsed)) appState.bookings = parsed;
+      } catch (e) {}
+    }
+
+    function confirmBooking() {
+      const nameEl = document.getElementById('guest-name');
+      const contactEl = document.getElementById('guest-contact');
+      const notesEl = document.getElementById('guest-notes');
+      const styEl = document.getElementById('book-stylist');
+      const guestTypeEl = document.getElementById('book-guest-type');
+      const tObj = getSelectedTreatmentObj();
+      const dayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
+      const guestName = nameEl ? nameEl.value.trim() : '';
+      const guestContact = contactEl ? contactEl.value.trim() : '';
+
+      if (!guestName) {
+        setFeedback('Missing guest name: please enter your full name so the front desk can hold your chair.', 'error');
+        nameEl?.focus();
+        return;
+      }
+      if (!guestContact || guestContact.length < 5) {
+        setFeedback('Missing contact info: please add a mobile phone number or email for confirmation.', 'error');
+        contactEl?.focus();
+        return;
+      }
+      if (!dayObj || !appState.selectedSlot) {
+        setFeedback('Missing appointment slot: please choose a Tuesday–Saturday time above.', 'error');
+        return;
+      }
+
+      const code = `SHS-${String(1000 + Math.floor(Math.random() * 8999))}`;
+      const newEntry = {
+        id: code,
+        treatment: tObj ? tObj.name : 'Salon Appointment',
+        duration: tObj ? tObj.duration : '45 min',
+        stylist: styEl ? styEl.value : 'First Available Specialist',
+        guestType: guestTypeEl ? guestTypeEl.value : 'Returning Salon Guest',
+        dateLabel: `${dayObj.name}, ${dayObj.date}, 2026`,
+        timeLabel: appState.selectedSlot,
+        guestName,
+        guestContact,
+        notes: notesEl ? notesEl.value.trim() : ''
+      };
+      appState.bookings.unshift(newEntry);
+      persistBookings();
+      renderSavedBookings();
+      setFeedback(`Confirmed (${code}): ${newEntry.treatment} with ${newEntry.stylist} on ${newEntry.dateLabel} at ${newEntry.timeLabel}.`, 'success');
+      if (notesEl) notesEl.value = '';
+    }
+
+    function renderSavedBookings() {
+      const container = document.getElementById('saved-bookings-container');
+      const countEl = document.getElementById('saved-count');
+      if (countEl) countEl.textContent = String(appState.bookings.length);
+      if (!container) return;
+      if (appState.bookings.length === 0) {
+        container.innerHTML = '<p class="body-copy" style="font-size:0.875rem;">No appointments booked yet.</p>';
+        return;
+      }
+      container.innerHTML = '';
+      appState.bookings.forEach(b => {
+        const row = document.createElement('div');
+        row.className = 'saved-booking-item';
+        const info = document.createElement('div');
+        const title = document.createElement('div');
+        title.style.fontWeight = '500';
+        title.style.fontSize = '0.9375rem';
+        title.textContent = `${b.treatment} · ${b.id}`;
+        const meta = document.createElement('div');
+        meta.style.fontSize = '0.8125rem';
+        meta.style.color = 'var(--on-surface-variant)';
+        meta.textContent = `${b.dateLabel} at ${b.timeLabel} · ${b.stylist} · Guest: ${b.guestName}`;
+        info.appendChild(title);
+        info.appendChild(meta);
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'link-action';
+        removeBtn.style.minHeight = '32px';
+        removeBtn.style.fontSize = '0.6875rem';
+        removeBtn.textContent = 'Cancel';
+        removeBtn.onclick = () => removeBooking(b.id);
+        row.appendChild(info);
+        row.appendChild(removeBtn);
+        container.appendChild(row);
+      });
+    }
+
+    function removeBooking(id) {
+      appState.bookings = appState.bookings.filter(b => b.id !== id);
+      persistBookings();
+      renderSavedBookings();
+      setFeedback(`Removed reservation ${id}.`, 'neutral');
+    }
+
+    function clearAllBookings(btn) {
+      if (appState.bookings.length === 0) return;
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = 'Confirm Clear';
+        setTimeout(() => {
+          if (btn && btn.dataset.armed === 'true') {
+            btn.dataset.armed = 'false';
+            btn.textContent = 'Clear';
+          }
+        }, 3500);
+        return;
+      }
+      if (btn) { btn.dataset.armed = 'false'; btn.textContent = 'Clear'; }
+      appState.bookings = [];
+      persistBookings();
+      renderSavedBookings();
+      setFeedback('All saved reservations cleared.', 'neutral');
+    }
+
+    function exportBookings() {
+      if (appState.bookings.length === 0) {
+        setFeedback('Nothing to export yet: confirm an appointment first.', 'error');
+        return;
+      }
+      const lines = [
+        'STEELE HAIR SALON — APPOINTMENT REQUEST EXPORT',
+        '15 Briarcrest Sq, Hershey, PA 17033 | (717) 520-1505',
+        '------------------------------------------------------',
+        ...appState.bookings.map(b =>
+          `${b.id} | ${b.dateLabel} ${b.timeLabel} | ${b.treatment} (${b.duration}) | ${b.stylist} | ${b.guestName} (${b.guestContact})`
+        )
+      ];
+      const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'steele-salon-bookings.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+      setFeedback(`Exported ${appState.bookings.length} reservation(s) to steele-salon-bookings.txt.`, 'success');
+    }
+
+    function stepReview(delta) {
+      const stage = document.getElementById('review-stage');
+      if (stage) {
+        stage.classList.add('is-fading');
+        setTimeout(() => {
+          appState.reviewIndex = (appState.reviewIndex + delta + REVIEWS.length) % REVIEWS.length;
+          renderReview();
+          stage.classList.remove('is-fading');
+        }, 220);
+      } else {
+        appState.reviewIndex = (appState.reviewIndex + delta + REVIEWS.length) % REVIEWS.length;
+        renderReview();
+      }
+    }
+
+    function renderReview() {
+      const r = REVIEWS[appState.reviewIndex];
+      document.getElementById('review-source-label').textContent = r.source;
+      document.getElementById('review-index-label').textContent = `0${appState.reviewIndex + 1} / 0${REVIEWS.length}`;
+      document.getElementById('review-quote-text').textContent = r.quote;
+      document.getElementById('review-author').textContent = r.author;
+      document.getElementById('review-context').textContent = r.context;
+    }
+
+    function copySalonPhone(btn) {
+      navigator.clipboard?.writeText('(717) 520-1505').catch(() => {});
+      const span = btn?.querySelector('span');
+      if (span) {
+        span.textContent = 'Copied (717) 520-1505';
+        setTimeout(() => { span.textContent = 'Copy (717) 520-1505'; }, 2200);
+      }
+    }
+
+    function highlightTodayHours() {
+      const now = new Date();
+      const dow = now.getDay();
+      document.querySelectorAll('.hours-table tr').forEach(tr => {
+        if (Number(tr.getAttribute('data-day')) === dow) tr.classList.add('is-today');
+      });
+      const badge = document.getElementById('live-open-badge');
+      if (!badge) return;
+      const today = SALON_HOURS[dow];
+      if (!today || !today.open) {
+        badge.textContent = 'Closed Today';
+        badge.style.color = 'var(--secondary)';
+      } else {
+        const hr = now.getHours();
+        const closeHr = (dow === 2 || dow === 4) ? 19 : (dow === 6 ? 15 : 18);
+        if (hr >= 9 && hr < closeHr) {
+          badge.textContent = `Open Today Until ${closeHr - 12}:00 PM`;
+          badge.style.color = 'var(--positive)';
+        } else {
+          badge.textContent = 'Book Online 24/7 (After Hours)';
+          badge.style.color = 'var(--crimson)';
+        }
+      }
+    }
+
+    function setupScrollReveals() {
+      const targets = document.querySelectorAll('.reveal-item');
+      if (!('IntersectionObserver' in window)) {
+        targets.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach((entry, idx) => {
+          if (entry.isIntersecting) {
+            entry.target.style.transitionDelay = `${Math.min(idx * 55, 220)}ms`;
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      targets.forEach(el => observer.observe(el));
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+      runOpeningCurtain();
+      loadBookings();
+      populateTreatments();
+      renderCalendar();
+      updateSummary();
+      renderReview();
+      renderSavedBookings();
+      highlightTodayHours();
+      setupScrollReveals();
+      setupCinematicScroll();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
