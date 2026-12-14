@@ -614,8 +614,8 @@
       inset: 0;
       z-index: 1;
       background:
-        linear-gradient(102deg, rgba(14, 12, 12, 0.88) 0%, rgba(18, 15, 15, 0.68) 46%, rgba(18, 15, 15, 0.24) 82%, rgba(18, 15, 15, 0.42) 100%),
-        linear-gradient(180deg, rgba(12, 10, 10, 0.58) 0%, rgba(12, 10, 10, 0.08) 32%, rgba(12, 10, 10, 0.82) 100%);
+        linear-gradient(102deg, rgba(14, 12, 12, 0.86) 0%, rgba(18, 15, 15, 0.62) 42%, rgba(18, 15, 15, 0.14) 74%, rgba(18, 15, 15, 0.22) 100%),
+        linear-gradient(180deg, rgba(12, 10, 10, 0.52) 0%, rgba(12, 10, 10, 0.06) 32%, rgba(12, 10, 10, 0.68) 100%);
     }
     .cinema-hero-content {
       position: relative;
@@ -625,7 +625,7 @@
       margin: 0 auto;
       padding-inline: var(--space-xl);
       display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
       gap: var(--space-2xl);
       align-items: end;
     }
@@ -657,39 +657,6 @@
       flex-wrap: wrap;
       gap: var(--space-md);
       margin-top: var(--space-xl);
-    }
-
-    /* Floating Glassmorphic Studio Callout Card in Hero */
-    .hero-atelier-card {
-      background: rgba(18, 16, 16, 0.62);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(247, 244, 239, 0.2);
-      border-top: 2px solid var(--crimson-bright);
-      padding: var(--space-lg);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-md);
-    }
-    .hero-metrics-strip {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: var(--space-md);
-      border-top: 1px solid rgba(247, 244, 239, 0.16);
-      padding-top: var(--space-md);
-    }
-    .hero-stat-num {
-      font-family: var(--font-headline);
-      font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem);
-      line-height: 1.05;
-      color: #ffffff;
-    }
-    .hero-stat-lbl {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--noir-muted);
-      margin-top: 4px;
     }
     .scroll-cue {
       position: relative;
@@ -1492,7 +1459,7 @@
       .nav-row.is-open { display: flex; }
       .nav-link { width: 100%; padding-block: var(--space-sm); }
       .booking-studio, .review-carousel-box { padding: var(--space-md); }
-      .field-grid, .team-grid, .hero-metrics-strip { grid-template-columns: 1fr; }
+      .field-grid, .team-grid { grid-template-columns: 1fr; }
       .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .floating-book-fab { display: none; }
       .site-footer-meta { text-align: left; }
@@ -1594,30 +1561,6 @@
             <a href="#services" class="btn btn-ghost-light">Explore 6 Disciplines</a>
           </div>
         </div>
-
-        <aside class="hero-atelier-card" aria-label="Salon Heritage Highlights">
-          <div>
-            <span class="label" style="color:#e8b0b3;">Suite 15 · Briarcrest Square</span>
-            <h2 class="subhead" style="color:#ffffff;margin-top:4px;">Unhurried Consultations &amp; Master Color</h2>
-            <p style="margin:6px 0 0;font-size:0.92rem;color:var(--noir-muted);">
-              Open Tuesday &amp; Thursday evenings until 7:00 PM. Formulated exclusively with Kevin Murphy, Aveda, and Wella.
-            </p>
-          </div>
-          <div class="hero-metrics-strip">
-            <div>
-              <div class="hero-stat-num tabular" id="hero-years-stat" data-count="19" data-suffix="+ Yrs">19+ Yrs</div>
-              <div class="hero-stat-lbl">Est. July 2007</div>
-            </div>
-            <div>
-              <div class="hero-stat-num tabular" data-count="50" data-suffix="+ Yrs">50+ Yrs</div>
-              <div class="hero-stat-lbl">Jonah &amp; Elisha</div>
-            </div>
-            <div>
-              <div class="hero-stat-num tabular" data-count="6" data-suffix="">6</div>
-              <div class="hero-stat-lbl">Core Disciplines</div>
-            </div>
-          </div>
-        </aside>
       </div>
 
       <div class="scroll-cue" aria-hidden="true">
@@ -2483,7 +2426,6 @@
       } catch (e) {}
       if (PREFERS_REDUCED_MOTION() || alreadySeen) {
         curtain.classList.add('is-lifted', 'is-done');
-        animateCounters();
         return;
       }
       setTimeout(() => {
@@ -2491,32 +2433,10 @@
         try {
           sessionStorage.setItem('steele_curtain_seen', '1');
         } catch (e) {}
-        animateCounters();
         const finishCurtain = () => curtain.classList.add('is-done');
         curtain.addEventListener('transitionend', finishCurtain, { once: true });
         setTimeout(finishCurtain, 750);
       }, 450);
-    }
-
-    function animateCounters() {
-      const reduce = PREFERS_REDUCED_MOTION();
-      document.querySelectorAll('[data-count]').forEach(el => {
-        const target = Number(el.getAttribute('data-count'));
-        const suffix = el.getAttribute('data-suffix') || '';
-        if (reduce) {
-          el.textContent = target + suffix;
-          return;
-        }
-        const duration = 1100;
-        const start = performance.now();
-        function tick(now) {
-          const p = Math.min(1, (now - start) / duration);
-          const eased = 1 - Math.pow(1 - p, 3);
-          el.textContent = Math.round(target * eased) + suffix;
-          if (p < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-      });
     }
 
     function toggleMobileNav() {
@@ -3079,12 +2999,7 @@
 
       const yearsOpen = Math.max(19, hNow.year - 2007 - (hNow.month < 7 ? 1 : 0));
       const yearsInlineEl = document.getElementById('hero-years-inline');
-      const yearsStatEl = document.getElementById('hero-years-stat');
       if (yearsInlineEl) yearsInlineEl.textContent = String(yearsOpen);
-      if (yearsStatEl) {
-        yearsStatEl.setAttribute('data-count', String(yearsOpen));
-        yearsStatEl.textContent = `${yearsOpen}+ Yrs`;
-      }
 
       let initDay = findFirstOpenDayIndex(WEEKS[0]);
       if (initDay < 0 && WEEKS.length > 1) {
