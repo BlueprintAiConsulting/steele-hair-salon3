@@ -24,11 +24,12 @@
   <meta name="twitter:description" content="Family-owned hair salon at 15 Briarcrest Square, Hershey, PA. Book via MINDBODY.">
   <meta name="twitter:image" content="https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-og-share.jpg">
 
-  <!-- Local Business JSON-LD Schema -->
+  <!-- Local Business & AEO Offer Catalog + FAQ JSON-LD Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "HairSalon",
+    "@id": "https://blueprintaiconsulting.github.io/steele-hair-salon3/#salon",
     "name": "Steele Hair Salon",
     "url": "https://blueprintaiconsulting.github.io/steele-hair-salon3/",
     "foundingDate": "2007-07",
@@ -53,6 +54,21 @@
       "latitude": 40.269,
       "longitude": -76.678
     },
+    "areaServed": [
+      "Hershey, PA",
+      "Briarcrest Square",
+      "Hummelstown, PA",
+      "Dauphin County, PA"
+    ],
+    "founder": [
+      { "@type": "Person", "name": "Jonah" },
+      { "@type": "Person", "name": "Elisha" }
+    ],
+    "brand": [
+      { "@type": "Brand", "name": "Kevin Murphy" },
+      { "@type": "Brand", "name": "Aveda" },
+      { "@type": "Brand", "name": "Wella" }
+    ],
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "19:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "18:00" },
@@ -60,6 +76,60 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "18:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
     ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Six Core Salon Disciplines",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Cutting & Styling",
+            "description": "Women's, men's, and children's precision cuts, signature blowouts, restorative scalp massage, and bridal or milestone event styling."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Dimensional Color & Balayage",
+            "description": "Single-process color, root maintenance, dimensional foil highlights, hand-painted balayage, color correction, and chemical texturizing with Wella and Kevin Murphy."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hair Extensions",
+            "description": "Custom shade and length consultation, professional hair extension installation, seamless cut blending, and routine salon maintenance."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Traditional Barbering & Grooming",
+            "description": "Classic clipper and scissor barbering cuts, fades, traditional hot towel shaves, and straight-razor detail work."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Aesthetic Services",
+            "description": "Facial hair threading, eyelash extensions, and custom occasion makeup application performed in-studio."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Studio Apothecary & Home Care",
+            "description": "Prescriptive home-care regimens and salon gift consultations featuring Kevin Murphy, Aveda, and Wella formulations."
+          }
+        }
+      ]
+    },
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.2",
@@ -68,6 +138,62 @@
     "sameAs": [
       "https://www.instagram.com/steelehairsalon",
       "https://www.facebook.com/steelehairsalon"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Where is Steele Hair Salon located in Hershey, PA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Steele Hair Salon is located at 15 Briarcrest Sq, Hershey, PA 17033 in the Briarcrest Square plaza. Guests can reach the front desk directly at (717) 520-1505."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What services does Steele Hair Salon offer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Steele Hair Salon offers six core disciplines: precision cutting, blowouts, and event styling; dimensional color, highlights, and balayage; custom hair extension installation and blending; traditional barbering, hot towel shaves, and straight-razor detail work; facial threading, eyelash extensions, and custom makeup; plus prescriptive home-care curations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What hair care product lines does Steele Hair Salon carry?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The studio partners exclusively with three professional salon houses: Kevin Murphy, Aveda, and Wella, used both in-chair and for personalized home-care regimens."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are Steele Hair Salon's hours of operation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Steele Hair Salon is open Tuesday 9:00 AM to 7:00 PM, Wednesday 9:00 AM to 6:00 PM, Thursday 9:00 AM to 7:00 PM, Friday 9:00 AM to 6:00 PM, and Saturday 9:00 AM to 3:00 PM (closed select Saturdays). The salon is closed Sunday and Monday."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I book an appointment or check pricing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Appointments are booked through Steele Hair Salon's MINDBODY scheduling system or by calling the Briarcrest Square front desk at (717) 520-1505. Service pricing is tiered by stylist experience and confirmed during booking or consultation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who owns Steele Hair Salon and how long has it been in Hershey?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Steele Hair Salon was established in July 2007 and is family-owned by brothers Jonah and Elisha, who bring more than 50 years of combined salon experience alongside specialists Staci, Mariah, and Emma under the studio motto \"Teamwork makes the Dream work\"."
+        }
+      }
     ]
   }
   </script>
@@ -1470,6 +1596,66 @@
     }
     .inline-contact-link:hover { color: var(--crimson); }
 
+    /* Studio FAQ Ledger (AEO + Guest Guidance) */
+    .faq-ledger {
+      border-top: var(--rule-ink);
+      background-color: #ffffff;
+      border-left: var(--rule-stone);
+      border-right: var(--rule-stone);
+    }
+    .faq-item {
+      border-bottom: var(--rule-stone);
+      transition: background-color 240ms var(--ease-cinematic);
+    }
+    .faq-item[open] {
+      background-color: var(--background);
+    }
+    .faq-question {
+      list-style: none;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-lg);
+      min-height: 56px;
+      cursor: pointer;
+      color: var(--on-surface);
+      transition: color 220ms var(--ease-cinematic);
+    }
+    .faq-question::-webkit-details-marker { display: none; }
+    .faq-question::marker { content: ''; }
+    .faq-question:hover { color: var(--crimson); }
+    .faq-num { color: var(--crimson); }
+    .faq-q-text {
+      font-family: var(--font-headline);
+      font-size: clamp(1.125rem, 1rem + 0.45vw, 1.375rem);
+      font-weight: 400;
+      line-height: 1.28;
+    }
+    .faq-toggle {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--outline-variant);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--crimson);
+      transition: transform 280ms var(--ease-cinematic), border-color 240ms var(--ease-cinematic), background-color 240ms var(--ease-cinematic), color 240ms var(--ease-cinematic);
+    }
+    .faq-item[open] .faq-toggle {
+      transform: rotate(45deg);
+      border-color: var(--crimson);
+      background-color: var(--crimson);
+      color: #ffffff;
+    }
+    .faq-answer {
+      padding: 0 var(--space-lg) var(--space-lg) calc(var(--space-lg) + 2.4rem);
+      color: var(--on-surface-variant);
+      max-width: 72ch;
+      margin: 0;
+    }
+
     /* Floating Quick-Book Pill on Scroll */
     .floating-book-fab {
       position: fixed;
@@ -1676,6 +1862,8 @@
       .floating-book-fab { display: none; }
       .site-footer-meta { text-align: left; }
       .footer-meta-social { justify-content: flex-start; }
+      .faq-question { padding: var(--space-md); gap: var(--space-sm); }
+      .faq-answer { padding: 0 var(--space-md) var(--space-md); }
       .reveal-item { transform: translateY(14px); transition-duration: 360ms; }
     }
 
@@ -2451,7 +2639,76 @@
         </div>
       </section>
 
-      <!-- 8. Location & Hours -->
+      <!-- 8. Studio FAQ (AEO & Guest Guidance) -->
+      <section id="faq" class="editorial-section">
+        <div class="section-header-grid">
+          <div class="reveal-item">
+            <p class="label kicker" style="margin-top:0;">Guest Questions · Hershey Studio</p>
+            <h2 class="section-title">Essential details before your <em>chair</em> time.</h2>
+          </div>
+          <p class="body-copy reveal-item">
+            Direct answers on Briarcrest Square directions, core disciplines, partner hair-care houses, hours, and MINDBODY reservations.
+          </p>
+        </div>
+
+        <div class="faq-ledger reveal-item">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span class="label tabular faq-num">01</span>
+              <span class="faq-q-text">Where is Steele Hair Salon located in Hershey, PA?</span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </summary>
+            <p class="faq-answer">Steele Hair Salon is located at 15 Briarcrest Sq, Hershey, PA 17033 in the Briarcrest Square plaza. Guests can reach the front desk directly at (717) 520-1505.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="label tabular faq-num">02</span>
+              <span class="faq-q-text">What services does Steele Hair Salon offer?</span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </summary>
+            <p class="faq-answer">Steele Hair Salon offers six core disciplines: precision cutting, blowouts, and event styling; dimensional color, highlights, and balayage; custom hair extension installation and blending; traditional barbering, hot towel shaves, and straight-razor detail work; facial threading, eyelash extensions, and custom makeup; plus prescriptive home-care curations.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="label tabular faq-num">03</span>
+              <span class="faq-q-text">What hair care product lines does Steele Hair Salon carry?</span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </summary>
+            <p class="faq-answer">The studio partners exclusively with three professional salon houses: Kevin Murphy, Aveda, and Wella, used both in-chair and for personalized home-care regimens.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="label tabular faq-num">04</span>
+              <span class="faq-q-text">What are Steele Hair Salon's hours of operation?</span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </summary>
+            <p class="faq-answer">Steele Hair Salon is open Tuesday 9:00 AM to 7:00 PM, Wednesday 9:00 AM to 6:00 PM, Thursday 9:00 AM to 7:00 PM, Friday 9:00 AM to 6:00 PM, and Saturday 9:00 AM to 3:00 PM (closed select Saturdays). The salon is closed Sunday and Monday.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="label tabular faq-num">05</span>
+              <span class="faq-q-text">How do I book an appointment or check pricing?</span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </summary>
+            <p class="faq-answer">Appointments are booked through Steele Hair Salon's MINDBODY scheduling system or by calling the Briarcrest Square front desk at (717) 520-1505. Service pricing is tiered by stylist experience and confirmed during booking or consultation.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span class="label tabular faq-num">06</span>
+              <span class="faq-q-text">Who owns Steele Hair Salon and how long has it been in Hershey?</span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </summary>
+            <p class="faq-answer">Steele Hair Salon was established in July 2007 and is family-owned by brothers Jonah and Elisha, who bring more than 50 years of combined salon experience alongside specialists Staci, Mariah, and Emma under the studio motto "Teamwork makes the Dream work".</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 9. Location & Hours -->
       <section id="visit" class="editorial-section">
         <div class="section-header-grid">
           <div class="reveal-item">

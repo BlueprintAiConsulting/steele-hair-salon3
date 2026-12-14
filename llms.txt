@@ -1,0 +1,40 @@
+# Steele Hair Salon (Hershey, PA)
+
+> Family-owned hair salon in Hershey, Pennsylvania, established in July 2007 by brothers Jonah and Elisha with more than 50 years of combined salon experience. Tagline: "The Next Level". Studio motto: "Teamwork makes the Dream work".
+
+- Canonical URL: https://blueprintaiconsulting.github.io/steele-hair-salon3/
+- Address: 15 Briarcrest Sq, Hershey, PA 17033
+- Phone: (717) 520-1505
+- Social: @steelehairsalon (Instagram and Facebook)
+
+## Hours of Operation
+- Monday: Closed
+- Tuesday: 9:00 AM to 7:00 PM
+- Wednesday: 9:00 AM to 6:00 PM
+- Thursday: 9:00 AM to 7:00 PM
+- Friday: 9:00 AM to 6:00 PM
+- Saturday: 9:00 AM to 3:00 PM (closed select Saturdays)
+- Sunday: Closed
+
+## Core Salon Disciplines
+- Cutting & Styling: Women's, men's, and children's precision cuts, signature blowouts, restorative scalp massage, and bridal or milestone event styling.
+- Dimensional Color & Balayage: Single-process color, root maintenance, dimensional foil highlights, hand-painted balayage, color correction, and chemical texturizing with Wella and Kevin Murphy systems.
+- Extensions: Custom shade and length consultation, professional hair extension installation, seamless cut blending, and routine salon maintenance.
+- Barbering & Grooming: Traditional barbering cuts and fades, hot towel shaves, and straight-razor detail work.
+- Aesthetic Services: Facial hair threading, eyelash extensions, and custom makeup application performed in-studio.
+- Studio Apothecary: Prescriptive home-care regimens, color-safe botanical maintenance lines, and curated salon gift packages.
+
+## Team Featured
+- Jonah & Elisha: Co-Owners & Brothers (50+ years combined salon experience)
+- Staci: Color Specialist
+- Mariah: Cutting & Styling
+- Emma: Wash & Restorative Care
+
+## Partner Hair-Care Houses
+- Kevin Murphy
+- Aveda
+- Wella
+
+## Appointments & Pricing Policy
+- Appointments are booked through Steele Hair Salon's MINDBODY scheduling system or by calling the Briarcrest Square front desk at (717) 520-1505.
+- Service pricing is tiered by stylist experience and confirmed during booking or consultation.

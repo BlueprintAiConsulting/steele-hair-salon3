@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-interior-hero.webp</image:loc>
+      <image:title>Steele Hair Salon Sunlit Interior at 15 Briarcrest Square</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-heritage-card.webp</image:loc>
+      <image:title>Steele Hair Salon Heritage Crest Card</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-team-collage.webp</image:loc>
+      <image:title>Steele Hair Salon Team Portrait at Briarcrest Square</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/service-cutting.webp</image:loc>
+      <image:title>Precision Cutting and Blowout Styling at Steele Hair Salon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/service-color.webp</image:loc>
+      <image:title>Dimensional Color and Balayage at Steele Hair Salon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/service-extensions.webp</image:loc>
+      <image:title>Custom Hair Extension Installation and Blending</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/service-barbering.webp</image:loc>
+      <image:title>Traditional Barbering, Hot Towel Shaves, and Straight Razor Work</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/service-aesthetics.webp</image:loc>
+      <image:title>Facial Hair Threading, Eyelash Extensions, and Makeup Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/service-apothecary.webp</image:loc>
+      <image:title>Kevin Murphy, Aveda, and Wella Studio Home Care Curations</image:title>
+    </image:image>
+  </url>
+</urlset>

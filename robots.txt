@@ -1,0 +1,21 @@
+# Note: Update Sitemap domain to https://steelehairsalon.com/sitemap.xml on domain cutover.
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://blueprintaiconsulting.github.io/steele-hair-salon3/sitemap.xml
