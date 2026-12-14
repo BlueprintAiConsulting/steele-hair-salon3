@@ -6,20 +6,21 @@
   <title>Steele Hair Salon | Hershey, PA · Precision Cuts, Color &amp; Barbering</title>
   <meta name="description" content="Family-owned since July 2007 at 15 Briarcrest Square in Hershey, PA. Co-owners Jonah &amp; Elisha bring 50+ years of combined experience in precision cuts, dimensional color, extensions, barbering, and Kevin Murphy, Aveda &amp; Wella care.">
   <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="canonical" href="https://blueprintaiconsulting.github.io/steele-hair-salon3/">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23883639'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23faf9f6' font-family='Georgia,serif' font-size='40' font-weight='700'%3ES%3C/text%3E%3C/svg%3E">
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://blueprintaiconsulting.github.io/steele-hair-salon3/">
-  <meta property="og:title" content="Steele Hair Salon — Hershey, PA · Est. 2007">
+  <meta property="og:title" content="Steele Hair Salon | Hershey, PA · Est. 2007">
   <meta property="og:description" content="Precision craft, tailored to Hershey. Book online 24/7 for cuts, balayage, extensions, barbering, and aesthetics at 15 Briarcrest Square.">
   <meta property="og:image" content="https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Steele Hair Salon — Hershey, PA">
+  <meta name="twitter:title" content="Steele Hair Salon | Hershey, PA">
   <meta name="twitter:description" content="Family-owned hair salon at 15 Briarcrest Square, Hershey, PA. Book via MINDBODY.">
   <meta name="twitter:image" content="https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-og-share.jpg">
 
@@ -71,10 +72,10 @@
   }
   </script>
 
+  <link rel="preload" as="image" href="assets/steele-interior-hero.webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -423,7 +424,7 @@
       color: inherit;
       text-decoration: none;
       padding-block: var(--space-xs);
-      min-height: 38px;
+      min-height: 44px;
       display: inline-flex;
       align-items: center;
       position: relative;
@@ -456,14 +457,18 @@
 
     .nav-cta-pill {
       border: 1px solid rgba(247, 244, 239, 0.5);
-      padding: 0.45rem 1rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 1.1rem;
       font-family: var(--font-label);
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.2em;
       text-decoration: none;
       color: inherit;
-      transition: all 280ms var(--ease-cinematic);
+      transition: background-color 280ms var(--ease-cinematic), border-color 280ms var(--ease-cinematic), color 280ms var(--ease-cinematic);
     }
     .nav-cta-pill:hover {
       background-color: var(--crimson);
@@ -874,7 +879,7 @@
       padding: var(--space-sm) var(--space-md);
       min-height: 44px;
       cursor: pointer;
-      transition: all 240ms var(--ease-cinematic);
+      transition: color 240ms var(--ease-cinematic), background-color 240ms var(--ease-cinematic), border-color 240ms var(--ease-cinematic);
     }
     .filter-btn:hover { color: var(--on-surface); border-color: var(--outline); }
     .filter-btn[aria-pressed="true"] {
@@ -938,7 +943,7 @@
       background: transparent;
       border: none;
       padding: var(--space-xs) 0;
-      min-height: 40px;
+      min-height: 44px;
       color: var(--on-surface);
       cursor: pointer;
       display: inline-flex;
@@ -1176,7 +1181,7 @@
       align-items: center;
       justify-content: center;
       gap: 2px;
-      transition: all 200ms var(--ease-cinematic);
+      transition: background-color 200ms var(--ease-cinematic), border-color 200ms var(--ease-cinematic), color 200ms var(--ease-cinematic), transform 200ms var(--ease-cinematic);
     }
     .day-btn:hover:not(:disabled) { border-color: var(--outline); transform: translateY(-2px); }
     .day-btn.selected { background-color: var(--crimson); color: #ffffff; border-color: var(--crimson); }
@@ -1201,7 +1206,7 @@
       padding: var(--space-xs) var(--space-sm);
       cursor: pointer;
       font-variant-numeric: tabular-nums;
-      transition: all 180ms var(--ease-cinematic);
+      transition: background-color 180ms var(--ease-cinematic), border-color 180ms var(--ease-cinematic), color 180ms var(--ease-cinematic), transform 180ms var(--ease-cinematic);
     }
     .slot-btn:hover { border-color: var(--outline); transform: translateY(-1px); }
     .slot-btn.selected { background-color: var(--primary); color: var(--on-primary); border-color: var(--primary); }
@@ -1342,6 +1347,37 @@
       border-bottom-color: var(--crimson);
     }
 
+    .visit-actions {
+      margin-top: var(--space-lg);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .visit-actions .btn {
+      width: 100%;
+      padding-inline: var(--space-md);
+    }
+    @media (max-width: 480px) {
+      .visit-actions { grid-template-columns: 1fr; }
+    }
+    .stylist-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: center;
+    }
+    .ui-icon {
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .inline-contact-link {
+      color: var(--on-surface);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .inline-contact-link:hover { color: var(--crimson); }
+
     /* Floating Quick-Book Pill on Scroll */
     .floating-book-fab {
       position: fixed;
@@ -1391,15 +1427,25 @@
       align-items: baseline;
       gap: var(--space-lg);
     }
+    .site-footer-meta { text-align: right; }
+    .footer-link {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .footer-link:hover { color: #ffffff; }
 
     /* Staggered Cinematic Scroll Reveal */
     .reveal-item {
       opacity: 0;
       transform: translateY(26px);
       transition: opacity var(--dur-long) var(--ease-cinematic), transform var(--dur-long) var(--ease-cinematic);
-      will-change: opacity, transform;
     }
     .reveal-item.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (hover: none), (pointer: coarse) {
+      .film-grain { display: none; }
+    }
 
     @media (max-width: 960px) {
       .cinema-hero-content, .heritage-grid, .section-header-grid,
@@ -1449,6 +1495,7 @@
       .field-grid, .team-grid, .hero-metrics-strip { grid-template-columns: 1fr; }
       .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .floating-book-fab { display: none; }
+      .site-footer-meta { text-align: left; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1492,7 +1539,7 @@
 
       <button type="button" class="mobile-menu-toggle label" id="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav()">
         <span>Menu</span>
-        <i data-lucide="menu" aria-hidden="true" style="width:15px;height:15px;"></i>
+        <svg class="ui-icon" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
       </button>
 
       <nav class="nav-row" id="primary-nav" aria-label="Primary salon navigation">
@@ -1537,12 +1584,12 @@
             Precision craft,<br><em>tailored</em> to Hershey.
           </h1>
           <p class="lede">
-            Over seventeen years at Briarcrest Square and fifty years of combined studio leadership from brothers Jonah and Elisha—elevated from first consultation to restorative finish.
+            Over <span id="hero-years-inline">19</span> years at Briarcrest Square and fifty years of combined studio leadership from brothers Jonah and Elisha, elevated from first consultation to restorative finish.
           </p>
           <div class="hero-actions">
             <a href="#booking" class="btn btn-crimson">
               <span>Book via MINDBODY</span>
-              <i data-lucide="arrow-right" aria-hidden="true" style="width:15px;height:15px;"></i>
+              <svg class="ui-icon" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
             <a href="#services" class="btn btn-ghost-light">Explore 6 Disciplines</a>
           </div>
@@ -1558,7 +1605,7 @@
           </div>
           <div class="hero-metrics-strip">
             <div>
-              <div class="hero-stat-num tabular" data-count="17" data-suffix="+ Yrs">17+ Yrs</div>
+              <div class="hero-stat-num tabular" id="hero-years-stat" data-count="19" data-suffix="+ Yrs">19+ Yrs</div>
               <div class="hero-stat-lbl">Est. July 2007</div>
             </div>
             <div>
@@ -1566,8 +1613,8 @@
               <div class="hero-stat-lbl">Jonah &amp; Elisha</div>
             </div>
             <div>
-              <div class="hero-stat-num tabular">4.2 ★</div>
-              <div class="hero-stat-lbl">Hershey Reputation</div>
+              <div class="hero-stat-num tabular" data-count="6" data-suffix="">6</div>
+              <div class="hero-stat-lbl">Core Disciplines</div>
             </div>
           </div>
         </aside>
@@ -1609,7 +1656,7 @@
             <h2 class="section-title">Brothers Jonah and Elisha built a <em>comforting</em> studio culture.</h2>
           </div>
           <p class="body-copy reveal-item">
-            Since opening in July 2007, Steele Hair Salon has stood for attentive consultations, integrity behind the chair, and a relaxed family-owned environment where clients feel genuinely known—never rushed.
+            Since opening in July 2007, Steele Hair Salon has stood for attentive consultations, integrity behind the chair, and a relaxed family-owned environment where clients feel genuinely known, never rushed.
           </p>
         </div>
 
@@ -1823,7 +1870,7 @@
             <h2 class="section-title">Led by family, <em>crafted</em> by specialists.</h2>
           </div>
           <p class="body-copy reveal-item">
-            Meet the team at Briarcrest Square—led by brothers Jonah and Elisha alongside specialists across dimensional color, precision cutting, barbering, and restorative care.
+            Meet the team at Briarcrest Square, led by brothers Jonah and Elisha alongside specialists across dimensional color, precision cutting, barbering, and restorative care.
           </p>
         </div>
 
@@ -1855,7 +1902,10 @@
                   Brothers and co-founders bringing 50+ years of combined salon management and styling experience, guiding Steele’s welcoming culture since July 2007.
                 </p>
               </div>
-              <button type="button" class="link-action" onclick="chooseStylist('Jonah · Co-Owner')">Select Jonah for booking →</button>
+              <div class="stylist-actions">
+                <button type="button" class="link-action" onclick="chooseStylist('Jonah · Co-Owner')">Book Jonah →</button>
+                <button type="button" class="link-action" onclick="chooseStylist('Elisha · Co-Owner')">Book Elisha →</button>
+              </div>
             </div>
 
             <div class="stylist-entry reveal-item">
@@ -1864,7 +1914,7 @@
                 <span class="label" style="color:#e8b0b3;">Color Specialist</span>
                 <h3 class="subhead" style="margin-top:4px;">Staci</h3>
                 <p class="body-copy" style="font-size:0.95rem;margin-top:8px;">
-                  Recognized by clients for expert color artistry—particularly refreshing dimensional blonde tones and designing thoughtful new color looks.
+                  Recognized by clients for expert color artistry, particularly refreshing dimensional blonde tones and designing thoughtful new color looks.
                 </p>
               </div>
               <button type="button" class="link-action" onclick="chooseStylist('Staci · Color Specialist')">Select Staci for booking →</button>
@@ -1888,7 +1938,7 @@
                 <span class="label" style="color:#e8b0b3;">Wash &amp; Restorative Care</span>
                 <h3 class="subhead" style="margin-top:4px;">Emma</h3>
                 <p class="body-copy" style="font-size:0.95rem;margin-top:8px;">
-                  Elevates routine visits with a restorative shampoo ritual and soothing scalp massage—turning an everyday appointment into a quiet pause.
+                  Elevates routine visits with a restorative shampoo ritual and soothing scalp massage, turning an everyday appointment into a quiet pause.
                 </p>
               </div>
               <button type="button" class="link-action" onclick="chooseStylist('Emma · Restorative Care')">Select Emma for booking →</button>
@@ -1925,7 +1975,7 @@
             <h2 class="section-title">Three trusted houses in <em>every</em> formulation.</h2>
           </div>
           <p class="body-copy reveal-item">
-            Steele Hair Salon pairs technical precision with three premier salon-grade partner brands—available both behind the chair and for home care.
+            Steele Hair Salon pairs technical precision with three premier salon-grade partner brands, available both behind the chair and for home care.
           </p>
         </div>
 
@@ -1983,7 +2033,7 @@
               <h3 class="subhead" style="margin-top:var(--space-xs);">Reserve Your Briarcrest Square Chair</h3>
             </div>
             <span class="label" style="color:var(--positive);display:inline-flex;align-items:center;gap:var(--space-xs);">
-              <i data-lucide="calendar-check" aria-hidden="true" style="width:14px;height:14px;"></i>
+              <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg>
               <span>Synced to Salon Hours (Tue–Sat)</span>
             </span>
           </div>
@@ -2039,14 +2089,14 @@
                   <span class="label" id="week-label" style="color:var(--secondary);">Current Schedule</span>
                 </div>
                 <div class="week-nav">
-                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:42px;" onclick="shiftWeek(-1)" id="prev-week-btn">
-                    <i data-lucide="chevron-left" aria-hidden="true" style="width:14px;height:14px;"></i>
+                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:44px;" onclick="shiftWeek(-1)" id="prev-week-btn">
+                    <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
                     <span>Current Week</span>
                   </button>
                   <span class="label" style="color:var(--on-surface-variant);">Mon &amp; Sun Closed · Tue/Thu Open til 7 PM</span>
-                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:42px;" onclick="shiftWeek(1)" id="next-week-btn">
+                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:44px;" onclick="shiftWeek(1)" id="next-week-btn">
                     <span>Next Week</span>
-                    <i data-lucide="chevron-right" aria-hidden="true" style="width:14px;height:14px;"></i>
+                    <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
                   </button>
                 </div>
                 <div class="day-strip" id="day-strip" role="group" aria-label="Select appointment day"></div>
@@ -2084,10 +2134,10 @@
                 <h4 class="subhead" style="margin-top:var(--space-xs);">Reservation Summary</h4>
               </div>
               <dl class="summary-rows">
-                <div class="summary-row"><dt class="label">Treatment</dt><dd id="sum-treatment">—</dd></div>
-                <div class="summary-row"><dt class="label">Est. Duration</dt><dd id="sum-duration" class="tabular">—</dd></div>
-                <div class="summary-row"><dt class="label">Stylist</dt><dd id="sum-stylist">—</dd></div>
-                <div class="summary-row"><dt class="label">Date &amp; Time</dt><dd id="sum-datetime" class="tabular">—</dd></div>
+                <div class="summary-row"><dt class="label">Treatment</dt><dd id="sum-treatment">--</dd></div>
+                <div class="summary-row"><dt class="label">Est. Duration</dt><dd id="sum-duration" class="tabular">--</dd></div>
+                <div class="summary-row"><dt class="label">Stylist</dt><dd id="sum-stylist">--</dd></div>
+                <div class="summary-row"><dt class="label">Date &amp; Time</dt><dd id="sum-datetime" class="tabular">--</dd></div>
                 <div class="summary-row"><dt class="label">Pricing</dt><dd style="color:var(--secondary);">MINDBODY Tier / Consult</dd></div>
               </dl>
 
@@ -2096,7 +2146,7 @@
               </div>
 
               <button type="submit" class="btn btn-primary" style="width:100%;">
-                <i data-lucide="check" aria-hidden="true" style="width:15px;height:15px;"></i>
+                <svg class="ui-icon" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                 <span>Confirm Appointment Request</span>
               </button>
 
@@ -2108,8 +2158,8 @@
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:var(--space-sm);">
                   <span class="label">Saved Requests (<span id="saved-count" class="tabular">0</span>)</span>
                   <div style="display:flex;gap:var(--space-sm);">
-                    <button type="button" class="link-action" style="min-height:32px;font-size:0.6875rem;" onclick="exportBookings()">Export</button>
-                    <button type="button" class="link-action" style="min-height:32px;font-size:0.6875rem;" id="clear-bookings-btn" onclick="clearAllBookings(this)">Clear</button>
+                    <button type="button" class="link-action" style="min-height:44px;padding-inline:6px;font-size:0.6875rem;" onclick="exportBookings()">Export</button>
+                    <button type="button" class="link-action" style="min-height:44px;padding-inline:6px;font-size:0.6875rem;" id="clear-bookings-btn" onclick="clearAllBookings(this)">Clear</button>
                   </div>
                 </div>
                 <div id="saved-bookings-container">
@@ -2129,7 +2179,7 @@
             <h2 class="section-title">Built on word of mouth across <em>Briarcrest</em> Square.</h2>
           </div>
           <p class="body-copy reveal-item">
-            Across Hershey local listings, guests highlight five consistent strengths—led by attentive consultations and a welcoming, family-owned atmosphere.
+            Across Hershey local listings, guests highlight five consistent strengths, led by attentive consultations and a welcoming, family-owned atmosphere.
           </p>
         </div>
 
@@ -2141,11 +2191,11 @@
               Based on 17 verified Yelp client reviews in Hershey, PA.
             </p>
             <ul class="praise-themes" aria-label="Five recurring client praise themes">
-              <li><span class="label tabular" style="color:var(--crimson);">01</span><span><strong>Attentive Consultations</strong> — Stylists listen carefully and tailor cuts and color to build client confidence.</span></li>
-              <li><span class="label tabular" style="color:var(--crimson);">02</span><span><strong>Relaxed, Family-Owned Vibe</strong> — Warm, comforting hospitality anchored by Jonah and Elisha.</span></li>
-              <li><span class="label tabular" style="color:var(--crimson);">03</span><span><strong>Technical Proficiency</strong> — Mastery in precision cuts, dimensional blondes, and milestone hair.</span></li>
-              <li><span class="label tabular" style="color:var(--crimson);">04</span><span><strong>Luxury Product Lines</strong> — Exclusive partnership with Kevin Murphy, Aveda, and Wella.</span></li>
-              <li><span class="label tabular" style="color:var(--crimson);">05</span><span><strong>Contemporary Facility</strong> — Clean, sunlit Briarcrest Square studio with vintage waiting chairs.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">01</span><span><strong>Attentive Consultations:</strong> Stylists listen carefully and tailor cuts and color to build client confidence.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">02</span><span><strong>Relaxed, Family-Owned Vibe:</strong> Warm, comforting hospitality anchored by Jonah and Elisha.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">03</span><span><strong>Technical Proficiency:</strong> Mastery in precision cuts, dimensional blondes, and milestone hair.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">04</span><span><strong>Luxury Product Lines:</strong> Exclusive partnership with Kevin Murphy, Aveda, and Wella.</span></li>
+              <li><span class="label tabular" style="color:var(--crimson);">05</span><span><strong>Contemporary Facility:</strong> Clean, sunlit Briarcrest Square studio with vintage waiting chairs.</span></li>
             </ul>
           </div>
 
@@ -2162,13 +2212,13 @@
               </div>
             </div>
             <div class="review-controls">
-              <button type="button" class="btn btn-secondary" style="min-height:42px;" onclick="stepReview(-1)">
-                <i data-lucide="arrow-left" aria-hidden="true" style="width:14px;height:14px;"></i>
+              <button type="button" class="btn btn-secondary" style="min-height:44px;" onclick="stepReview(-1)">
+                <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
                 <span>Previous</span>
               </button>
-              <button type="button" class="btn btn-secondary" style="min-height:42px;" onclick="stepReview(1)">
+              <button type="button" class="btn btn-secondary" style="min-height:44px;" onclick="stepReview(1)">
                 <span>Next Perspective</span>
-                <i data-lucide="arrow-right" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </button>
             </div>
           </div>
@@ -2183,7 +2233,7 @@
             <h2 class="section-title">15 Briarcrest Square, <em>Hershey</em>, Pennsylvania.</h2>
           </div>
           <p class="body-copy reveal-item">
-            Convenient suburban access just off West Chocolate Avenue in Hershey—with dedicated plaza parking and evening hours on Tuesday and Thursday.
+            Convenient suburban access just off West Chocolate Avenue in Hershey, with dedicated plaza parking and evening hours on Tuesday and Thursday.
           </p>
         </div>
 
@@ -2218,7 +2268,7 @@
             </div>
             <figcaption style="margin-top:var(--space-sm);font-size:0.9375rem;color:var(--on-surface-variant);">
               <span class="label" style="display:block;color:var(--on-surface);">15 Briarcrest Sq, Hershey, PA 17033</span>
-              Free on-site plaza parking directly in front of Suite 15. Telephone: (717) 520-1505 · @steelehairsalon.
+              Free on-site plaza parking directly in front of Suite 15. Telephone: <a href="tel:+17175201505" class="inline-contact-link">(717) 520-1505</a> · <a href="https://www.instagram.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="inline-contact-link">Instagram</a> &amp; <a href="https://www.facebook.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="inline-contact-link">Facebook</a> (@steelehairsalon).
             </figcaption>
           </figure>
 
@@ -2240,14 +2290,14 @@
               </tbody>
             </table>
 
-            <div style="margin-top:var(--space-lg);display:flex;flex-wrap:wrap;gap:var(--space-md);align-items:center;">
+            <div class="visit-actions">
               <button type="button" class="btn btn-secondary" onclick="copySalonPhone(this)">
-                <i data-lucide="phone" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 <span>Copy (717) 520-1505</span>
               </button>
               <a href="https://maps.google.com/?q=15+Briarcrest+Sq+Hershey+PA+17033" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                 <span>Directions</span>
-                <i data-lucide="external-link" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
             </div>
           </div>
@@ -2258,7 +2308,7 @@
 
   <!-- Floating Quick-Book Pill -->
   <a href="#booking" class="floating-book-fab label" id="floating-book-fab" aria-label="Jump to online booking" aria-hidden="true" tabindex="-1">
-    <i data-lucide="sparkles" aria-hidden="true" style="width:14px;height:14px;"></i>
+    <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
     <span>Book Online 24/7</span>
   </a>
 
@@ -2268,13 +2318,13 @@
       <div>
         <div class="brand-wordmark" style="font-size:1.4rem;color:#ffffff;">Steele Hair Salon</div>
         <div class="label" style="color:#e8b0b3;margin-top:var(--space-xs);">
-          15 Briarcrest Sq, Hershey, PA 17033 · (717) 520-1505 · Est. July 2007
+          15 Briarcrest Sq, Hershey, PA 17033 · <a href="tel:+17175201505" class="footer-link">(717) 520-1505</a> · Est. July 2007
         </div>
       </div>
-      <div style="text-align:right;">
+      <div class="site-footer-meta">
         <div class="label" style="color:var(--noir-ink);">&copy; <span id="footer-year">2026</span> Steele Hair Salon</div>
         <div style="font-size:0.875rem;margin-top:4px;color:var(--noir-muted);">
-          Instagram &amp; Facebook: @steelehairsalon · Hershey, PA
+          <a href="https://www.instagram.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a> &amp; <a href="https://www.facebook.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a>: @steelehairsalon · Hershey, PA
         </div>
       </div>
     </div>
@@ -2404,7 +2454,7 @@
       },
       {
         source: 'Featured Client Perspective · 2 of 3',
-        quote: '“Stylists take time to understand what each person likes, how much change feels comfortable, and how the hair should look beyond the appointment—whether for a careful trim or wedding hair.”',
+        quote: '“Stylists take time to understand what each person likes, how much change feels comfortable, and how the hair should look beyond the appointment, whether for a careful trim or wedding hair.”',
         author: 'Verified Giftly Salon Profile',
         context: 'Steele Hair Salon · 15 Briarcrest Sq'
       },
@@ -2752,9 +2802,9 @@
       const tObj = getSelectedTreatmentObj();
       const styEl = document.getElementById('book-stylist');
       const dayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
-      document.getElementById('sum-treatment').textContent = tObj ? tObj.name : '—';
-      document.getElementById('sum-duration').textContent = tObj ? tObj.duration : '—';
-      document.getElementById('sum-stylist').textContent = styEl ? styEl.value : '—';
+      document.getElementById('sum-treatment').textContent = tObj ? tObj.name : '--';
+      document.getElementById('sum-duration').textContent = tObj ? tObj.duration : '--';
+      document.getElementById('sum-stylist').textContent = styEl ? styEl.value : '--';
       document.getElementById('sum-datetime').textContent = (dayObj && appState.selectedSlot)
         ? `${dayObj.name} ${dayObj.date} · ${appState.selectedSlot}`
         : 'Select time slot';
@@ -2861,7 +2911,8 @@
         const removeBtn = document.createElement('button');
         removeBtn.type = 'button';
         removeBtn.className = 'link-action';
-        removeBtn.style.minHeight = '32px';
+        removeBtn.style.minHeight = '44px';
+        removeBtn.style.paddingInline = '6px';
         removeBtn.style.fontSize = '0.6875rem';
         removeBtn.textContent = 'Cancel';
         removeBtn.onclick = () => removeBooking(b.id);
@@ -2904,7 +2955,7 @@
         return;
       }
       const lines = [
-        'STEELE HAIR SALON — APPOINTMENT REQUEST EXPORT',
+        'STEELE HAIR SALON | APPOINTMENT REQUEST EXPORT',
         '15 Briarcrest Sq, Hershey, PA 17033 | (717) 520-1505',
         '------------------------------------------------------',
         ...appState.bookings.map(b =>
@@ -2916,8 +2967,11 @@
       const a = document.createElement('a');
       a.href = url;
       a.download = 'steele-salon-bookings.txt';
+      a.style.display = 'none';
+      document.body.appendChild(a);
       a.click();
-      URL.revokeObjectURL(url);
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
       setFeedback(`Exported ${appState.bookings.length} reservation(s) to steele-salon-bookings.txt.`, 'success');
     }
 
@@ -2954,11 +3008,25 @@
     }
 
     function copySalonPhone(btn) {
-      navigator.clipboard?.writeText('(717) 520-1505').catch(() => {});
       const span = btn?.querySelector('span');
-      if (span) {
-        span.textContent = 'Copied (717) 520-1505';
-        setTimeout(() => { span.textContent = 'Copy (717) 520-1505'; }, 2200);
+      const resetLabel = () => {
+        if (span) setTimeout(() => { span.textContent = 'Copy (717) 520-1505'; }, 2200);
+      };
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText('(717) 520-1505').then(() => {
+          if (span) {
+            span.textContent = 'Copied (717) 520-1505';
+            resetLabel();
+          }
+        }).catch(() => {
+          if (span) {
+            span.textContent = 'Call (717) 520-1505';
+            resetLabel();
+          }
+        });
+      } else if (span) {
+        span.textContent = 'Call (717) 520-1505';
+        resetLabel();
       }
     }
 
@@ -3009,6 +3077,15 @@
       const hNow = getHersheyNow();
       document.getElementById('footer-year').textContent = String(hNow.year);
 
+      const yearsOpen = Math.max(19, hNow.year - 2007 - (hNow.month < 7 ? 1 : 0));
+      const yearsInlineEl = document.getElementById('hero-years-inline');
+      const yearsStatEl = document.getElementById('hero-years-stat');
+      if (yearsInlineEl) yearsInlineEl.textContent = String(yearsOpen);
+      if (yearsStatEl) {
+        yearsStatEl.setAttribute('data-count', String(yearsOpen));
+        yearsStatEl.textContent = `${yearsOpen}+ Yrs`;
+      }
+
       let initDay = findFirstOpenDayIndex(WEEKS[0]);
       if (initDay < 0 && WEEKS.length > 1) {
         appState.weekIndex = 1;
@@ -3030,9 +3107,6 @@
       setupScrollReveals();
       setupMobileNavHandlers();
       setupCinematicScroll();
-      if (window.lucide && typeof window.lucide.createIcons === 'function') {
-        window.lucide.createIcons();
-      }
     });
   </script>
 </body>
