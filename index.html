@@ -1746,9 +1746,16 @@
       .location-grid, .specialty-band, .partner-grid {
         grid-template-columns: 1fr;
       }
-      .cinema-hero { min-height: 88vh; padding-top: 110px; }
+      .cinema-hero { min-height: 86svh; padding-top: 180px; padding-bottom: var(--space-xl); }
       .cinema-hero-scrim {
-        background: linear-gradient(180deg, rgba(14, 12, 12, 0.76) 0%, rgba(16, 14, 14, 0.68) 48%, rgba(12, 10, 10, 0.86) 100%);
+        background: linear-gradient(
+          180deg,
+          rgba(14, 12, 12, 0.58) 0%,
+          rgba(14, 12, 12, 0.16) 20%,
+          rgba(14, 12, 12, 0.58) 38%,
+          rgba(14, 12, 12, 0.82) 56%,
+          rgba(12, 10, 10, 0.95) 100%
+        );
       }
       .day-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
@@ -1790,14 +1797,55 @@
       .nav-row.is-open { display: flex; }
       .nav-link { width: 100%; padding-block: var(--space-sm); }
       .nav-row .nav-cta-pill { width: 100%; margin-top: var(--space-xs); }
-      .scroll-cue {
+      .cinema-hero {
+        min-height: 84svh;
+        padding-top: clamp(200px, 34svh, 290px);
+        padding-bottom: var(--space-xl);
+      }
+      .cinema-hero-media img { object-position: 72% 24%; }
+      .hero-eyebrow {
         font-size: 0.6875rem;
         letter-spacing: 0.14em;
-        gap: var(--space-sm);
-        margin-top: var(--space-lg);
-        flex-wrap: wrap;
+        margin-bottom: var(--space-sm);
+        white-space: nowrap;
+        color: #f3c4c7;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.72);
       }
-      .scroll-pulse-line { width: 24px; }
+      .hero-eyebrow-line { width: 20px; flex-shrink: 0; }
+      .cinema-hero .display {
+        font-size: clamp(2.35rem, 1.5rem + 4vw, 3.1rem);
+        line-height: 1.04;
+      }
+      .cinema-hero .lede {
+        font-size: 0.96875rem;
+        line-height: 1.55;
+        margin-top: var(--space-md);
+        max-width: 34ch;
+        color: rgba(247, 244, 239, 0.86);
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+        margin-top: var(--space-lg);
+      }
+      .hero-actions .btn-crimson { width: 100%; }
+      .hero-actions .btn-ghost-light {
+        width: auto;
+        border: none;
+        background: transparent;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        padding: var(--space-xs) 0;
+        min-height: 44px;
+        color: rgba(247, 244, 239, 0.90);
+        text-decoration: underline;
+        text-underline-offset: 6px;
+        text-decoration-color: rgba(247, 244, 239, 0.45);
+        text-decoration-thickness: 1px;
+      }
+      .hero-actions .btn-ghost-light::before { display: none; }
+      .scroll-cue { display: none; }
       .filter-bar {
         flex-wrap: nowrap;
         overflow-x: auto;
@@ -1881,14 +1929,22 @@
       .header-wrap.is-scrolled .brand-wordmark { font-size: 1.05rem; }
       .brand-sub { font-size: 0.56rem; letter-spacing: 0.05em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .mobile-menu-toggle { padding-inline: 0.65rem; font-size: 0.6875rem; letter-spacing: 0.14em; }
-      .cinema-hero { min-height: auto; padding-top: 88px; padding-bottom: var(--space-lg); }
-      .cinema-hero .display { font-size: 2.35rem; }
-      .cinema-hero .lede { font-size: 0.98rem; line-height: 1.5; margin-top: var(--space-md); }
-      .hero-actions { margin-top: var(--space-md); gap: var(--space-sm); }
-      .hero-actions .btn { width: 100%; }
+      .hero-eyebrow { font-size: 0.625rem; letter-spacing: 0.1em; }
+      .hero-eyebrow-line { width: 14px; }
       .week-nav { gap: var(--space-xs); }
       .week-nav .btn { padding-inline: 5px; gap: 3px; font-size: 0.625rem; letter-spacing: 0.03em; }
       .service-bubble { width: 132px; height: 132px; }
+    }
+
+    @media (max-width: 350px) {
+      .hero-eyebrow-line { display: none; }
+    }
+
+    @media (max-height: 640px) and (max-width: 760px) {
+      .cinema-hero { min-height: 100svh; padding-top: 104px; padding-bottom: var(--space-md); }
+      .cinema-hero .display { font-size: 2.2rem; }
+      .cinema-hero .lede { font-size: 0.92rem; line-height: 1.48; margin-top: var(--space-sm); }
+      .hero-actions { margin-top: var(--space-md); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1974,7 +2030,7 @@
         <div>
           <div class="hero-eyebrow label">
             <span class="hero-eyebrow-line"></span>
-            <span>Hershey, Pennsylvania · Family-Owned Since 2007</span>
+            <span>Hershey, PA · Family-Owned Since 2007</span>
           </div>
           <h1 class="display">
             Precision craft,<br><em>tailored</em> to Hershey.
