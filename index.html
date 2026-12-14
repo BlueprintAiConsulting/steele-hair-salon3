@@ -678,6 +678,20 @@
       align-items: center;
       gap: var(--space-sm);
     }
+    .scroll-cue-phone {
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .scroll-cue-phone:hover {
+      color: #ffffff;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
     .scroll-pulse-line {
       width: 44px;
       height: 1px;
@@ -1130,6 +1144,7 @@
       gap: var(--space-md);
       margin-bottom: var(--space-md);
     }
+    .week-nav .btn { padding: 0 var(--space-md); min-height: 44px; white-space: nowrap; }
     .day-strip {
       display: grid;
       grid-template-columns: repeat(7, minmax(0, 1fr));
@@ -1214,6 +1229,27 @@
       flex-direction: column;
       gap: var(--space-sm);
     }
+    .saved-bookings-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-xs) var(--space-md);
+    }
+    .saved-bookings-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      flex-shrink: 0;
+    }
+    .saved-mini-btn {
+      min-height: 44px;
+      min-width: 44px;
+      justify-content: center;
+      padding-inline: 8px;
+      font-size: 0.72rem;
+      flex-shrink: 0;
+    }
     .saved-booking-item {
       border-bottom: var(--rule-stone);
       padding-bottom: var(--space-sm);
@@ -1221,6 +1257,14 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: var(--space-sm);
+    }
+    .saved-booking-item > div { min-width: 0; flex: 1 1 auto; }
+    .saved-booking-item .link-action {
+      flex-shrink: 0;
+      min-height: 44px;
+      min-width: 44px;
+      justify-content: center;
+      padding-inline: 8px;
     }
 
     /* Reviews with Cross-Fade Transition */
@@ -1277,6 +1321,7 @@
       border-top: var(--rule-stone);
       padding-top: var(--space-md);
     }
+    .review-controls .btn { min-height: 44px; white-space: nowrap; }
 
     /* Location & Hours */
     .location-grid {
@@ -1307,7 +1352,19 @@
       text-align: left;
     }
     .hours-table th { font-weight: 400; color: var(--on-surface); }
-    .hours-table td { text-align: right; font-variant-numeric: tabular-nums; color: var(--on-surface-variant); }
+    .hours-table td {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface-variant);
+      white-space: nowrap;
+      padding-left: var(--space-sm);
+    }
+    .hours-note {
+      display: block;
+      color: var(--secondary);
+      font-size: 0.8125rem;
+      margin-top: 2px;
+    }
     .hours-table tr.is-today th, .hours-table tr.is-today td {
       color: var(--crimson);
       font-weight: 600;
@@ -1317,14 +1374,15 @@
     .visit-actions {
       margin-top: var(--space-lg);
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(max-content, 1.35fr) minmax(0, 1fr);
       gap: var(--space-sm);
     }
     .visit-actions .btn {
       width: 100%;
       padding-inline: var(--space-md);
+      white-space: nowrap;
     }
-    @media (max-width: 480px) {
+    @media (max-width: 520px) {
       .visit-actions { grid-template-columns: 1fr; }
     }
     .stylist-actions {
@@ -1395,10 +1453,25 @@
       gap: var(--space-lg);
     }
     .site-footer-meta { text-align: right; }
+    .footer-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem 0.6rem;
+    }
+    .footer-meta-social {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.2rem 0.45rem;
+    }
     .footer-link {
       color: inherit;
       text-decoration: underline;
       text-underline-offset: 4px;
+      padding-block: 4px;
+      display: inline-block;
     }
     .footer-link:hover { color: #ffffff; }
 
@@ -1421,6 +1494,9 @@
         grid-template-columns: 1fr;
       }
       .cinema-hero { min-height: 88vh; padding-top: 110px; }
+      .cinema-hero-scrim {
+        background: linear-gradient(180deg, rgba(14, 12, 12, 0.76) 0%, rgba(16, 14, 14, 0.68) 48%, rgba(12, 10, 10, 0.86) 100%);
+      }
       .day-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
 
@@ -1450,19 +1526,113 @@
         background-color: rgba(18, 16, 16, 0.96);
         color: var(--noir-ink);
         border: 1px solid rgba(247, 244, 239, 0.16);
+        box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
       }
       .header-wrap.is-scrolled .nav-row {
         background-color: var(--background);
         color: var(--on-surface);
         border: var(--rule-stone);
+        box-shadow: 0 18px 40px rgba(17, 17, 17, 0.14);
       }
       .nav-row.is-open { display: flex; }
       .nav-link { width: 100%; padding-block: var(--space-sm); }
+      .nav-row .nav-cta-pill { width: 100%; margin-top: var(--space-xs); }
+      .scroll-cue {
+        font-size: 0.6875rem;
+        letter-spacing: 0.14em;
+        gap: var(--space-sm);
+        margin-top: var(--space-lg);
+        flex-wrap: wrap;
+      }
+      .scroll-pulse-line { width: 24px; }
+      .filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: var(--space-sm);
+        margin-inline: calc(var(--space-md) * -1);
+        padding-inline: var(--space-md);
+      }
+      .filter-bar::-webkit-scrollbar { display: none; }
+      .filter-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        padding: var(--space-xs) var(--space-md);
+        letter-spacing: 0.14em;
+      }
+      .service-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+      }
+      .step-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+      .week-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-sm);
+      }
+      .week-nav-note {
+        grid-column: 1 / -1;
+        order: -1;
+        text-align: center;
+        font-size: 0.6875rem;
+        letter-spacing: 0.12em;
+      }
+      .week-nav .btn {
+        width: 100%;
+        padding-inline: var(--space-sm);
+        letter-spacing: 0.08em;
+        font-size: 0.6875rem;
+      }
+      .day-strip {
+        display: flex;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+        gap: var(--space-xs);
+        padding-bottom: 4px;
+      }
+      .day-strip::-webkit-scrollbar { display: none; }
+      .day-btn { flex: 0 0 84px; scroll-snap-align: start; }
+      #sum-duration { white-space: nowrap; }
+      .summary-row dd { max-width: 62%; }
+      .btn { padding-inline: var(--space-md); letter-spacing: 0.14em; }
+      .map-svg-wrap { padding: var(--space-xs); min-height: 0; }
       .booking-studio, .review-carousel-box { padding: var(--space-md); }
       .field-grid, .team-grid { grid-template-columns: 1fr; }
-      .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .floating-book-fab { display: none; }
       .site-footer-meta { text-align: left; }
+      .footer-meta-social { justify-content: flex-start; }
+      .reveal-item { transform: translateY(14px); transition-duration: 360ms; }
+    }
+
+    @media (max-width: 520px) {
+      .review-controls {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--space-sm);
+      }
+      .review-controls .btn { width: 100%; }
+    }
+
+    @media (max-width: 400px) {
+      .brand-wordmark { font-size: 1.12rem; white-space: nowrap; }
+      .header-wrap.is-scrolled .brand-wordmark { font-size: 1.05rem; }
+      .brand-sub { font-size: 0.56rem; letter-spacing: 0.05em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .mobile-menu-toggle { padding-inline: 0.65rem; font-size: 0.6875rem; letter-spacing: 0.14em; }
+      .cinema-hero { min-height: auto; padding-top: 88px; padding-bottom: var(--space-lg); }
+      .cinema-hero .display { font-size: 2.35rem; }
+      .cinema-hero .lede { font-size: 0.98rem; line-height: 1.5; margin-top: var(--space-md); }
+      .hero-actions { margin-top: var(--space-md); gap: var(--space-sm); }
+      .hero-actions .btn { width: 100%; }
+      .week-nav { gap: var(--space-xs); }
+      .week-nav .btn { padding-inline: 5px; gap: 3px; font-size: 0.625rem; letter-spacing: 0.03em; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1563,12 +1733,12 @@
         </div>
       </div>
 
-      <div class="scroll-cue" aria-hidden="true">
-        <div class="scroll-cue-indicator">
+      <div class="scroll-cue">
+        <div class="scroll-cue-indicator" aria-hidden="true">
           <span class="scroll-pulse-line"></span>
           <span>Scroll to Enter Studio</span>
         </div>
-        <span class="tabular">(717) 520-1505</span>
+        <a href="tel:+17175201505" class="scroll-cue-phone tabular">(717) 520-1505</a>
       </div>
     </section>
 
@@ -2032,12 +2202,12 @@
                   <span class="label" id="week-label" style="color:var(--secondary);">Current Schedule</span>
                 </div>
                 <div class="week-nav">
-                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:44px;" onclick="shiftWeek(-1)" id="prev-week-btn">
+                  <button type="button" class="btn btn-secondary" onclick="shiftWeek(-1)" id="prev-week-btn">
                     <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
                     <span>Current Week</span>
                   </button>
-                  <span class="label" style="color:var(--on-surface-variant);">Mon &amp; Sun Closed · Tue/Thu Open til 7 PM</span>
-                  <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:44px;" onclick="shiftWeek(1)" id="next-week-btn">
+                  <span class="label week-nav-note" style="color:var(--on-surface-variant);">Mon &amp; Sun Closed · Tue/Thu Open til 7 PM</span>
+                  <button type="button" class="btn btn-secondary" onclick="shiftWeek(1)" id="next-week-btn">
                     <span>Next Week</span>
                     <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
                   </button>
@@ -2094,15 +2264,15 @@
               </button>
 
               <p class="body-copy" style="font-size:0.875rem;">
-                Closed select Saturdays. Front desk confirmation and rescheduling also available at (717) 520-1505.
+                Closed select Saturdays. Front desk confirmation and rescheduling also available at <a href="tel:+17175201505" class="inline-contact-link" style="white-space:nowrap;">(717) 520-1505</a>.
               </p>
 
               <div class="saved-bookings-list">
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:var(--space-sm);">
+                <div class="saved-bookings-header">
                   <span class="label">Saved Requests (<span id="saved-count" class="tabular">0</span>)</span>
-                  <div style="display:flex;gap:var(--space-sm);">
-                    <button type="button" class="link-action" style="min-height:44px;padding-inline:6px;font-size:0.6875rem;" onclick="exportBookings()">Export</button>
-                    <button type="button" class="link-action" style="min-height:44px;padding-inline:6px;font-size:0.6875rem;" id="clear-bookings-btn" onclick="clearAllBookings(this)">Clear</button>
+                  <div class="saved-bookings-actions">
+                    <button type="button" class="link-action saved-mini-btn" onclick="exportBookings()">Export</button>
+                    <button type="button" class="link-action saved-mini-btn" id="clear-bookings-btn" onclick="clearAllBookings(this)">Clear</button>
                   </div>
                 </div>
                 <div id="saved-bookings-container">
@@ -2155,11 +2325,11 @@
               </div>
             </div>
             <div class="review-controls">
-              <button type="button" class="btn btn-secondary" style="min-height:44px;" onclick="stepReview(-1)">
+              <button type="button" class="btn btn-secondary" onclick="stepReview(-1)">
                 <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
                 <span>Previous</span>
               </button>
-              <button type="button" class="btn btn-secondary" style="min-height:44px;" onclick="stepReview(1)">
+              <button type="button" class="btn btn-secondary" onclick="stepReview(1)">
                 <span>Next Perspective</span>
                 <svg class="ui-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </button>
@@ -2191,22 +2361,22 @@
                 <line x1="260" y1="0" x2="260" y2="300" stroke="var(--outline-variant)" stroke-width="0.75"/>
                 <line x1="390" y1="0" x2="390" y2="300" stroke="var(--outline-variant)" stroke-width="0.75"/>
                 <path d="M 20 38 L 500 54" stroke="var(--outline)" stroke-width="2" fill="none"/>
-                <text x="28" y="29" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="10" letter-spacing="2.2">W CHOCOLATE AVE (US-422) · TOWARD DOWNTOWN HERSHEY →</text>
+                <text x="24" y="28" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="12" letter-spacing="1.0">W CHOCOLATE AVE (US-422) · TOWARD DOWNTOWN HERSHEY →</text>
                 <path d="M 110 42 L 110 235 L 430 235" stroke="var(--outline)" stroke-width="1.2" fill="none"/>
-                <text x="122" y="252" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.8">BRIARCREST SQUARE PARKING &amp; COURTYARD</text>
+                <text x="114" y="256" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="12" letter-spacing="1.0">BRIARCREST SQUARE PARKING &amp; COURTYARD</text>
                 <rect x="145" y="102" width="270" height="92" fill="var(--background)" stroke="var(--outline)" stroke-width="1"/>
                 <line x1="235" y1="102" x2="235" y2="194" stroke="var(--outline-variant)" stroke-width="1"/>
                 <line x1="325" y1="102" x2="325" y2="194" stroke="var(--outline-variant)" stroke-width="1"/>
                 <rect x="145" y="102" width="90" height="92" fill="var(--crimson)"/>
-                <text x="190" y="138" text-anchor="middle" fill="var(--on-primary)" font-family="Bodoni Moda, serif" font-size="14">Steele</text>
-                <text x="190" y="156" text-anchor="middle" fill="var(--on-primary)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.8">SUITE 15</text>
-                <circle cx="190" cy="174" r="4" fill="var(--on-primary)"/>
-                <text x="280" y="144" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.4">SUITE 21</text>
-                <text x="280" y="158" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="9">LN Nails</text>
-                <text x="370" y="144" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.4">SUITE 23</text>
-                <text x="370" y="158" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="9">Briarcrest Sq</text>
-                <line x1="455" y1="265" x2="495" y2="265" stroke="var(--outline)" stroke-width="1"/>
-                <text x="495" y="280" text-anchor="end" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="8" letter-spacing="1.5">HERSHEY, PA 17033</text>
+                <text x="190" y="138" text-anchor="middle" fill="var(--on-primary)" font-family="Bodoni Moda, serif" font-size="18">Steele</text>
+                <text x="190" y="158" text-anchor="middle" fill="var(--on-primary)" font-family="Jost, sans-serif" font-size="12" letter-spacing="1.1">SUITE 15</text>
+                <circle cx="190" cy="176" r="4" fill="var(--on-primary)"/>
+                <text x="280" y="142" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="12" letter-spacing="1.0">SUITE 21</text>
+                <text x="280" y="160" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="12">LN Nails</text>
+                <text x="370" y="142" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="12" letter-spacing="1.0">SUITE 23</text>
+                <text x="370" y="160" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="11.5">Briarcrest Sq</text>
+                <line x1="455" y1="265" x2="498" y2="265" stroke="var(--outline)" stroke-width="1"/>
+                <text x="498" y="284" text-anchor="end" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="11.5" letter-spacing="1.1">HERSHEY, PA 17033</text>
               </svg>
             </div>
             <figcaption style="margin-top:var(--space-sm);font-size:0.9375rem;color:var(--on-surface-variant);">
@@ -2228,7 +2398,7 @@
                 <tr data-day="3"><th>Wednesday</th><td>9:00 am – 6:00 pm</td></tr>
                 <tr data-day="4"><th>Thursday</th><td>9:00 am – 7:00 pm</td></tr>
                 <tr data-day="5"><th>Friday</th><td>9:00 am – 6:00 pm</td></tr>
-                <tr data-day="6"><th>Saturday <span style="color:var(--secondary);font-size:0.8125rem;">(*Closed select Saturdays)</span></th><td>9:00 am – 3:00 pm</td></tr>
+                <tr data-day="6"><th>Saturday <span class="hours-note">*Closed select Saturdays</span></th><td>9:00 am – 3:00 pm</td></tr>
                 <tr data-day="0"><th>Sunday</th><td>Closed</td></tr>
               </tbody>
             </table>
@@ -2260,14 +2430,17 @@
     <div class="site-footer-inner">
       <div>
         <div class="brand-wordmark" style="font-size:1.4rem;color:#ffffff;">Steele Hair Salon</div>
-        <div class="label" style="color:#e8b0b3;margin-top:var(--space-xs);">
-          15 Briarcrest Sq, Hershey, PA 17033 · <a href="tel:+17175201505" class="footer-link">(717) 520-1505</a> · Est. July 2007
+        <div class="label footer-line" style="color:#e8b0b3;margin-top:var(--space-xs);">
+          <span style="white-space:nowrap;">15 Briarcrest Sq, Hershey, PA 17033</span>
+          <a href="tel:+17175201505" class="footer-link" style="white-space:nowrap;">(717) 520-1505</a>
+          <span style="white-space:nowrap;">Est. July 2007</span>
         </div>
       </div>
       <div class="site-footer-meta">
         <div class="label" style="color:var(--noir-ink);">&copy; <span id="footer-year">2026</span> Steele Hair Salon</div>
-        <div style="font-size:0.875rem;margin-top:4px;color:var(--noir-muted);">
-          <a href="https://www.instagram.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a> &amp; <a href="https://www.facebook.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a>: @steelehairsalon · Hershey, PA
+        <div class="footer-meta-social" style="font-size:0.875rem;margin-top:4px;color:var(--noir-muted);">
+          <span style="white-space:nowrap;"><a href="https://www.instagram.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a> &amp; <a href="https://www.facebook.com/steelehairsalon" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a>: @steelehairsalon</span>
+          <span style="white-space:nowrap;">Hershey, PA</span>
         </div>
       </div>
     </div>
