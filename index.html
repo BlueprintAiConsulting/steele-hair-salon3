@@ -165,6 +165,51 @@
       outline: 2px solid var(--focus);
       outline-offset: 3px;
     }
+    .header-wrap:not(.is-scrolled) :focus-visible,
+    .cinema-hero :focus-visible,
+    .noir-band :focus-visible,
+    .site-footer :focus-visible {
+      outline: 2px solid var(--noir-ink);
+      outline-offset: 3px;
+    }
+    .btn-crimson:focus-visible,
+    .header-wrap.is-scrolled .nav-cta-pill:focus-visible,
+    .filter-btn[aria-pressed="true"]:focus-visible,
+    .day-btn.selected:focus-visible,
+    .floating-book-fab:focus-visible {
+      outline: 2px solid var(--on-surface);
+      outline-offset: 3px;
+    }
+    .cinema-hero .btn-crimson:focus-visible {
+      outline-color: var(--noir-ink);
+    }
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: var(--space-md);
+      z-index: 10000;
+      background-color: var(--noir-surface);
+      color: var(--noir-ink);
+      border: 2px solid var(--crimson-bright);
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+    }
+    .skip-link:focus-visible {
+      top: var(--space-md);
+      outline: 2px solid var(--noir-ink);
+      outline-offset: 3px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
 
     /* Subtle Film Grain Overlay for Editorial Texture */
     .film-grain {
@@ -188,12 +233,16 @@
       align-items: center;
       justify-content: center;
       gap: var(--space-sm);
-      transition: transform 950ms var(--ease-curtain), opacity 600ms ease;
+      transition: transform 620ms var(--ease-curtain), opacity 450ms ease;
       will-change: transform;
     }
     .cinema-curtain.is-lifted {
       transform: translateY(-100%);
       pointer-events: none;
+    }
+    .cinema-curtain.is-done {
+      display: none;
+      will-change: auto;
     }
     .curtain-crest {
       font-family: var(--font-headline);
@@ -535,13 +584,18 @@
       z-index: 0;
       overflow: hidden;
     }
+    .cinema-hero-parallax {
+      position: absolute;
+      inset: -10% 0 -10% 0;
+      will-change: transform;
+    }
     .cinema-hero-media img {
       width: 100%;
-      height: 108%;
+      height: 100%;
       object-fit: cover;
       object-position: 58% 42%;
       filter: contrast(1.04) saturate(1.03);
-      transform: scale(1.08);
+      transform: scale(1.04);
       animation: kenBurnsHero 22s ease-in-out infinite alternate;
       will-change: transform;
     }
@@ -1081,9 +1135,20 @@
     .atelier-select { padding-right: var(--space-lg); cursor: pointer; }
     .atelier-textarea { resize: vertical; min-height: 76px; }
     .atelier-input:focus, .atelier-select:focus, .atelier-textarea:focus {
-      outline: none;
       border-bottom-color: var(--crimson);
       background-color: var(--background);
+    }
+    .atelier-input:focus:not(:focus-visible),
+    .atelier-select:focus:not(:focus-visible),
+    .atelier-textarea:focus:not(:focus-visible) {
+      outline: none;
+    }
+    .atelier-input:focus-visible, .atelier-select:focus-visible, .atelier-textarea:focus-visible {
+      outline: 2px solid var(--crimson);
+      outline-offset: 2px;
+    }
+    .atelier-input[aria-invalid="true"] {
+      border-bottom-color: var(--error);
     }
 
     .week-nav {
@@ -1281,7 +1346,7 @@
     .floating-book-fab {
       position: fixed;
       right: 24px;
-      bottom: 24px;
+      bottom: max(24px, env(safe-area-inset-bottom));
       z-index: 180;
       background-color: var(--crimson);
       color: #ffffff;
@@ -1293,12 +1358,14 @@
       align-items: center;
       gap: var(--space-sm);
       opacity: 0;
+      visibility: hidden;
       transform: translateY(20px);
       pointer-events: none;
-      transition: opacity 320ms var(--ease-cinematic), transform 320ms var(--ease-cinematic), background-color 220ms ease;
+      transition: opacity 320ms var(--ease-cinematic), transform 320ms var(--ease-cinematic), visibility 320ms var(--ease-cinematic), background-color 220ms ease;
     }
     .floating-book-fab.is-shown {
       opacity: 1;
+      visibility: visible;
       transform: translateY(0);
       pointer-events: auto;
     }
@@ -1348,8 +1415,17 @@
       .page-shell, .site-header, .cinema-hero-content, .scroll-cue, .site-footer-inner {
         padding-inline: var(--space-md);
       }
-      .site-header { flex-wrap: wrap; }
-      .mobile-menu-toggle { display: inline-flex; }
+      .site-header,
+      .header-wrap.is-scrolled .site-header {
+        flex-wrap: wrap;
+        padding-block: 0.72rem;
+        gap: var(--space-sm);
+      }
+      .brand-mark { flex: 1 1 0; min-width: 0; }
+      .brand-wordmark { font-size: 1.25rem; }
+      .header-wrap.is-scrolled .brand-wordmark { font-size: 1.15rem; }
+      .brand-sub { font-size: 0.625rem; letter-spacing: 0.08em; line-height: 1.25; }
+      .mobile-menu-toggle { display: inline-flex; flex-shrink: 0; min-height: 44px; }
       .nav-row {
         display: none;
         width: 100%;
@@ -1372,7 +1448,7 @@
       .booking-studio, .review-carousel-box { padding: var(--space-md); }
       .field-grid, .team-grid, .hero-metrics-strip { grid-template-columns: 1fr; }
       .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .floating-book-fab { right: 16px; bottom: 16px; padding: 0.7rem 1.1rem; }
+      .floating-book-fab { display: none; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1385,6 +1461,12 @@
       .reveal-item { opacity: 1; transform: none; }
     }
   </style>
+  <noscript>
+    <style>
+      .cinema-curtain { display: none !important; }
+      .reveal-item { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
 </head>
 <body id="top">
 
@@ -1398,6 +1480,8 @@
     <div class="curtain-line"></div>
   </div>
 
+  <a href="#main-content" class="skip-link label">Skip to main content</a>
+
   <!-- Fixed Adaptive Glassmorphic Header -->
   <div class="header-wrap" id="header-wrap">
     <header class="site-header">
@@ -1408,7 +1492,7 @@
 
       <button type="button" class="mobile-menu-toggle label" id="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav()">
         <span>Menu</span>
-        <i data-lucide="menu" style="width:15px;height:15px;"></i>
+        <i data-lucide="menu" aria-hidden="true" style="width:15px;height:15px;"></i>
       </button>
 
       <nav class="nav-row" id="primary-nav" aria-label="Primary salon navigation">
@@ -1425,95 +1509,97 @@
     </div>
   </div>
 
-  <!-- 1. Full-Bleed Cinematic Hero Stage with Ken Burns & Parallax -->
-  <section class="cinema-hero" aria-label="Steele Hair Salon Hero">
-    <div class="cinema-hero-media">
-      <img
-        id="hero-parallax-img"
-        src="assets/steele-interior-hero.webp"
-        alt="Sunlit interior of Steele Hair Salon at 15 Briarcrest Square featuring white walls, natural wood trim, a polished chrome chandelier, round suspended mirror, and crimson-framed Steele Hair Salon The Next Level chalkboard"
-        width="1600"
-        height="1066"
-        fetchpriority="high"
-        decoding="async"
-      >
-    </div>
-    <div class="cinema-hero-scrim" aria-hidden="true"></div>
-
-    <div class="cinema-hero-content">
-      <div>
-        <div class="hero-eyebrow label">
-          <span class="hero-eyebrow-line"></span>
-          <span>Hershey, Pennsylvania · Family-Owned Since 2007</span>
-        </div>
-        <h1 class="display">
-          Precision craft,<br><em>tailored</em> to Hershey.
-        </h1>
-        <p class="lede">
-          Over seventeen years at Briarcrest Square and fifty years of combined studio leadership from brothers Jonah and Elisha—elevated from first consultation to restorative finish.
-        </p>
-        <div class="hero-actions">
-          <a href="#booking" class="btn btn-crimson">
-            <span>Book via MINDBODY</span>
-            <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
-          </a>
-          <a href="#services" class="btn btn-ghost-light">Explore 6 Disciplines</a>
+  <main id="main-content">
+    <!-- 1. Full-Bleed Cinematic Hero Stage with Ken Burns & Parallax -->
+    <section class="cinema-hero" aria-label="Steele Hair Salon Hero">
+      <div class="cinema-hero-media">
+        <div class="cinema-hero-parallax" id="hero-parallax-layer">
+          <img
+            id="hero-parallax-img"
+            src="assets/steele-interior-hero.webp"
+            alt="Sunlit interior of Steele Hair Salon at 15 Briarcrest Square featuring white walls, natural wood trim, a polished chrome chandelier, round suspended mirror, and crimson-framed Steele Hair Salon The Next Level chalkboard"
+            width="1600"
+            height="1066"
+            fetchpriority="high"
+            decoding="async"
+          >
         </div>
       </div>
+      <div class="cinema-hero-scrim" aria-hidden="true"></div>
 
-      <aside class="hero-atelier-card" aria-label="Salon Heritage Highlights">
+      <div class="cinema-hero-content">
         <div>
-          <span class="label" style="color:#e8b0b3;">Suite 15 · Briarcrest Square</span>
-          <h2 class="subhead" style="color:#ffffff;margin-top:4px;">Unhurried Consultations &amp; Master Color</h2>
-          <p style="margin:6px 0 0;font-size:0.92rem;color:var(--noir-muted);">
-            Open Tuesday &amp; Thursday evenings until 7:00 PM. Formulated exclusively with Kevin Murphy, Aveda, and Wella.
+          <div class="hero-eyebrow label">
+            <span class="hero-eyebrow-line"></span>
+            <span>Hershey, Pennsylvania · Family-Owned Since 2007</span>
+          </div>
+          <h1 class="display">
+            Precision craft,<br><em>tailored</em> to Hershey.
+          </h1>
+          <p class="lede">
+            Over seventeen years at Briarcrest Square and fifty years of combined studio leadership from brothers Jonah and Elisha—elevated from first consultation to restorative finish.
           </p>
-        </div>
-        <div class="hero-metrics-strip">
-          <div>
-            <div class="hero-stat-num tabular" data-count="17" data-suffix="+ Yrs">17+ Yrs</div>
-            <div class="hero-stat-lbl">Est. July 2007</div>
-          </div>
-          <div>
-            <div class="hero-stat-num tabular" data-count="50" data-suffix="+ Yrs">50+ Yrs</div>
-            <div class="hero-stat-lbl">Jonah &amp; Elisha</div>
-          </div>
-          <div>
-            <div class="hero-stat-num tabular">4.2 ★</div>
-            <div class="hero-stat-lbl">Hershey Reputation</div>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-crimson">
+              <span>Book via MINDBODY</span>
+              <i data-lucide="arrow-right" aria-hidden="true" style="width:15px;height:15px;"></i>
+            </a>
+            <a href="#services" class="btn btn-ghost-light">Explore 6 Disciplines</a>
           </div>
         </div>
-      </aside>
-    </div>
 
-    <div class="scroll-cue" aria-hidden="true">
-      <div class="scroll-cue-indicator">
-        <span class="scroll-pulse-line"></span>
-        <span>Scroll to Enter Studio</span>
+        <aside class="hero-atelier-card" aria-label="Salon Heritage Highlights">
+          <div>
+            <span class="label" style="color:#e8b0b3;">Suite 15 · Briarcrest Square</span>
+            <h2 class="subhead" style="color:#ffffff;margin-top:4px;">Unhurried Consultations &amp; Master Color</h2>
+            <p style="margin:6px 0 0;font-size:0.92rem;color:var(--noir-muted);">
+              Open Tuesday &amp; Thursday evenings until 7:00 PM. Formulated exclusively with Kevin Murphy, Aveda, and Wella.
+            </p>
+          </div>
+          <div class="hero-metrics-strip">
+            <div>
+              <div class="hero-stat-num tabular" data-count="17" data-suffix="+ Yrs">17+ Yrs</div>
+              <div class="hero-stat-lbl">Est. July 2007</div>
+            </div>
+            <div>
+              <div class="hero-stat-num tabular" data-count="50" data-suffix="+ Yrs">50+ Yrs</div>
+              <div class="hero-stat-lbl">Jonah &amp; Elisha</div>
+            </div>
+            <div>
+              <div class="hero-stat-num tabular">4.2 ★</div>
+              <div class="hero-stat-lbl">Hershey Reputation</div>
+            </div>
+          </div>
+        </aside>
       </div>
-      <span class="tabular">(717) 520-1505</span>
-    </div>
-  </section>
 
-  <!-- Cinematic Infinite Editorial Marquee -->
-  <div class="atelier-marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span class="marquee-item">Steele Hair Salon · Est. July 2007 <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">15 Briarcrest Square · Hershey, PA <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Precision Cuts &amp; Dimensional Balayage <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Kevin Murphy · Aveda · Wella <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Traditional Barbering &amp; Straight Razor Shaves <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Hair Extensions &amp; Event Styling <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Steele Hair Salon · Est. July 2007 <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">15 Briarcrest Square · Hershey, PA <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Precision Cuts &amp; Dimensional Balayage <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Kevin Murphy · Aveda · Wella <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Traditional Barbering &amp; Straight Razor Shaves <span class="marquee-diamond">✦</span></span>
-      <span class="marquee-item">Hair Extensions &amp; Event Styling <span class="marquee-diamond">✦</span></span>
-    </div>
-  </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-cue-indicator">
+          <span class="scroll-pulse-line"></span>
+          <span>Scroll to Enter Studio</span>
+        </div>
+        <span class="tabular">(717) 520-1505</span>
+      </div>
+    </section>
 
-  <main>
+    <!-- Cinematic Infinite Editorial Marquee -->
+    <div class="atelier-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Steele Hair Salon · Est. July 2007 <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">15 Briarcrest Square · Hershey, PA <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Precision Cuts &amp; Dimensional Balayage <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Kevin Murphy · Aveda · Wella <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Traditional Barbering &amp; Straight Razor Shaves <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Hair Extensions &amp; Event Styling <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Steele Hair Salon · Est. July 2007 <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">15 Briarcrest Square · Hershey, PA <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Precision Cuts &amp; Dimensional Balayage <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Kevin Murphy · Aveda · Wella <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Traditional Barbering &amp; Straight Razor Shaves <span class="marquee-diamond">✦</span></span>
+        <span class="marquee-item">Hair Extensions &amp; Event Styling <span class="marquee-diamond">✦</span></span>
+      </div>
+    </div>
+
     <!-- 2. Brand Heritage & Co-Owner Philosophy -->
     <div class="page-shell">
       <section id="heritage" class="editorial-section">
@@ -1552,7 +1638,7 @@
               >
               <figcaption class="heritage-crest-caption">
                 <span class="label">Founding Salon Crest · Est. July 2007</span>
-                <span class="label tabular" style="color:var(--crimson);">(717) 520-1505</span>
+                <span class="label tabular" style="color:var(--crimson-dark);">(717) 520-1505</span>
               </figcaption>
             </figure>
 
@@ -1590,6 +1676,7 @@
           <button type="button" class="filter-btn" data-cat="barbering" aria-pressed="false" onclick="filterServices('barbering', this)">Barbering</button>
           <button type="button" class="filter-btn" data-cat="aesthetics" aria-pressed="false" onclick="filterServices('aesthetics', this)">Aesthetics &amp; Retail</button>
         </div>
+        <div id="service-filter-status" class="sr-only" role="status" aria-live="polite"></div>
 
         <div class="service-grid" id="service-grid">
           <article class="service-item reveal-item" data-category="cutting">
@@ -1896,12 +1983,12 @@
               <h3 class="subhead" style="margin-top:var(--space-xs);">Reserve Your Briarcrest Square Chair</h3>
             </div>
             <span class="label" style="color:var(--positive);display:inline-flex;align-items:center;gap:var(--space-xs);">
-              <i data-lucide="calendar-check" style="width:14px;height:14px;"></i>
+              <i data-lucide="calendar-check" aria-hidden="true" style="width:14px;height:14px;"></i>
               <span>Synced to Salon Hours (Tue–Sat)</span>
             </span>
           </div>
 
-          <div class="booking-workbench">
+          <form id="booking-form" class="booking-workbench" novalidate onsubmit="event.preventDefault(); confirmBooking();">
             <div>
               <div class="booking-step">
                 <div class="step-heading">
@@ -1949,17 +2036,17 @@
               <div class="booking-step">
                 <div class="step-heading">
                   <span class="label">02 · Select Day &amp; Open Chair Time</span>
-                  <span class="label" id="week-label" style="color:var(--secondary);">Dec 14 – Dec 20, 2026</span>
+                  <span class="label" id="week-label" style="color:var(--secondary);">Current Schedule</span>
                 </div>
                 <div class="week-nav">
                   <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:42px;" onclick="shiftWeek(-1)" id="prev-week-btn">
-                    <i data-lucide="chevron-left" style="width:14px;height:14px;"></i>
+                    <i data-lucide="chevron-left" aria-hidden="true" style="width:14px;height:14px;"></i>
                     <span>Current Week</span>
                   </button>
                   <span class="label" style="color:var(--on-surface-variant);">Mon &amp; Sun Closed · Tue/Thu Open til 7 PM</span>
                   <button type="button" class="btn btn-secondary" style="padding:0 var(--space-md);min-height:42px;" onclick="shiftWeek(1)" id="next-week-btn">
                     <span>Next Week</span>
-                    <i data-lucide="chevron-right" style="width:14px;height:14px;"></i>
+                    <i data-lucide="chevron-right" aria-hidden="true" style="width:14px;height:14px;"></i>
                   </button>
                 </div>
                 <div class="day-strip" id="day-strip" role="group" aria-label="Select appointment day"></div>
@@ -1977,11 +2064,11 @@
                 <div class="field-grid">
                   <div class="field-group">
                     <label for="guest-name" class="label">Full Name</label>
-                    <input id="guest-name" type="text" class="atelier-input" placeholder="e.g. Claire Bennett" oninput="updateSummary()">
+                    <input id="guest-name" type="text" class="atelier-input" placeholder="e.g. Claire Bennett" required aria-required="true" autocomplete="name" aria-describedby="booking-feedback" oninput="this.removeAttribute('aria-invalid'); updateSummary();">
                   </div>
                   <div class="field-group">
                     <label for="guest-contact" class="label">Mobile Phone or Email</label>
-                    <input id="guest-contact" type="text" class="atelier-input" placeholder="e.g. (717) 555-0148" oninput="updateSummary()">
+                    <input id="guest-contact" type="text" class="atelier-input" placeholder="e.g. (717) 555-0148" required aria-required="true" autocomplete="tel" aria-describedby="booking-feedback" oninput="this.removeAttribute('aria-invalid'); updateSummary();">
                   </div>
                   <div class="field-group full-span">
                     <label for="guest-notes" class="label">Consultation Notes (Length, Color History, Goals)</label>
@@ -2008,8 +2095,8 @@
                 Select a service, Tuesday–Saturday day, and chair time to preview instant confirmation.
               </div>
 
-              <button type="button" class="btn btn-primary" style="width:100%;" onclick="confirmBooking()">
-                <i data-lucide="check" style="width:15px;height:15px;"></i>
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                <i data-lucide="check" aria-hidden="true" style="width:15px;height:15px;"></i>
                 <span>Confirm Appointment Request</span>
               </button>
 
@@ -2030,7 +2117,7 @@
                 </div>
               </div>
             </aside>
-          </div>
+          </form>
         </div>
       </section>
 
@@ -2067,7 +2154,7 @@
               <span class="label" id="review-source-label" style="color:var(--crimson);">Featured Client Perspective · 1 of 3</span>
               <span class="label tabular" id="review-index-label">01 / 03</span>
             </div>
-            <div class="review-stage" id="review-stage">
+            <div class="review-stage" id="review-stage" aria-live="polite" aria-atomic="true">
               <blockquote class="review-quote" id="review-quote-text"></blockquote>
               <div>
                 <div id="review-author" style="font-weight:500;"></div>
@@ -2076,12 +2163,12 @@
             </div>
             <div class="review-controls">
               <button type="button" class="btn btn-secondary" style="min-height:42px;" onclick="stepReview(-1)">
-                <i data-lucide="arrow-left" style="width:14px;height:14px;"></i>
+                <i data-lucide="arrow-left" aria-hidden="true" style="width:14px;height:14px;"></i>
                 <span>Previous</span>
               </button>
               <button type="button" class="btn btn-secondary" style="min-height:42px;" onclick="stepReview(1)">
                 <span>Next Perspective</span>
-                <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+                <i data-lucide="arrow-right" aria-hidden="true" style="width:14px;height:14px;"></i>
               </button>
             </div>
           </div>
@@ -2126,7 +2213,7 @@
                 <text x="370" y="144" text-anchor="middle" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.4">SUITE 23</text>
                 <text x="370" y="158" text-anchor="middle" fill="var(--secondary)" font-family="Jost, sans-serif" font-size="9">Briarcrest Sq</text>
                 <line x1="455" y1="265" x2="495" y2="265" stroke="var(--outline)" stroke-width="1"/>
-                <text x="455" y="280" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="8" letter-spacing="1.5">HERSHEY, PA 17033</text>
+                <text x="495" y="280" text-anchor="end" fill="var(--on-surface-variant)" font-family="Jost, sans-serif" font-size="8" letter-spacing="1.5">HERSHEY, PA 17033</text>
               </svg>
             </div>
             <figcaption style="margin-top:var(--space-sm);font-size:0.9375rem;color:var(--on-surface-variant);">
@@ -2155,12 +2242,12 @@
 
             <div style="margin-top:var(--space-lg);display:flex;flex-wrap:wrap;gap:var(--space-md);align-items:center;">
               <button type="button" class="btn btn-secondary" onclick="copySalonPhone(this)">
-                <i data-lucide="phone" style="width:14px;height:14px;"></i>
+                <i data-lucide="phone" aria-hidden="true" style="width:14px;height:14px;"></i>
                 <span>Copy (717) 520-1505</span>
               </button>
               <a href="https://maps.google.com/?q=15+Briarcrest+Sq+Hershey+PA+17033" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                 <span>Directions</span>
-                <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+                <i data-lucide="external-link" aria-hidden="true" style="width:14px;height:14px;"></i>
               </a>
             </div>
           </div>
@@ -2170,8 +2257,8 @@
   </main>
 
   <!-- Floating Quick-Book Pill -->
-  <a href="#booking" class="floating-book-fab label" id="floating-book-fab" aria-label="Jump to online booking">
-    <i data-lucide="sparkles" style="width:14px;height:14px;"></i>
+  <a href="#booking" class="floating-book-fab label" id="floating-book-fab" aria-label="Jump to online booking" aria-hidden="true" tabindex="-1">
+    <i data-lucide="sparkles" aria-hidden="true" style="width:14px;height:14px;"></i>
     <span>Book Online 24/7</span>
   </a>
 
@@ -2241,32 +2328,72 @@
       6: { open: true, label: '9–3', slots: ['9:00 AM', '10:15 AM', '11:30 AM', '1:00 PM', '2:00 PM'] }
     };
 
-    const WEEKS = [
-      {
-        label: 'Dec 14 – Dec 20, 2026',
-        days: [
-          { dow: 1, name: 'Mon', date: 'Dec 14' },
-          { dow: 2, name: 'Tue', date: 'Dec 15' },
-          { dow: 3, name: 'Wed', date: 'Dec 16' },
-          { dow: 4, name: 'Thu', date: 'Dec 17' },
-          { dow: 5, name: 'Fri', date: 'Dec 18' },
-          { dow: 6, name: 'Sat', date: 'Dec 19' },
-          { dow: 0, name: 'Sun', date: 'Dec 20' }
-        ]
-      },
-      {
-        label: 'Dec 21 – Dec 27, 2026',
-        days: [
-          { dow: 1, name: 'Mon', date: 'Dec 21' },
-          { dow: 2, name: 'Tue', date: 'Dec 22' },
-          { dow: 3, name: 'Wed', date: 'Dec 23' },
-          { dow: 4, name: 'Thu', date: 'Dec 24' },
-          { dow: 5, name: 'Fri', date: 'Dec 25' },
-          { dow: 6, name: 'Sat', date: 'Dec 26' },
-          { dow: 0, name: 'Sun', date: 'Dec 27' }
-        ]
+    const PREFERS_REDUCED_MOTION = () => Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+    function getHersheyNow() {
+      const now = new Date();
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        year: 'numeric',
+        month: 'numeric',
+        day: 'numeric',
+        weekday: 'short',
+        hour: 'numeric',
+        hourCycle: 'h23'
+      }).formatToParts(now);
+      const map = {};
+      parts.forEach(p => { map[p.type] = p.value; });
+      const dowMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      const hourNum = Number(map.hour);
+      return {
+        year: Number(map.year),
+        month: Number(map.month),
+        day: Number(map.day),
+        dow: dowMap[map.weekday] ?? now.getDay(),
+        hour: hourNum === 24 ? 0 : hourNum
+      };
+    }
+
+    function buildRollingWeeks() {
+      const hNow = getHersheyNow();
+      const todayUtc = Date.UTC(hNow.year, hNow.month - 1, hNow.day, 12, 0, 0);
+      const startOffsetDays = hNow.dow === 0 ? 1 : (1 - hNow.dow);
+      const baseMondayUtc = todayUtc + startOffsetDays * 86400000;
+      const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      const fmtShort = new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric' });
+      const weeks = [];
+
+      for (let w = 0; w < 2; w++) {
+        const weekMondayUtc = baseMondayUtc + w * 7 * 86400000;
+        const days = [];
+        for (let d = 0; d < 7; d++) {
+          const dayUtc = weekMondayUtc + d * 86400000;
+          const dt = new Date(dayUtc);
+          const dow = dt.getUTCDay();
+          days.push({
+            dow,
+            name: dayNames[dow],
+            date: fmtShort.format(dt),
+            year: dt.getUTCFullYear(),
+            isPast: dayUtc < todayUtc
+          });
+        }
+        const firstDay = days[0];
+        const lastDay = days[6];
+        const label = firstDay.year === lastDay.year
+          ? `${firstDay.date} – ${lastDay.date}, ${lastDay.year}`
+          : `${firstDay.date}, ${firstDay.year} – ${lastDay.date}, ${lastDay.year}`;
+        weeks.push({ label, days });
       }
-    ];
+      return weeks;
+    }
+
+    function findFirstOpenDayIndex(week) {
+      if (!week || !Array.isArray(week.days)) return -1;
+      return week.days.findIndex(d => SALON_HOURS[d.dow]?.open && !d.isPast);
+    }
+
+    const WEEKS = buildRollingWeeks();
 
     const REVIEWS = [
       {
@@ -2300,16 +2427,36 @@
     function runOpeningCurtain() {
       const curtain = document.getElementById('cinema-curtain');
       if (!curtain) return;
+      let alreadySeen = false;
+      try {
+        alreadySeen = sessionStorage.getItem('steele_curtain_seen') === '1';
+      } catch (e) {}
+      if (PREFERS_REDUCED_MOTION() || alreadySeen) {
+        curtain.classList.add('is-lifted', 'is-done');
+        animateCounters();
+        return;
+      }
       setTimeout(() => {
         curtain.classList.add('is-lifted');
+        try {
+          sessionStorage.setItem('steele_curtain_seen', '1');
+        } catch (e) {}
         animateCounters();
-      }, 920);
+        const finishCurtain = () => curtain.classList.add('is-done');
+        curtain.addEventListener('transitionend', finishCurtain, { once: true });
+        setTimeout(finishCurtain, 750);
+      }, 450);
     }
 
     function animateCounters() {
+      const reduce = PREFERS_REDUCED_MOTION();
       document.querySelectorAll('[data-count]').forEach(el => {
         const target = Number(el.getAttribute('data-count'));
         const suffix = el.getAttribute('data-suffix') || '';
+        if (reduce) {
+          el.textContent = target + suffix;
+          return;
+        }
         const duration = 1100;
         const start = performance.now();
         function tick(now) {
@@ -2337,15 +2484,38 @@
       if (btn) btn.setAttribute('aria-expanded', 'false');
     }
 
+    function setupMobileNavHandlers() {
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          const nav = document.getElementById('primary-nav');
+          const btn = document.getElementById('mobile-menu-btn');
+          if (nav && nav.classList.contains('is-open')) {
+            closeMobileNav();
+            btn?.focus();
+          }
+        }
+      });
+      document.addEventListener('click', function (e) {
+        const nav = document.getElementById('primary-nav');
+        const headerWrap = document.getElementById('header-wrap');
+        if (nav && nav.classList.contains('is-open') && headerWrap && !headerWrap.contains(e.target)) {
+          closeMobileNav();
+        }
+      });
+    }
+
     /* Adaptive Header, Parallax Hero, Scroll Progress & Floating Book FAB */
     function setupCinematicScroll() {
       const headerWrap = document.getElementById('header-wrap');
       const progressBar = document.getElementById('scroll-progress-bar');
-      const heroImg = document.getElementById('hero-parallax-img');
+      const heroParallax = document.getElementById('hero-parallax-layer');
       const fab = document.getElementById('floating-book-fab');
       const bookingSec = document.getElementById('booking');
+      let isBookingInView = false;
+      let scrollTicking = false;
 
-      window.addEventListener('scroll', function () {
+      function updateScrollUI() {
+        scrollTicking = false;
         const y = window.scrollY;
         const heroTrigger = window.innerHeight * 0.72;
         if (headerWrap) headerWrap.classList.toggle('is-scrolled', y > heroTrigger);
@@ -2356,16 +2526,35 @@
           progressBar.style.width = pct + '%';
         }
 
-        if (heroImg && y < window.innerHeight * 1.2) {
-          heroImg.style.transform = `scale(1.08) translate3d(0, ${y * 0.16}px, 0)`;
+        if (heroParallax && !PREFERS_REDUCED_MOTION() && y < window.innerHeight * 1.2) {
+          heroParallax.style.transform = `translate3d(0, ${y * 0.14}px, 0)`;
         }
 
-        if (fab && bookingSec) {
-          const rect = bookingSec.getBoundingClientRect();
-          const inBooking = rect.top < window.innerHeight * 0.75 && rect.bottom > 150;
-          fab.classList.toggle('is-shown', y > 520 && !inBooking);
+        if (fab) {
+          const showFab = y > 520 && !isBookingInView;
+          fab.classList.toggle('is-shown', showFab);
+          fab.setAttribute('aria-hidden', String(!showFab));
+          fab.tabIndex = showFab ? 0 : -1;
+        }
+      }
+
+      if (fab && bookingSec && 'IntersectionObserver' in window) {
+        const bookingObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            isBookingInView = entry.isIntersecting;
+          });
+          updateScrollUI();
+        }, { rootMargin: '0px 0px -15% 0px', threshold: 0.01 });
+        bookingObserver.observe(bookingSec);
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          requestAnimationFrame(updateScrollUI);
         }
       }, { passive: true });
+      updateScrollUI();
 
       const navLinks = document.querySelectorAll('.nav-link[data-section]');
       const sections = Array.from(navLinks)
@@ -2388,10 +2577,17 @@
     function filterServices(category, btnEl) {
       document.querySelectorAll('.filter-btn').forEach(b => b.setAttribute('aria-pressed', 'false'));
       if (btnEl) btnEl.setAttribute('aria-pressed', 'true');
-      document.querySelectorAll('#service-grid .service-item').forEach(item => {
+      const items = document.querySelectorAll('#service-grid .service-item');
+      let visibleCount = 0;
+      items.forEach(item => {
         const match = category === 'all' || item.getAttribute('data-category') === category;
         item.classList.toggle('is-hidden', !match);
+        if (match) visibleCount++;
       });
+      const statusEl = document.getElementById('service-filter-status');
+      if (statusEl) {
+        statusEl.textContent = `Showing ${visibleCount} of ${items.length} salon disciplines.`;
+      }
     }
 
     function preselectBooking(category) {
@@ -2400,7 +2596,7 @@
         catEl.value = category;
         onCategoryChange();
       }
-      document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.getElementById('booking')?.scrollIntoView({ behavior: PREFERS_REDUCED_MOTION() ? 'auto' : 'smooth', block: 'start' });
     }
 
     function chooseStylist(stylistVal) {
@@ -2409,7 +2605,7 @@
         styEl.value = stylistVal;
         onStylistChange();
       }
-      document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.getElementById('booking')?.scrollIntoView({ behavior: PREFERS_REDUCED_MOTION() ? 'auto' : 'smooth', block: 'start' });
     }
 
     function populateTreatments() {
@@ -2453,17 +2649,18 @@
       const nextIdx = appState.weekIndex + delta;
       if (nextIdx < 0 || nextIdx >= WEEKS.length) return;
       appState.weekIndex = nextIdx;
-      appState.selectedDayIndex = 1;
+      const openIdx = findFirstOpenDayIndex(WEEKS[appState.weekIndex]);
+      appState.selectedDayIndex = openIdx >= 0 ? openIdx : 1;
       const dayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
-      const hours = SALON_HOURS[dayObj.dow];
-      appState.selectedSlot = hours.slots.length > 0 ? hours.slots[0] : '';
+      const hours = (dayObj && !dayObj.isPast) ? SALON_HOURS[dayObj.dow] : null;
+      appState.selectedSlot = (hours && hours.slots.length > 0) ? hours.slots[0] : '';
       renderCalendar();
       updateSummary();
     }
 
     function selectDay(dayIdx) {
       const dayObj = WEEKS[appState.weekIndex].days[dayIdx];
-      if (!dayObj) return;
+      if (!dayObj || dayObj.isPast) return;
       const hours = SALON_HOURS[dayObj.dow];
       if (!hours || !hours.open) return;
       appState.selectedDayIndex = dayIdx;
@@ -2492,12 +2689,16 @@
 
       week.days.forEach((d, idx) => {
         const hours = SALON_HOURS[d.dow];
+        const isDisabled = !hours.open || Boolean(d.isPast);
+        const isSelected = idx === appState.selectedDayIndex && !isDisabled;
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'day-btn' + (idx === appState.selectedDayIndex ? ' selected' : '');
-        btn.disabled = !hours.open;
+        btn.className = 'day-btn' + (isSelected ? ' selected' : '');
+        btn.disabled = isDisabled;
+        btn.setAttribute('aria-pressed', String(isSelected));
         btn.onclick = () => selectDay(idx);
-        btn.innerHTML = `<span class="day-name">${d.name}</span><span class="day-date">${d.date}</span><span class="day-status">${hours.label}</span>`;
+        const statusLabel = (d.isPast && hours.open) ? 'Past' : hours.label;
+        btn.innerHTML = `<span class="day-name">${d.name}</span><span class="day-date">${d.date}</span><span class="day-status">${statusLabel}</span>`;
         dayStrip.appendChild(btn);
       });
       renderTimeSlots();
@@ -2510,6 +2711,12 @@
       const styEl = document.getElementById('book-stylist');
       if (!dayObj || !slotGrid) return;
       const hours = SALON_HOURS[dayObj.dow];
+      if (!hours || !hours.open || dayObj.isPast) {
+        if (slotsHeading) slotsHeading.textContent = 'Select an available Tuesday-Saturday day above';
+        slotGrid.innerHTML = '';
+        appState.selectedSlot = '';
+        return;
+      }
       const stylistName = styEl ? styEl.value : 'First Available Specialist';
       if (slotsHeading) slotsHeading.textContent = `${dayObj.name}, ${dayObj.date} · Open Times (${stylistName})`;
 
@@ -2522,9 +2729,11 @@
         appState.selectedSlot = filteredSlots[0] || '';
       }
       filteredSlots.forEach(slot => {
+        const isSelected = slot === appState.selectedSlot;
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'slot-btn' + (slot === appState.selectedSlot ? ' selected' : '');
+        btn.className = 'slot-btn' + (isSelected ? ' selected' : '');
+        btn.setAttribute('aria-pressed', String(isSelected));
         btn.textContent = slot;
         btn.onclick = () => selectSlot(slot);
         slotGrid.appendChild(btn);
@@ -2585,18 +2794,23 @@
       const guestName = nameEl ? nameEl.value.trim() : '';
       const guestContact = contactEl ? contactEl.value.trim() : '';
 
+      nameEl?.removeAttribute('aria-invalid');
+      contactEl?.removeAttribute('aria-invalid');
+
       if (!guestName) {
+        nameEl?.setAttribute('aria-invalid', 'true');
         setFeedback('Missing guest name: please enter your full name so the front desk can hold your chair.', 'error');
         nameEl?.focus();
         return;
       }
       if (!guestContact || guestContact.length < 5) {
+        contactEl?.setAttribute('aria-invalid', 'true');
         setFeedback('Missing contact info: please add a mobile phone number or email for confirmation.', 'error');
         contactEl?.focus();
         return;
       }
-      if (!dayObj || !appState.selectedSlot) {
-        setFeedback('Missing appointment slot: please choose a Tuesday–Saturday time above.', 'error');
+      if (!dayObj || dayObj.isPast || !appState.selectedSlot) {
+        setFeedback('Missing appointment slot: please choose a Tuesday-Saturday time above.', 'error');
         return;
       }
 
@@ -2607,7 +2821,7 @@
         duration: tObj ? tObj.duration : '45 min',
         stylist: styEl ? styEl.value : 'First Available Specialist',
         guestType: guestTypeEl ? guestTypeEl.value : 'Returning Salon Guest',
-        dateLabel: `${dayObj.name}, ${dayObj.date}, 2026`,
+        dateLabel: `${dayObj.name}, ${dayObj.date}, ${dayObj.year}`,
         timeLabel: appState.selectedSlot,
         guestName,
         guestContact,
@@ -2707,18 +2921,26 @@
       setFeedback(`Exported ${appState.bookings.length} reservation(s) to steele-salon-bookings.txt.`, 'success');
     }
 
+    let reviewTimer = null;
+
     function stepReview(delta) {
       const stage = document.getElementById('review-stage');
-      if (stage) {
+      if (reviewTimer) {
+        clearTimeout(reviewTimer);
+        reviewTimer = null;
+      }
+      if (stage && !PREFERS_REDUCED_MOTION()) {
         stage.classList.add('is-fading');
-        setTimeout(() => {
+        reviewTimer = setTimeout(() => {
           appState.reviewIndex = (appState.reviewIndex + delta + REVIEWS.length) % REVIEWS.length;
           renderReview();
           stage.classList.remove('is-fading');
+          reviewTimer = null;
         }, 220);
       } else {
         appState.reviewIndex = (appState.reviewIndex + delta + REVIEWS.length) % REVIEWS.length;
         renderReview();
+        stage?.classList.remove('is-fading');
       }
     }
 
@@ -2741,10 +2963,10 @@
     }
 
     function highlightTodayHours() {
-      const now = new Date();
-      const dow = now.getDay();
+      const hNow = getHersheyNow();
+      const dow = hNow.dow;
       document.querySelectorAll('.hours-table tr').forEach(tr => {
-        if (Number(tr.getAttribute('data-day')) === dow) tr.classList.add('is-today');
+        tr.classList.toggle('is-today', Number(tr.getAttribute('data-day')) === dow);
       });
       const badge = document.getElementById('live-open-badge');
       if (!badge) return;
@@ -2753,7 +2975,7 @@
         badge.textContent = 'Closed Today';
         badge.style.color = 'var(--secondary)';
       } else {
-        const hr = now.getHours();
+        const hr = hNow.hour;
         const closeHr = (dow === 2 || dow === 4) ? 19 : (dow === 6 ? 15 : 18);
         if (hr >= 9 && hr < closeHr) {
           badge.textContent = `Open Today Until ${closeHr - 12}:00 PM`;
@@ -2767,7 +2989,7 @@
 
     function setupScrollReveals() {
       const targets = document.querySelectorAll('.reveal-item');
-      if (!('IntersectionObserver' in window)) {
+      if (!('IntersectionObserver' in window) || PREFERS_REDUCED_MOTION()) {
         targets.forEach(el => el.classList.add('is-visible'));
         return;
       }
@@ -2784,7 +3006,19 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-      document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+      const hNow = getHersheyNow();
+      document.getElementById('footer-year').textContent = String(hNow.year);
+
+      let initDay = findFirstOpenDayIndex(WEEKS[0]);
+      if (initDay < 0 && WEEKS.length > 1) {
+        appState.weekIndex = 1;
+        initDay = findFirstOpenDayIndex(WEEKS[1]);
+      }
+      appState.selectedDayIndex = initDay >= 0 ? initDay : 1;
+      const initDayObj = WEEKS[appState.weekIndex].days[appState.selectedDayIndex];
+      const initHours = initDayObj ? SALON_HOURS[initDayObj.dow] : null;
+      appState.selectedSlot = (initHours && initHours.slots.length > 0) ? initHours.slots[0] : '';
+
       runOpeningCurtain();
       loadBookings();
       populateTreatments();
@@ -2794,6 +3028,7 @@
       renderSavedBookings();
       highlightTodayHours();
       setupScrollReveals();
+      setupMobileNavHandlers();
       setupCinematicScroll();
       if (window.lucide && typeof window.lucide.createIcons === 'function') {
         window.lucide.createIcons();
