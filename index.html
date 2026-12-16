@@ -37,7 +37,7 @@
     "description": "Family-owned hair salon in Hershey, PA led by brothers Jonah and Elisha with 50+ years of combined experience. Offering precision cutting, dimensional color, balayage, extensions, traditional barbering, and aesthetic services with Kevin Murphy, Aveda, and Wella.",
     "image": [
       "https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-interior-hero.webp",
-      "https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-heritage-card.webp",
+      "https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-card-wood.webp",
       "https://blueprintaiconsulting.github.io/steele-hair-salon3/assets/steele-team-collage.webp"
     ],
     "telephone": "+1-717-520-1505",
@@ -550,6 +550,13 @@
       justify-content: center;
       align-items: flex-start;
       pointer-events: none;
+    }
+    .hero-crown {
+      width: 40px;
+      height: 28px;
+      color: #f4ece7;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.42));
     }
     .hero-wordmark {
       font-family: var(--font-serif);
@@ -1348,6 +1355,13 @@
       gap: 44px;
       align-items: start;
     }
+    .footer-crown {
+      width: 34px;
+      height: 24px;
+      color: var(--crimson-soft);
+      margin-bottom: 10px;
+      display: block;
+    }
     .footer-brand {
       font-family: var(--font-serif);
       font-size: 1.85rem;
@@ -1558,6 +1572,7 @@
         justify-content: flex-end;
         padding: 0 var(--gutter) 20px;
       }
+      .hero-crown { width: 30px; height: 21px; margin-bottom: 6px; }
       .hero-wordmark { font-size: clamp(1.95rem, 1.35rem + 3vw, 2.6rem); }
       .hero-subline { margin-top: 6px; letter-spacing: 0.18em; }
       .hero-rule { display: none; }
@@ -1705,6 +1720,15 @@
     >
     <div class="hero-veil" aria-hidden="true"></div>
     <div class="hero-brand-overlay">
+      <svg class="hero-crown" aria-hidden="true" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 4v8M28.5 7.5h7"/>
+        <circle cx="32" cy="14" r="2.2"/>
+        <path d="M12 34L8 19l11 6 13-11 13 11 11-6-4 15H12z"/>
+        <path d="M14 38h36"/>
+        <path d="M21 34c1.5-6 5.5-10 11-10s9.5 4 11 10"/>
+        <circle cx="8" cy="17.5" r="1.4" fill="currentColor" stroke="none"/>
+        <circle cx="56" cy="17.5" r="1.4" fill="currentColor" stroke="none"/>
+      </svg>
       <div class="hero-wordmark">Steele Hair Salon</div>
       <div class="hero-subline">The Next Level · Hershey, PA</div>
       <div class="hero-rule" aria-hidden="true"></div>
@@ -1749,12 +1773,12 @@
     <div class="splits-stack">
       <!-- Split 1: Image Left / Text Right -->
       <section id="heritage" class="split-module" aria-labelledby="heritage-title">
-        <div class="split-media split-media--framed">
+        <div class="split-media">
           <img
-            src="assets/steele-heritage-card.webp"
-            alt="Steele Hair Salon heritage crest featuring crimson script lettering, crown emblem, The Next Level banner, and Hershey phone 520.1505"
-            width="689"
-            height="446"
+            src="assets/steele-card-wood.webp"
+            alt="Steele Hair Salon textured cream business card resting on reclaimed wood grain, featuring crimson Steele script, engraved royal crown with The Next Level banner, and 717.520.1505"
+            width="960"
+            height="960"
             loading="lazy"
             decoding="async"
           >
@@ -2219,6 +2243,15 @@
       <div class="footer-grid">
         <!-- Col 1: Salon Identity & Briarcrest Location -->
         <div>
+          <svg class="footer-crown" aria-hidden="true" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M32 4v8M28.5 7.5h7"/>
+            <circle cx="32" cy="14" r="2.2"/>
+            <path d="M12 34L8 19l11 6 13-11 13 11 11-6-4 15H12z"/>
+            <path d="M14 38h36"/>
+            <path d="M21 34c1.5-6 5.5-10 11-10s9.5 4 11 10"/>
+            <circle cx="8" cy="17.5" r="1.4" fill="currentColor" stroke="none"/>
+            <circle cx="56" cy="17.5" r="1.4" fill="currentColor" stroke="none"/>
+          </svg>
           <h2 class="footer-brand">Steele Hair Salon</h2>
           <div class="footer-tagline">The Next Level · Est. July 2007</div>
 
